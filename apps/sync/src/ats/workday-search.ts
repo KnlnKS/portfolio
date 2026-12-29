@@ -16,9 +16,14 @@ export const Listed = Schema.Struct({
   ),
   title: Schema.NonEmptyString,
 });
+const Unpublished = Schema.Struct({
+  bulletFields: Schema.NonEmptyArray(Schema.NonEmptyString),
+  externalPath: Schema.optionalKey(Schema.Never),
+  title: Schema.optionalKey(Schema.Never),
+});
 const Page = Schema.Struct({
   total: Schema.Int.check(Schema.isGreaterThanOrEqualTo(0)),
-  jobPostings: Schema.Array(Listed),
+  jobPostings: Schema.Array(Schema.Union([Listed, Unpublished])),
   facets: maybe(Schema.Array(Schema.Unknown)),
 });
 const Group = Schema.Struct({
@@ -138,7 +143,9 @@ export const workdaySearch = (url: string) => {
         const parts = split(start, query);
         if (parts.length) {
           for (const job of start.jobPostings) {
-            samples.add(job.externalPath);
+            if (job.externalPath) {
+              samples.add(job.externalPath);
+            }
           }
           for (const part of parts) {
             if (part.count >= SEARCH_LIMIT) {
@@ -157,15 +164,20 @@ export const workdaySearch = (url: string) => {
         }
       }
       const before = jobs.size;
+      let unpublished = 0;
       let offset = 0;
       let pages: readonly Page[] = [start];
       while (pages.length > 0) {
         for (const { jobPostings } of pages) {
           offset += PAGE_SIZE;
           for (const job of jobPostings) {
-            jobs.set(job.externalPath, job);
+            if (job.externalPath) {
+              jobs.set(job.externalPath, job);
+            } else {
+              unpublished += 1;
+            }
           }
-          if (jobs.size - before !== Math.min(offset, total)) {
+          if (jobs.size - before + unpublished !== Math.min(offset, total)) {
             return yield* broken(url, "Workday results changed while paging");
           }
         }

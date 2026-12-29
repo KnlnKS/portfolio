@@ -15,6 +15,9 @@
   "searched": "2026-12-08",
   "override": {
     "fallback": "private",
-    "why": "Its site is live with current product pages, and no sale or shutdown was found."
+    "backedBy": [
+      "founders-fund"
+    ],
+    "why": "Its site is live with current product pages, and no sale or shutdown was found. The company names Founders Fund as an investor in its job posting, checked 2026-12-28 at https://jobs.ashbyhq.com/numeric/d58c1011-f7c0-4a03-b8ef-b382f63aec18"
   }
 }

@@ -24,19 +24,36 @@ const place = (city: string, country: string) =>
 const feed = (namespace: string, items: string) =>
   `<?xml version="1.0"?><rss version="2.0" xmlns:tt="${namespace}"><channel>${items}</channel></rss>`;
 
-const read = (xml: string) =>
+const read = (xml: string, detail = "") =>
   teamtailor
     .postings("careers.acme.com")
     .pipe(
       Effect.provide([
         web(({ url }) =>
-          url === FEED ? new Response(xml) : new Response(null, { status: 404 })
+          url === FEED
+            ? new Response(xml)
+            : new Response(detail, { status: detail ? 200 : 404 })
         ).layer,
         memory().layer,
       ])
     );
 
 describe("teamtailor", () => {
+  it.effect(
+    "adds pay from the job page while retaining feed results if a page is missing",
+    Effect.fnUntraced(function* salary() {
+      const xml = feed("https://teamtailor.com/locations", item("hybrid", ""));
+      const [job] = yield* read(
+        xml,
+        '<script type="application/ld+json">{"@type":"JobPosting","baseSalary":{"currency":"EUR","value":{"unitText":"YEAR","minValue":"60000","maxValue":"75000"}}}</script>'
+      );
+      expect(job?.pay).toMatchObject([
+        { currency: "EUR", min: 60_000, max: 75_000 },
+      ]);
+      const [fallback] = yield* read(xml);
+      expect(fallback?.pay).toEqual([]);
+    })
+  );
   it.effect(
     "reads a career site's feed: each job's places, department, description and workplace",
     Effect.fnUntraced(function* jobs() {

@@ -10,5 +10,12 @@
     "ats": "careers",
     "board": "https://provision.com/careers"
   },
-  "searched": "2026-12-26"
+  "searched": "2026-12-26",
+  "override": {
+    "board": {
+      "ats": "listings",
+      "board": "https://provision.com/careers"
+    },
+    "why": "Open roles checked on 2026-12-29 at https://provision.com/careers The page showed two Toronto jobs but the sync client received HTTP 403."
+  }
 }

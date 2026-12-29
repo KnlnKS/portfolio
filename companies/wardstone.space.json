@@ -10,5 +10,12 @@
     "ats": "gem",
     "board": "wardstone-space"
   },
-  "searched": "2026-12-25"
+  "searched": "2026-12-25",
+  "override": {
+    "board": {
+      "ats": "listings",
+      "board": "https://wardstone.space/careers"
+    },
+    "why": "The company lists openings at https://wardstone.space/careers (checked 2026-12-28). Its previous feed did not surface these listings."
+  }
 }

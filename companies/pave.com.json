@@ -15,5 +15,11 @@
     "ats": "greenhouse",
     "board": "paveakatroveinformationtechnologies"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "backedBy": [
+      "insight-partners"
+    ],
+    "why": "The company names Insight Partners as an investor in its job posting, checked 2026-12-28 at https://job-boards.greenhouse.io/paveakatroveinformationtechnologies/jobs/4766446005"
+  }
 }

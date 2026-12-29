@@ -52,6 +52,7 @@ const Override = Schema.Struct({
   description: Schema.optional(Schema.String),
   board: Schema.optional(Schema.NullOr(BoardRef)),
   aliases: Schema.optional(Schema.Array(Schema.String)),
+  backedBy: Schema.optional(Schema.Array(Schema.String)),
   notBackedBy: Schema.optional(Schema.Array(Schema.String)),
   departments: Schema.optional(Schema.Array(Schema.String)),
   place: Schema.optional(Schema.String),
@@ -136,6 +137,12 @@ export const effective = ({ override, ...record }: CompanyRecord) => {
   const kept = listed.filter((name) => !name.startsWith("-"));
   const company = {
     ...corrected(record, override),
+    investors:
+      override?.backedBy || override?.notBackedBy
+        ? [
+            ...new Set([...record.investors, ...(override.backedBy ?? [])]),
+          ].filter((slug) => !override.notBackedBy?.includes(slug))
+        : record.investors,
     ...(override?.description !== undefined && {
       describedBy: "",
       description: override.description,

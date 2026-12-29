@@ -1,6 +1,13 @@
 import { Schema } from "effect";
 
-const PayKind = Schema.Literals(["yearly", "onTarget", "hourly", "casual"]);
+const PayKind = Schema.Literals([
+  "yearly",
+  "onTarget",
+  "baseOrTarget",
+  "total",
+  "hourly",
+  "casual",
+]);
 type PayKind = typeof PayKind.Type;
 
 export const PayUnit = Schema.Struct({
@@ -79,7 +86,9 @@ export const stepsOf = ({ kind }: PayUnit, yearly: number) =>
   Math.round(yearly / stepOf(kind));
 
 export const thousandsUsd = ({ currency, kind }: PayUnit) =>
-  kind === "casual" ? 0 : (stepOf(kind) / THOUSAND) * usdRate(currency);
+  kind === "hourly" || kind === "yearly"
+    ? (stepOf(kind) / THOUSAND) * usdRate(currency)
+    : 0;
 
 const compact = (thousands: number) =>
   thousands >= 1000
@@ -98,6 +107,12 @@ const between = (from: string, to: string) => {
     : `${from}–${to}`;
 };
 
+const SUFFIX: Partial<Record<PayKind, string>> = {
+  onTarget: " OTE",
+  baseOrTarget: " base or OTE",
+  total: " total",
+};
+
 export const formatSalary = (
   min: number,
   max: number,
@@ -112,5 +127,5 @@ export const formatSalary = (
   const low = min || high;
   return isRate(kind)
     ? `${symbol}${between(rate(low), rate(high))}/hr`
-    : `${symbol}${between(compact(low), compact(high))}${kind === "onTarget" ? " OTE" : ""}`;
+    : `${symbol}${between(compact(low), compact(high))}${SUFFIX[kind] ?? ""}`;
 };

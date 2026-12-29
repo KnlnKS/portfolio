@@ -14,5 +14,11 @@
     "board": "armada"
   },
   "guessed": true,
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "backedBy": [
+      "founders-fund"
+    ],
+    "why": "The company names Founders Fund as an investor in its job posting, checked 2026-12-28 at https://job-boards.greenhouse.io/armada/jobs/5491595008"
+  }
 }

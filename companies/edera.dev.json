@@ -10,5 +10,12 @@
     "ats": "lever",
     "board": "edera"
   },
-  "searched": "2026-12-22"
+  "searched": "2026-12-22",
+  "override": {
+    "board": {
+      "ats": "listings",
+      "board": "https://edera.dev/careers"
+    },
+    "why": "Open roles checked on 2026-12-29 at https://edera.dev/careers The employer links directly to a remote Lever role missing from its feed."
+  }
 }

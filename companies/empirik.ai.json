@@ -8,6 +8,10 @@
   "searched": "2026-12-15",
   "override": {
     "fallback": "private",
-    "why": "Its site is live, and no sale or shutdown is reported."
+    "board": {
+      "ats": "careers",
+      "board": "https://empirik.ai/company/careers"
+    },
+    "why": "The company is active with no reported exit. Its careers page lists roles with an application form on the page and no individual links."
   }
 }

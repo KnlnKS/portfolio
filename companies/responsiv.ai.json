@@ -10,5 +10,12 @@
     "ats": "gem",
     "board": "responsiv"
   },
-  "searched": "2026-12-25"
+  "searched": "2026-12-25",
+  "override": {
+    "board": {
+      "ats": "listings",
+      "board": "https://responsiv.ai/talent"
+    },
+    "why": "The company lists openings at https://responsiv.ai/talent (checked 2026-12-28). Its previous feed did not surface these listings."
+  }
 }

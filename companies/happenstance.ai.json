@@ -10,5 +10,12 @@
     "ats": "greenhouse",
     "board": "anthropic"
   },
-  "searched": "2026-12-12"
+  "searched": "2026-12-12",
+  "override": {
+    "board": {
+      "ats": "careers",
+      "board": "https://happenstance.ai/careers"
+    },
+    "why": "Open roles checked on 2026-12-29 at https://happenstance.ai/careers The prior board belongs to Anthropic."
+  }
 }

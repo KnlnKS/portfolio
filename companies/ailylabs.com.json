@@ -11,5 +11,12 @@
     "board": "aily-labs"
   },
   "guessed": true,
-  "searched": "2026-12-26"
+  "searched": "2026-12-26",
+  "override": {
+    "board": {
+      "ats": "personio",
+      "board": "ailylabs"
+    },
+    "why": "Open roles checked on 2026-12-29 at https://ailylabs.jobs.personio.com/"
+  }
 }

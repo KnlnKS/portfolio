@@ -10,5 +10,10 @@
     "ats": "ashby",
     "board": "latchbio"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "status": "acquired",
+    "board": null,
+    "why": "LatchBio bought TwentyTwo and the linked jobs are now on the parent board. https://blog.latch.bio/p/latchbio-acquires-twentytwo-to-form"
+  }
 }

@@ -6,5 +6,12 @@
   "investors": [
     "y-combinator"
   ],
-  "searched": "2026-12-21"
+  "searched": "2026-12-21",
+  "override": {
+    "board": {
+      "ats": "careers",
+      "board": "https://www.talus.bio/careers/"
+    },
+    "why": "The company lists openings at https://www.talus.bio/careers/ (checked 2026-12-28)."
+  }
 }

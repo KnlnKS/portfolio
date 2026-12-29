@@ -10,6 +10,9 @@
   "searched": "2026-12-08",
   "override": {
     "fallback": "private",
-    "why": "Its site is live with current content, and no sale or shutdown is reported."
+    "backedBy": [
+      "khosla-ventures"
+    ],
+    "why": "Its site is live with current content, and no sale or shutdown is reported. Khosla Ventures backing confirmed 2026-12-28 at https://jobs.khoslaventures.com/companies/limelight-steel"
   }
 }

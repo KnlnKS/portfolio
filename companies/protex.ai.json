@@ -10,5 +10,11 @@
     "ats": "ashby",
     "board": "protex%20ai"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "backedBy": [
+      "salesforce-ventures"
+    ],
+    "why": "The company names Salesforce Ventures as an investor in its job posting, checked 2026-12-28 at https://jobs.ashbyhq.com/Protex%20AI/421bc09e-175b-4e3e-a906-5253bbb7829f"
+  }
 }

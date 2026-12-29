@@ -11,5 +11,11 @@
     "ats": "ashby",
     "board": "shepherd"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "backedBy": [
+      "spark-capital"
+    ],
+    "why": "The company names Spark Capital as an investor in its job posting, checked 2026-12-28 at https://jobs.ashbyhq.com/shepherd/ccab3e26-4fc8-4bc2-ada3-7114c8ab500a"
+  }
 }

@@ -10,5 +10,12 @@
     "ats": "gem",
     "board": "oxus"
   },
-  "searched": "2026-12-25"
+  "searched": "2026-12-25",
+  "override": {
+    "board": {
+      "ats": "careers",
+      "board": "https://www.oxus-ai.com/careers"
+    },
+    "why": "The company lists openings at https://www.oxus-ai.com/careers (checked 2026-12-28). Its previous feed did not surface these listings."
+  }
 }

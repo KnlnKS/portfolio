@@ -11,6 +11,8 @@
       "ats": "yc",
       "board": "grep-ai"
     },
-    "why": "Parcha renamed itself Grep AI and launched AI Swarms in October 2026; its Work at a Startup page is grep-ai. Its Work at a Startup page is grep-ai, its name since renaming itself Grep AI."
+    "why": "The original site https://parcha.ai/ and https://www.ycombinator.com/companies/grep-ai/jobs both identify Grep AI as the current brand.",
+    "name": "Grep AI",
+    "description": "Grep AI uses research agents to help businesses investigate companies and make decisions."
   }
 }

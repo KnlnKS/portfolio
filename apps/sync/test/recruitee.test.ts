@@ -15,6 +15,23 @@ const offer = (fields: object) => ({
 
 describe("recruitee", () => {
   it.effect(
+    "uses the branded offers feed for a custom careers host",
+    Effect.fnUntraced(function* custom() {
+      const jobs = yield* recruitee.postings("jobs.acme.com").pipe(
+        Effect.provide([
+          serving({
+            "https://jobs.acme.com/api/offers/": {
+              offers: [offer({ hybrid: true })],
+            },
+          }).layer,
+          memory().layer,
+        ])
+      );
+      expect(jobs[0]?.workplace).toBe("hybrid");
+    })
+  );
+
+  it.effect(
     "reads pay given as text, the workplace an offer flags, and its places or else its city",
     Effect.fnUntraced(function* offers() {
       const postings = yield* recruitee.postings("acme").pipe(

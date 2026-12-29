@@ -6,5 +6,12 @@
   "investors": [
     "union-square-ventures"
   ],
-  "searched": "2026-12-17"
+  "searched": "2026-12-17",
+  "override": {
+    "board": {
+      "ats": "listings",
+      "board": "https://www.floodmapp.com/careers"
+    },
+    "why": "The company lists openings at https://www.floodmapp.com/careers (checked 2026-12-28)."
+  }
 }

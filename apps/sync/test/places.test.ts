@@ -9,6 +9,8 @@ import type { Located } from "../src/places.ts";
 
 const geography: Geography = {
   cities: [
+    ["St. Louis", "St. Louis", "Saint Louis", "US", "MO", 279_695],
+    ["Saint-Louis", "Saint-Louis", "Saint Louis", "SN", "14", 254_171],
     ["San Francisco", "San Francisco", "San Fran", "US", "CA", 870_000],
     ["South San Francisco", "South San Francisco", "", "US", "CA", 66_000],
     ["New York City", "New York City", "Big Apple", "US", "NY", 8_800_000],
@@ -60,6 +62,7 @@ const geography: Geography = {
     ["Continental", "Continental", "", "US", "OH", 1100],
   ],
   countries: [
+    ["SN", "SEN", "Senegal", 16_500_000, "AF", "XOF"],
     ["US", "USA", "United States", 331_000_000, "NA", "USD"],
     ["CA", "CAN", "Canada", 38_000_000, "NA", "CAD"],
     ["GB", "GBR", "United Kingdom", 67_000_000, "EU", "GBP"],
@@ -91,6 +94,8 @@ const geography: Geography = {
     ["US.CA", "California", "California"],
     ["US.NY", "New York", "New York"],
     ["US.TX", "Texas", "Texas"],
+    ["SN.14", "Saint-Louis", "Saint-Louis"],
+    ["US.MO", "Missouri", "Missouri"],
     ["US.LA", "Louisiana", "Louisiana"],
     ["US.OR", "Oregon", "Oregon"],
     ["US.ME", "Maine", "Maine"],
@@ -254,6 +259,14 @@ describe("locator", () => {
     ).toBe(true);
   });
 
+  it("distinguishes Saint Louis in Missouri from Saint-Louis in Senegal", () => {
+    expect(
+      addressed("Saint Louis", "Saint Louis, Missouri, United States")
+    ).toStrictEqual(["St. Louis, MO"]);
+    expect(inCountry("Saint-Louis, Senegal")).toStrictEqual([
+      "Saint-Louis, Senegal",
+    ]);
+  });
   it("reads the address a board gives only when no name says where, and only its country when the job is remote", () => {
     expect(addressed("Acme HQ", "Austin, Texas, United States")).toStrictEqual([
       "Austin, TX",

@@ -21,6 +21,9 @@
     "aliases": [
       "certik.org"
     ],
-    "why": "certik.org forwards to certik.com, the same company's site, checked on 2026-12-09. The company writes its name CertiK; firms disagree on the case. It is still private and hiring: Insight's \"Prior Investment\" and Coatue's \"Exit\" mean those firms sold their stakes, not that CertiK was bought or listed."
+    "backedBy": [
+      "sequoia"
+    ],
+    "why": "certik.org forwards to certik.com, the same company's site, checked on 2026-12-09. The company writes its name CertiK; firms disagree on the case. It is still private and hiring: Insight's \"Prior Investment\" and Coatue's \"Exit\" mean those firms sold their stakes, not that CertiK was bought or listed. The company names Sequoia as an investor in its job posting, checked 2026-12-28 at https://jobs.lever.co/certik/d584c9ce-68f2-4ec6-bc98-29726915d309"
   }
 }

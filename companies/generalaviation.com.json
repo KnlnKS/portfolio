@@ -6,5 +6,12 @@
   "investors": [
     "y-combinator"
   ],
-  "searched": "2026-12-26"
+  "searched": "2026-12-26",
+  "override": {
+    "board": {
+      "ats": "listings",
+      "board": "https://www.generalaviation.com/careers"
+    },
+    "why": "The company lists openings at https://www.generalaviation.com/careers (checked 2026-12-28)."
+  }
 }

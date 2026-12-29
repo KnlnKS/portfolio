@@ -11,6 +11,7 @@ import { oracle } from "../src/ats/oracle.ts";
 import { paycor } from "../src/ats/paycor.ts";
 import { paylocity } from "../src/ats/paylocity.ts";
 import { personio } from "../src/ats/personio.ts";
+import { phenom } from "../src/ats/phenom.ts";
 import { pinpoint } from "../src/ats/pinpoint.ts";
 import { polymer } from "../src/ats/polymer.ts";
 import { ukg } from "../src/ats/ukg.ts";
@@ -209,7 +210,72 @@ const paying = (id: string, visible: boolean) => ({
   url: `https://acme.pinpointhq.com/postings/${id}`,
 });
 
+describe("phenom", () => {
+  it.effect(
+    "deduplicates mapped jobs across pages and retries only the blocked detail next run",
+    Effect.fnUntraced(function* mapped() {
+      const board = "https://careers.acme.com/global/en";
+      const maps: Readonly<Record<string, string>> = {
+        [`${board}/sitemap.xml`]: `<sitemapindex><sitemap><loc>${board}/sitemap1.xml</loc></sitemap><sitemap><loc>${board}/sitemap2.xml</loc></sitemap></sitemapindex>`,
+        [`${board}/sitemap1.xml`]: `<urlset><url><loc>${board}/home</loc></url><url><loc>${board}/job/a</loc></url></urlset>`,
+        [`${board}/sitemap2.xml`]: `<urlset><url><loc>${board}/job/a</loc></url><url><loc>${board}/job/b</loc></url></urlset>`,
+      };
+      const job = {
+        title: "Engineer",
+        description: "Build",
+        location: "NY",
+        RemoteType: "Hybrid",
+        multi_location: [{ location: "NY" }, { location: "TX" }],
+      };
+      const detail = `phApp.ddo = ${JSON.stringify({ jobDetail: { data: { job } } })}; phApp.experimentData = {};`;
+      let blocked = true;
+      const site = web(({ url }) =>
+        blocked && url.endsWith("/b")
+          ? refuse(403)
+          : new Response(maps[url] ?? detail)
+      );
+      const read = phenom
+        .postings(board)
+        .pipe(Effect.provide([site.layer, memory().layer]));
+      expect(yield* read).toMatchObject([
+        {
+          url: `${board}/job/a`,
+          workplace: "hybrid",
+          locations: [{ name: "NY" }, { name: "TX" }],
+        },
+      ]);
+      blocked = false;
+      expect((yield* read).map(({ url }) => url)).toEqual([
+        `${board}/job/a`,
+        `${board}/job/b`,
+      ]);
+      expect(site.asked.filter(({ url }) => url.endsWith("/a"))).toHaveLength(
+        1
+      );
+    })
+  );
+});
+
 describe("pinpoint", () => {
+  it.effect(
+    "keeps the province that identifies a small town without repeating the site name",
+    Effect.fnUntraced(function* location() {
+      const jobs = yield* reading(pinpoint, "acme", () => ({
+        data: [
+          {
+            ...paying("1", true),
+            location: {
+              city: "Mojave",
+              province: "California",
+              name: "Mojave",
+            },
+          },
+        ],
+      }));
+      expect(jobs[0]?.locations[0]?.name).toBe("Mojave, California");
+    })
+  );
+
   it.effect(
     "shows a job's pay only when its company does",
     Effect.fnUntraced(function* pay() {

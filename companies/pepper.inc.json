@@ -11,5 +11,10 @@
     "ats": "careers",
     "board": "https://www.pepper.inc/careers/"
   },
-  "searched": "2026-12-26"
+  "searched": "2026-12-26",
+  "override": {
+    "name": "Pepper",
+    "description": "Pepper helps brands grow through search, content production and visibility in AI answers.",
+    "why": "The hiring page and press kit both use Pepper, checked at https://www.pepper.inc/press"
+  }
 }

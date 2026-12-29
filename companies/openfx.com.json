@@ -12,6 +12,9 @@
       "ats": "greenhouse",
       "board": "openfx"
     },
-    "why": "The Greenhouse board openfx is OpenFX, the FX infrastructure company, hiring in Miami, checked by hand. It never names openfx.com, so a guess at it cannot be confirmed."
+    "backedBy": [
+      "lightspeed"
+    ],
+    "why": "The Greenhouse board openfx is OpenFX, the FX infrastructure company, hiring in Miami, checked by hand. It never names openfx.com, so a guess at it cannot be confirmed. The company names Lightspeed as an investor in its job posting, checked 2026-12-28 at https://job-boards.greenhouse.io/openfx/jobs/5512200008"
   }
 }

@@ -10,5 +10,11 @@
     "ats": "ashby",
     "board": "airgarage"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "backedBy": [
+      "founders-fund"
+    ],
+    "why": "The company names Founders Fund as an investor in its job posting, checked 2026-12-28 at https://jobs.ashbyhq.com/airgarage/4a19a6b2-228c-4aaf-9ccf-2a33a77734ea"
+  }
 }

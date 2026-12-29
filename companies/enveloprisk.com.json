@@ -10,5 +10,12 @@
     "ats": "bamboohr",
     "board": "enveloprisk"
   },
-  "searched": "2026-12-16"
+  "searched": "2026-12-16",
+  "override": {
+    "board": {
+      "ats": "listings",
+      "board": "https://www.enveloprisk.com/careers/"
+    },
+    "why": "Open roles checked on 2026-12-29 at https://www.enveloprisk.com/careers/"
+  }
 }

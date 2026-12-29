@@ -14,5 +14,10 @@
     "ats": "greenhouse",
     "board": "fivetran"
   },
-  "searched": "2026-12-17"
+  "searched": "2026-12-17",
+  "override": {
+    "status": "acquired",
+    "board": null,
+    "why": "The merger is complete and the combined company hires as Fivetran. https://www.fivetran.com/press/fivetran-dbt-labs-complete-merger-to-create-the-data-infrastructure-for-trusted-ai-agents"
+  }
 }

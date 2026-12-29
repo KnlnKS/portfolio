@@ -9,7 +9,11 @@
   ],
   "searched": "2026-12-20",
   "override": {
-    "fallback": "public",
-    "why": "Sagimet IPO'd in 2023 and trades on Nasdaq as SGMT; its site is live and mentions no acquisition."
+    "status": "public",
+    "board": {
+      "ats": "paylocity",
+      "board": "331b8214-40e0-411d-9911-6e766b6210c6"
+    },
+    "why": "Sagimet continues to report as Nasdaq SGMT and links its Paylocity openings from https://sagimet.com/about/careers/ https://ir.sagimet.com/news-releases/news-release-details/sagimet-biosciences-reports-third-quarter-2026-financial-results/"
   }
 }

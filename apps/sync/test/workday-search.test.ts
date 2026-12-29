@@ -121,3 +121,18 @@ it.effect(
     expect(site.asked).toHaveLength(2);
   })
 );
+
+it.effect(
+  "counts a requisition with no public posting toward the page size only",
+  Effect.fnUntraced(function* hidden() {
+    const site = web(() =>
+      Response.json({
+        total: 2,
+        jobPostings: [{ bulletFields: ["JR366412"] }, ...rows(1, 1)],
+      })
+    );
+    expect(
+      yield* workdaySearch(URL).list.pipe(Effect.provide(site.layer))
+    ).toStrictEqual(rows(1, 1));
+  })
+);

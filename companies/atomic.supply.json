@@ -7,5 +7,12 @@
   "investors": [
     "madrona"
   ],
-  "searched": "2026-12-14"
+  "searched": "2026-12-14",
+  "override": {
+    "board": {
+      "ats": "listings",
+      "board": "https://www.atomic.supply/careers"
+    },
+    "why": "Open roles checked on 2026-12-29 at https://www.atomic.supply/careers"
+  }
 }

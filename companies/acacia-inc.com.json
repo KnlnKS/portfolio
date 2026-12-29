@@ -4,5 +4,10 @@
   "investors": [
     "matrix"
   ],
-  "searched": "2026-12-25"
+  "searched": "2026-12-25",
+  "override": {
+    "status": "acquired",
+    "name": "Acacia Communications",
+    "why": "Cisco completed its purchase of Acacia Communications in March 2021. https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2021/m03/cisco-completes-acquisition-of-acac-1.html"
+  }
 }

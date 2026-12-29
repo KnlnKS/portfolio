@@ -14,6 +14,9 @@
   "searched": "2026-12-10",
   "override": {
     "fallback": "private",
-    "why": "Its site is live with current programs, and no sale or shutdown is reported."
+    "backedBy": [
+      "sequoia"
+    ],
+    "why": "Its site is live with current programs, and no sale or shutdown is reported. The company names Sequoia as an investor in its job posting, checked 2026-12-28 at https://job-boards.greenhouse.io/twinhealth/jobs/6305544004"
   }
 }

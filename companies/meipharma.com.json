@@ -6,5 +6,10 @@
   "investors": [
     "nea"
   ],
-  "searched": "2026-12-15"
+  "searched": "2026-12-15",
+  "override": {
+    "name": "Lite Strategy",
+    "description": "Lite Strategy is a public company that holds Litecoin as a treasury asset.",
+    "why": "MEI Pharma changed its name in September 2025. Its site forwards to https://www.litestrategy.com/ and it filed the change at https://www.sec.gov/Archives/edgar/data/1262104/000126210425000009/meip-20250910.htm"
+  }
 }

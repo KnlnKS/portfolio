@@ -12,6 +12,10 @@
   "searched": "2026-12-25",
   "override": {
     "fallback": "private",
-    "why": "It is a recent venture-backed startup with a live site, and no sale or shutdown is reported."
+    "board": {
+      "ats": "listings",
+      "board": "https://andrenam.com/careers"
+    },
+    "why": "It is a recent venture-backed startup with a live site, and no sale or shutdown is reported. The company lists openings at https://andrenam.com/careers (checked 2026-12-28). Its previous feed did not surface these listings."
   }
 }

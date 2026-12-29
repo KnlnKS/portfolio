@@ -10,5 +10,12 @@
     "ats": "lever",
     "board": "apex-ai"
   },
-  "searched": "2026-12-16"
+  "searched": "2026-12-16",
+  "override": {
+    "board": {
+      "ats": "personio",
+      "board": "apexai"
+    },
+    "why": "Open roles checked on 2026-12-29 at https://apexai.jobs.personio.com/"
+  }
 }

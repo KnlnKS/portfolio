@@ -5,8 +5,8 @@ import { decodeHTML } from "entities";
 import { fetchJson, fetchJsonCached, fetchText, maybe } from "../http.ts";
 import type { SourceError } from "../http.ts";
 import { BOARD_SLUG, linked, unaddressed } from "./connector.ts";
-import type { AtsConnector } from "./connector.ts";
-import { annual } from "./stated-pay.ts";
+import type { AtsConnector, Pay } from "./connector.ts";
+import { annual, earningsLabel } from "./stated-pay.ts";
 
 const API = "https://boards-api.greenhouse.io/v1/boards";
 const PAGE_WITHHELD = 403;
@@ -34,6 +34,7 @@ const Board = Schema.Struct({
       pay_input_ranges: maybe(
         Schema.Array(
           Schema.Struct({
+            blurb: maybe(Schema.String),
             currency_type: maybe(Schema.String),
             max_cents: maybe(Schema.Number),
             min_cents: maybe(Schema.Number),
@@ -59,14 +60,27 @@ const payOf = ({ pay_input_ranges }: Job) =>
       (range.max_cents ?? 0) / unit,
       range.currency_type,
       label
-    ).map((pay) => ({ ...pay, label }));
+    ).map((pay): Pay =>
+      pay.kind === "yearly" &&
+      /\bnon-commissionable roles or on[- ]target earnings for commissionable roles\b/iu.test(
+        range.blurb ?? ""
+      )
+        ? { ...pay, kind: "baseOrTarget", label }
+        : { ...pay, label: earningsLabel(label, range.blurb) }
+    );
   });
 
 const NAMES_ONLY_A_WORKPLACE =
   /^(?:hybrid|distributed|in[- ]office|on[- ]?site)$/iu;
 
+const ENUMERATED =
+  /^(?:\p{Lu}[\p{Ll}]+(?: \p{Lu}\p{Ll}+)*, ){2,}(?:or|and) \p{Lu}\p{Ll}+(?: \p{Lu}\p{Ll}+)*$/u;
+
 const locationsOf = ({ location, offices }: Job) => {
-  const named = (location?.name ?? "").split(/\s*[|•;]\s*/u);
+  const locationName = location?.name ?? "";
+  const named = ENUMERATED.test(locationName)
+    ? locationName.split(/, (?:(?:or|and) )?/u)
+    : locationName.split(/\s*[|•;]\s*/u);
   const placed = named.every((part) => NAMES_ONLY_A_WORKPLACE.test(part))
     ? [...named, ...(offices ?? []).map(({ name }) => name ?? "")]
     : named;

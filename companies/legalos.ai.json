@@ -10,5 +10,12 @@
     "ats": "yc",
     "board": "legalos"
   },
-  "searched": "2026-12-15"
+  "searched": "2026-12-15",
+  "override": {
+    "board": {
+      "ats": "listings",
+      "board": "https://www.legalos.ai/career"
+    },
+    "why": "Open roles checked on 2026-12-29 at https://www.legalos.ai/career"
+  }
 }

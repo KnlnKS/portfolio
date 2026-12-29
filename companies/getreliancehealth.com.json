@@ -11,5 +11,12 @@
     "ats": "workable",
     "board": "get-reliance-health"
   },
-  "searched": "2026-12-26"
+  "searched": "2026-12-26",
+  "override": {
+    "board": {
+      "ats": "listings",
+      "board": "https://getreliancehealth.com/careers/"
+    },
+    "why": "The company lists openings at https://getreliancehealth.com/careers/ (checked 2026-12-28). Its previous feed did not surface these listings."
+  }
 }

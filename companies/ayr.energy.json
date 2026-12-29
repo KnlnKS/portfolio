@@ -6,5 +6,12 @@
   "investors": [
     "general-catalyst"
   ],
-  "searched": "2026-12-14"
+  "searched": "2026-12-14",
+  "override": {
+    "board": {
+      "ats": "careers",
+      "board": "https://www.ayr.energy/about-us"
+    },
+    "why": "The company lists openings at https://www.ayr.energy/about-us (checked 2026-12-28)."
+  }
 }

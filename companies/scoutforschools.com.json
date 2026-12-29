@@ -11,5 +11,12 @@
     "ats": "dover",
     "board": "scout"
   },
-  "searched": "2026-12-21"
+  "searched": "2026-12-21",
+  "override": {
+    "board": {
+      "ats": "careers",
+      "board": "https://www.scoutforschools.com/careers"
+    },
+    "why": "Open roles checked on 2026-12-29 at https://www.scoutforschools.com/careers"
+  }
 }

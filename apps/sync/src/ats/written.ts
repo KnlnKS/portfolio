@@ -1,5 +1,6 @@
 import { classifyFunction } from "@portfolio/core/function";
 import { oneLine } from "@portfolio/core/text";
+import { classifyWorkplace } from "@portfolio/core/workplace";
 import { load } from "cheerio";
 
 import { textOf } from "../description.ts";
@@ -45,6 +46,48 @@ export const writtenOn = ({ html }: Page): Written => {
     heading: heading ?? "",
     text: textOf($.root().contents().toArray()),
   };
+};
+
+export const cardsOn = ({ html, url }: Page): Posting[] => {
+  if (!/view role/iu.test(html)) {
+    return [];
+  }
+  const $ = load(html);
+  return $("h2,h3")
+    .toArray()
+    .flatMap((heading) => {
+      const card = $(heading).parent();
+      const buttons = new Set(
+        card
+          .find("button")
+          .toArray()
+          .map((button) => oneLine($(button).text()).toLowerCase())
+      );
+      const title = oneLine($(heading).text());
+      const description = oneLine(card.children("p").text());
+      if (
+        !buttons.has("view role") ||
+        !buttons.has("apply") ||
+        !description ||
+        !isOpening(title) ||
+        NOT_OPEN.test(description)
+      ) {
+        return [];
+      }
+      const facts = textOf($(heading).prev().contents().toArray());
+      return [
+        {
+          department: "",
+          description,
+          id: `${url}#${title}`,
+          locations: placesWritten(title, `${title}\n${facts}`),
+          pay: [],
+          title,
+          url,
+          workplace: classifyWorkplace(facts),
+        },
+      ];
+    });
 };
 
 export type Told = Omit<Posting, "description" | "id" | "url">;

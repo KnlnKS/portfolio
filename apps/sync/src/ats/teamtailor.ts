@@ -3,8 +3,9 @@ import { load } from "cheerio";
 import { Effect, Schema } from "effect";
 
 import { decodeFrom, fetchText, missing } from "../http.ts";
-import { locatedAt, matches } from "./connector.ts";
+import { incremental, locatedAt, matches } from "./connector.ts";
 import type { AtsConnector } from "./connector.ts";
+import { jobPostingsIn, stated } from "./structured.ts";
 
 const FEED_NAMESPACE = "https://teamtailor.com/locations";
 const MOST_JOBS = 1000;
@@ -68,25 +69,39 @@ export const teamtailor: AtsConnector = {
       ? matches(html, /https:\/\/([a-z0-9][\w.-]*)\/jobs\.rss\b/giu)
       : []),
   ],
-  postings: Effect.fnUntraced(function* postings(board) {
-    const url = `https://${board}/jobs.rss?per_page=${MOST_JOBS}`;
-    const xml = yield* fetchText(url);
-    if (!xml.includes(FEED_NAMESPACE)) {
-      return yield* missing(url, "Nothing here: it is no Teamtailor feed");
-    }
-    const items = yield* decodeFrom(url, Feed)(itemsIn(xml));
-    return items.map((item) => ({
-      department: item.department,
-      description: item.description,
-      id: item.id,
-      locations: item.locations.map(({ city, country }) =>
-        locatedAt(city, undefined, country)
-      ),
-      pay: [],
-      postedAt: item.postedAt,
-      title: item.title,
-      url: item.url,
-      workplace: WORKPLACES[item.remote] ?? null,
-    }));
-  }),
+  readWithin: "5 minutes",
+  postings: incremental(
+    "teamtailor",
+    Effect.fnUntraced(function* list(board: string) {
+      const url = `https://${board}/jobs.rss?per_page=${MOST_JOBS}`;
+      const xml = yield* fetchText(url);
+      if (!xml.includes(FEED_NAMESPACE)) {
+        return yield* missing(url, "Nothing here: it is no Teamtailor feed");
+      }
+      return yield* decodeFrom(url, Feed)(itemsIn(xml));
+    }),
+    Effect.fnUntraced(function* detail(board, item) {
+      const pay = item.url.startsWith(`https://${board}/jobs/`)
+        ? yield* fetchText(item.url).pipe(
+            Effect.match({
+              onFailure: () => [],
+              onSuccess: (html) => stated(jobPostingsIn(html)[0] ?? {}).pay,
+            })
+          )
+        : [];
+      return {
+        department: item.department,
+        description: item.description,
+        id: item.id,
+        locations: item.locations.map(({ city, country }) =>
+          locatedAt(city, undefined, country)
+        ),
+        pay,
+        postedAt: item.postedAt,
+        title: item.title,
+        url: item.url,
+        workplace: WORKPLACES[item.remote] ?? null,
+      };
+    })
+  ),
 };

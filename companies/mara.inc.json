@@ -8,6 +8,10 @@
   "searched": "2026-12-27",
   "override": {
     "fallback": "private",
-    "why": "Its site is live with a 2026 footer, and it raised a $7M pre-seed led by Khosla Ventures in August 2026."
+    "why": "Its site is live with a 2026 footer, and it raised a $7M pre-seed led by Khosla Ventures in August 2026. Open roles checked on 2026-12-29 at https://mara.inc/",
+    "board": {
+      "ats": "listings",
+      "board": "https://mara.inc/"
+    }
   }
 }

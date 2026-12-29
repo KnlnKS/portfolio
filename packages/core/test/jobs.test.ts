@@ -28,7 +28,7 @@ import {
   searchJobs,
 } from "../src/jobs.ts";
 import type { Place } from "../src/places.ts";
-import { formatSalary, usdRate } from "../src/salary.ts";
+import { formatSalary, PayUnit, usdRate } from "../src/salary.ts";
 import {
   InvestorSlug,
   between,
@@ -111,7 +111,7 @@ const Job = Schema.Struct({
   salary: Schema.NullOr(
     Schema.Struct({
       currency: Schema.Literals(["USD", "EUR", "JPY"]),
-      kind: Schema.Literals(["yearly", "onTarget", "hourly", "casual"]),
+      kind: PayUnit.fields.kind,
       max: Schema.Literals(PAY),
       min: Schema.Literals(PAY),
     })
@@ -186,7 +186,7 @@ const stepsOf = (job: Listed, end: "max" | "min") =>
   Math.round((job.salary?.[end] ?? 0) / stepOf(job));
 
 const worth = (job: Listed, steps: number) =>
-  job.salary && job.salary.kind !== "casual"
+  job.salary && (job.salary.kind === "yearly" || job.salary.kind === "hourly")
     ? steps * (stepOf(job) / 1000) * usdRate(job.salary.currency)
     : 0;
 

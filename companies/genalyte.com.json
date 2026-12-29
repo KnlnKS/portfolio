@@ -10,6 +10,9 @@
   "searched": "2026-12-08",
   "override": {
     "fallback": "private",
-    "why": "Its site is live promoting on-site blood testing, and no sale or shutdown is reported."
+    "backedBy": [
+      "khosla-ventures"
+    ],
+    "why": "Its site is live promoting on-site blood testing, and no sale or shutdown is reported. Khosla Ventures backing confirmed 2026-12-28 at https://www.genalyte.com/post/genalyte-raises-36-million-khosla-one-drop-blood-test"
   }
 }

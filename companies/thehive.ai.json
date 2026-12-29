@@ -9,10 +9,12 @@
     "8vc"
   ],
   "override": {
+    "name": "Deploy",
+    "description": "Deploy provides AI models for content moderation, visual search and generation.",
     "board": {
       "ats": "lever",
       "board": "hive"
     },
-    "why": "The Lever board hive is Hive, checked by hand: board is Deploy, and thehive.ai says Hive is now Deploy. thehive.ai links no board that discovery could find or confirm."
+    "why": "Hive is now Deploy on thehive.ai and on the Lever board hive. The site does not link the board."
   }
 }

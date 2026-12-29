@@ -6,5 +6,9 @@
   "investors": [
     "qualcomm-ventures"
   ],
-  "searched": "2026-12-25"
+  "searched": "2026-12-25",
+  "override": {
+    "status": "private",
+    "why": "Airspan announced its return to private ownership in October 2024 at https://airspan.com/news/airspan-completes-strategic-transition-for-long-term-success-secures-85-4-million-in-new-equity-financing/"
+  }
 }

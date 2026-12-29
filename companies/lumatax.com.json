@@ -6,5 +6,9 @@
   "investors": [
     "madrona"
   ],
-  "searched": "2026-12-19"
+  "searched": "2026-12-19",
+  "override": {
+    "status": "acquired",
+    "why": "Taxually acquired LumaTax. The parent lists jobs for the combined business. https://www.taxually.com/blog/luma-tax-has-joined-the-taxually-family"
+  }
 }

@@ -13,5 +13,11 @@
     "ats": "ashby",
     "board": "listenlabs"
   },
-  "searched": "2026-12-20"
+  "searched": "2026-12-20",
+  "override": {
+    "backedBy": [
+      "pear-vc"
+    ],
+    "why": "The company names Pear VC as an investor in its job posting, checked 2026-12-28 at https://jobs.ashbyhq.com/listenlabs/917e65e7-f11c-4e64-bb9d-71b12fd6ebcb"
+  }
 }

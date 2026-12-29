@@ -6,5 +6,12 @@
   "investors": [
     "y-combinator"
   ],
-  "searched": "2026-12-27"
+  "searched": "2026-12-27",
+  "override": {
+    "board": {
+      "ats": "listings",
+      "board": "https://smarthelio.com/careers/"
+    },
+    "why": "Open roles checked on 2026-12-29 at https://smarthelio.com/careers/"
+  }
 }

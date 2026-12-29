@@ -12,5 +12,11 @@
     "ats": "ashby",
     "board": "writer"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "backedBy": [
+      "salesforce-ventures"
+    ],
+    "why": "The company names Salesforce Ventures as an investor in its job posting, checked 2026-12-28 at https://jobs.ashbyhq.com/WRITER/ee1899eb-c7fd-4d40-bcc0-2be56fb42964"
+  }
 }

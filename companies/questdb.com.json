@@ -10,5 +10,12 @@
     "ats": "gem",
     "board": "questdb-com"
   },
-  "searched": "2026-12-25"
+  "searched": "2026-12-25",
+  "override": {
+    "board": {
+      "ats": "careers",
+      "board": "https://questdb.com/careers/"
+    },
+    "why": "The company lists openings at https://questdb.com/careers/ (checked 2026-12-28). Its previous feed did not surface these listings."
+  }
 }

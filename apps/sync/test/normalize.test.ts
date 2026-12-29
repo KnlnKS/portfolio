@@ -58,6 +58,112 @@ const placesOf = (title: string, ...names: readonly string[]) =>
   );
 
 describe("placed", () => {
+  it("pairs each city with its own arrangement when the feed names only one", () => {
+    const jobs = prepare(
+      [
+        posted({
+          description:
+            "<p>Chicago (Hybrid) or New York City (Remote) · Global remit</p>",
+          locations: [unaddressed("Chicago")],
+        }),
+      ],
+      0
+    );
+    expect(
+      jobs.map(({ locations, workplace }) => [locations[0]?.name, workplace])
+    ).toEqual([
+      ["Chicago", "hybrid"],
+      ["New York City", "remote"],
+    ]);
+  });
+
+  it("distinguishes a split schedule from remote flexibility in a title", () => {
+    expect(
+      normalized({
+        title: "Nurse Practitioner – Remote flexibility",
+        description:
+          "This is a hybrid full-time role based in our Sutter Office.",
+      })?.workplace
+    ).toBe("hybrid");
+  });
+
+  it("takes the reporting location from a role, skipping the employer's address", () => {
+    const [job] = prepare(
+      [
+        posted({
+          description:
+            "Based in Boston, MA, we design products. Based in Rochester, NY, and reporting to our COO, you will lead the business.",
+          locations: [unaddressed("United States")],
+        }),
+      ],
+      0
+    );
+    expect(job?.seat).toEqual([unaddressed("Rochester, NY")]);
+    expect(job?.workplace).toBeNull();
+  });
+
+  it("uses a mandatory full week at a specific office over a generic remote tag", () => {
+    const [prepared] = prepare(
+      [
+        posted({
+          description:
+            "The position requires 5 days on-site in our Mountain View, CA headquarters.",
+          locations: [unaddressed("Remote (US)")],
+        }),
+      ],
+      0
+    );
+    expect(prepared?.workplace).toBe("onsite");
+    expect(prepared?.seat).toStrictEqual([unaddressed("Mountain View, CA")]);
+  });
+  it.each([
+    [
+      "Job Location: Kabwe About the role: You will support our branches.",
+      "Kabwe",
+    ],
+    [
+      "We seek a manager based in Tampa, FL to own broker relationships.",
+      "Tampa, FL",
+    ],
+  ])("reads a role-specific base from %s", (description, expected) => {
+    expect(prepare([posted({ description })], 0)[0]?.seat).toEqual([
+      unaddressed(expected),
+    ]);
+  });
+
+  it("recovers the stated hiring regions when the board gives only a placeholder", () => {
+    const [job] = prepare(
+      [
+        posted({
+          description:
+            "This role is open to multiple locations across North America and Europe (including CA, NYC, & WA).",
+        }),
+      ],
+      0
+    );
+    expect(job?.otherwiseIn.map((x) => x.name)).toEqual([
+      "North America",
+      "Europe",
+    ]);
+  });
+
+  it("keeps the primary base and supplier options for a travel role lacking a feed location", () => {
+    const [job] = prepare(
+      [
+        posted({
+          description:
+            "This role is based in Costa Mesa (or open to you being based at or around our supplier sites, ie. Arkansas, Louisiana, Kentucky) but lives on the road.",
+        }),
+      ],
+      0
+    );
+    expect(job?.otherwiseIn.map(({ name }) => name)).toEqual([
+      "Costa Mesa",
+      "Arkansas",
+      "Louisiana",
+      "Kentucky",
+    ]);
+  });
   it("places a posting in the country its description hires in only when its locations name no place, and never as countrywide for it", () => {
     const hires = "<p>Candidates must be based in the United States.</p>";
     expect(
@@ -159,6 +265,30 @@ describe("normalize", () => {
       role("Software Engineer", "R&D")
     );
   });
+
+  it.each([
+    ["Area Collections Executive", "Corporate Risk", "", "finance"],
+    [
+      "Associate Vice President",
+      "",
+      "Managing the end-to-end sales process.",
+      "sales",
+    ],
+    ["CR Agent", "", "Hledáme Customer Relations Agenta", "customer"],
+    ["Sales Associate", "Retail", "", "retail"],
+    [
+      "Senior Manager, Supplier Performance",
+      "Customer Operations",
+      "",
+      "operations",
+    ],
+    ["Engagement Advisor", "Customer Operations", "", "customer"],
+  ])(
+    "resolves %s with the posting's context",
+    (title, department, description, expected) => {
+      expect(normalized({ title, description, department })?.fn).toBe(expected);
+    }
+  );
 
   it("reads a function from the posting's team before its department", () => {
     expect([

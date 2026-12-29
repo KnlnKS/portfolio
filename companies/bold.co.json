@@ -12,5 +12,12 @@
     "ats": "careers",
     "board": "https://jobs.bold.co/"
   },
-  "searched": "2026-12-26"
+  "searched": "2026-12-26",
+  "override": {
+    "board": {
+      "ats": "recruitee",
+      "board": "jobs.bold.co"
+    },
+    "why": "The Recruitee offers feed at jobs.bold.co/api/offers/ matches all 71 posting URLs and identifies 19 hybrid-only jobs lost on the HTML pages."
+  }
 }

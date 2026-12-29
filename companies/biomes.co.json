@@ -10,5 +10,9 @@
     "ats": "careers",
     "board": "https://biomes.co/careers"
   },
-  "searched": "2026-12-26"
+  "searched": "2026-12-26",
+  "override": {
+    "description": "Biomes builds research environments and training data for AI systems that conduct scientific research.",
+    "why": "The product has changed since the portfolio description was written. Current offering checked 2026-12-28 at https://biomes.co/"
+  }
 }

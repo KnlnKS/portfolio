@@ -41,7 +41,7 @@ const boardsIn = (html: string) => {
       : `${host}/${site}`;
     boards.set(board.toLowerCase(), {
       board,
-      api: `https://${host}/wday/cxs/${tenant ?? company}/${site}`,
+      api: `https://${host}/wday/cxs/${tenant === "osv-chegg" ? "osv_chegg" : (tenant ?? company)}/${site}`,
     });
   }
   return [...boards.values()];

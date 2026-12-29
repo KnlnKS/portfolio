@@ -14,6 +14,10 @@
     "aliases": [
       "transbnk.co.in"
     ],
-    "why": "Its site at tbx.co.in is titled 'TBX (formerly TransBnk) | Corporate Banking Infrastructure'."
+    "why": "Its site at tbx.co.in is titled 'TBX (formerly TransBnk) | Corporate Banking Infrastructure'. Open roles checked on 2026-12-29 at https://www.tbx.co.in/careers",
+    "board": {
+      "ats": "listings",
+      "board": "https://www.tbx.co.in/careers"
+    }
   }
 }

@@ -5,6 +5,23 @@ import {
 } from "@portfolio/core/salary";
 import type { Salary } from "@portfolio/core/salary";
 
+export const EARNINGS = /\b(?:ote|on[- ]target earnings)\b/iu;
+const TARGET_RANGE = /\b(?:on[- ]target earnings(?: \(ote\))?|ote) range\b/iu;
+
+export const earningsLabel = (
+  title: string,
+  ...notes: readonly (string | undefined)[]
+) =>
+  notes.some(
+    (note) =>
+      note &&
+      EARNINGS.test(note) &&
+      !/(?:\bnot (?:an? )?|%\s*)ote\b/iu.test(note) &&
+      (TARGET_RANGE.test(note) || !/\bbase\b/iu.test(note))
+  )
+    ? `${title} OTE`.trim()
+    : title;
+
 const RATES = [
   ["hour", HOURS_A_YEAR],
   ["week", 52],

@@ -11,7 +11,7 @@ import {
 } from "../http.ts";
 import { incremental, matches, placeName, unaddressed } from "./connector.ts";
 import type { AtsConnector } from "./connector.ts";
-import { annual } from "./stated-pay.ts";
+import { annual, earningsLabel, statedPay } from "./stated-pay.ts";
 import { jobPostingIn, stated } from "./structured.ts";
 
 const Components = Schema.Array(
@@ -21,6 +21,7 @@ const Components = Schema.Array(
     interval: maybe(Schema.String),
     maxValue: maybe(Schema.Number),
     minValue: maybe(Schema.Number),
+    summary: maybe(Schema.String),
   })
 );
 
@@ -45,6 +46,7 @@ const Board = Schema.Struct({
         Schema.Struct({
           compensationTiers: Schema.Array(
             Schema.Struct({
+              additionalInformation: maybe(Schema.String),
               components: maybe(Components),
               title: maybe(Schema.String),
             })
@@ -53,6 +55,7 @@ const Board = Schema.Struct({
       ),
       department: maybe(Schema.String),
       descriptionHtml: maybe(Schema.String),
+      employmentType: maybe(Schema.String),
       id: Schema.String,
       isListed: maybe(Schema.Boolean),
       isRemote: maybe(Schema.Boolean),
@@ -90,16 +93,30 @@ type Job = (typeof Board.Type)["jobs"][number];
 
 const payOf = ({ compensation }: Job) =>
   (compensation?.compensationTiers ?? []).flatMap(
-    ({ components, title: label = "" }) => {
+    ({ additionalInformation, components, title = "" }) => {
       const salary = components?.find(
         ({ compensationType }) => compensationType === "Salary"
       );
+      const summary = salary?.summary ?? "";
+      if (/^\$[\d,.]+K? base salary\b.*\bincentives\b/iu.test(summary)) {
+        const [base] = statedPay(summary);
+        if (base && base.currency === salary?.currencyCode) {
+          return [{ ...base, label: title }];
+        }
+      }
       return annual(
         salary?.minValue,
         salary?.maxValue,
         salary?.currencyCode,
         salary?.interval
-      ).map((pay) => ({ ...pay, label }));
+      ).map((pay) => ({
+        ...pay,
+        label: earningsLabel(
+          title,
+          salary?.summary,
+          additionalInformation?.match(/^OTE(?:\s+\d+\/\d+)?$/iu)?.[0]
+        ),
+      }));
     }
   );
 
@@ -171,6 +188,9 @@ export const ashby: AtsConnector = {
         jobs
           .filter((job) => job.isListed !== false)
           .map((job) => ({
+            casual:
+              job.employmentType === "Contract" ||
+              job.employmentType === "PartTime",
             department: job.department ?? job.team ?? "",
             description: job.descriptionHtml ?? "",
             id: job.id,

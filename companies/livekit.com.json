@@ -16,6 +16,9 @@
     "aliases": [
       "livekit.io"
     ],
-    "why": "Its site is live, now at livekit.com, with current voice and video products and no sale or shutdown reported."
+    "backedBy": [
+      "salesforce-ventures"
+    ],
+    "why": "Its site is live, now at livekit.com, with current voice and video products and no sale or shutdown reported. The company names Salesforce Ventures as an investor in its job posting, checked 2026-12-28 at https://jobs.ashbyhq.com/livekit/72d9c31e-2243-4526-bf3e-5f40e021a015"
   }
 }

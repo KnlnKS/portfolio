@@ -200,6 +200,26 @@ describe("effective", () => {
     ]);
   });
 
+  it.each([
+    { investors: [], expected: ["spark"] },
+    { investors: ["a16z", "spark", "neo"], expected: ["a16z", "spark"] },
+  ])(
+    "combines checked credits with $investors, excluding rejected ones",
+    ({ investors, expected }) => {
+      expect(
+        effective({
+          ...ACME,
+          investors,
+          override: {
+            backedBy: ["spark", "neo"],
+            notBackedBy: ["neo"],
+            why: "checked",
+          },
+        }).investors
+      ).toEqual(expected);
+    }
+  );
+
   it("tells a company in a person's words, credited to no firm", () => {
     const { describedBy, description } = effective({
       ...found,

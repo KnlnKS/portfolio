@@ -10,8 +10,11 @@
   ],
   "searched": "2026-12-20",
   "override": {
-    "status": "acquired",
-    "fallback": "acquired",
-    "why": "Salesforce bought EdgeSpring in June 2013; the domain is Salesforce's own site. Salesforce acquired EdgeSpring on 12 June 2013 for about $134 million."
+    "status": "public",
+    "board": {
+      "ats": "workday",
+      "board": "salesforce.wd12.myworkdayjobs.com/External_Career_Site"
+    },
+    "why": "Salesforce is the buyer of EdgeSpring and trades as NYSE CRM. https://investor.salesforce.com/stock-info/ https://salesforce.wd12.myworkdayjobs.com/External_Career_Site"
   }
 }

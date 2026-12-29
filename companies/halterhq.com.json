@@ -12,5 +12,11 @@
     "ats": "ashby",
     "board": "halter"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "backedBy": [
+      "founders-fund"
+    ],
+    "why": "The company names Founders Fund as an investor in its job posting, checked 2026-12-28 at https://jobs.ashbyhq.com/halter/57c3dc1b-14b5-49c5-99d5-284bf1937b2c"
+  }
 }

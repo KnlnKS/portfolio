@@ -6,5 +6,12 @@
   "investors": [
     "zeev-ventures"
   ],
-  "searched": "2026-12-15"
+  "searched": "2026-12-15",
+  "override": {
+    "board": {
+      "ats": "careers",
+      "board": "https://vicaro.com/careers"
+    },
+    "why": "The company lists openings at https://vicaro.com/careers (checked 2026-12-28)."
+  }
 }

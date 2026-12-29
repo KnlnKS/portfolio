@@ -3,7 +3,36 @@ import { describe, expect, it } from "@effect/vitest";
 import { classifyFunction } from "../src/function.ts";
 
 describe("classifyFunction", () => {
+  it("uses the corporate development specialty even when the reporting group is sales", () => {
+    expect(
+      classifyFunction("Senior Manager, Corporate Development", "Sales")
+    ).toBe("finance");
+  });
+  it("keeps data leadership in data when it reports into engineering", () => {
+    expect(
+      classifyFunction("Director, Data & AI", "Engineering", "Technology")
+    ).toBe("data");
+  });
   it.each([
+    [
+      "Director, Business Strategy & Operations, Office of the General Counsel",
+      "operations",
+    ],
+    ["Benefits and Payroll Manager", "people"],
+    ["Digital Accessibility Auditor", "engineering"],
+    ["CNC Machinist & Programmer", "trades"],
+    ["Director, Keynotes & Executive Presentations", "marketing"],
+    ["Manager of Complaints Team", "customer"],
+    ["Head of Product Development Engineering", "engineering"],
+    ["Údržbář/ka automatických linek", "trades"],
+    ["Data Full Stack", "data"],
+    ["AR&D - Metal Analysis Specialist", "research"],
+    ["Depositary Account Manager (AVP)", "finance"],
+    ["Workplace & Community Lead", "operations"],
+    ["Site Reliability Operations Analyst - Legal", "operations"],
+    ["Business Lead", "operations"],
+    ["Agent Behavior Strategist", "product"],
+    ["Quickflex Account Manager", "operations"],
     ["Senior Software Engineer, Payments", "engineering"],
     ["Solutions Engineer", "sales"],
     ["Product Manager, Growth", "product"],
@@ -173,6 +202,9 @@ describe("classifyFunction", () => {
   });
 
   it("falls back to the department", () => {
+    expect(
+      classifyFunction("Authentication Associate", "Authenticator Team")
+    ).toBe("operations");
     expect(classifyFunction("Wizard", "Engineering")).toBe("engineering");
     expect(classifyFunction("Wizard", "Client Advocacy")).toBe("customer");
     expect(classifyFunction("Wizard", "Cost of Revenue")).toBeNull();

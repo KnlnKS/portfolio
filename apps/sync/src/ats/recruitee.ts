@@ -57,11 +57,14 @@ const workplaceOf = ({ hybrid, remote }: Offer): Workplace | null => {
   return remote === true ? "remote" : null;
 };
 
+const hostOf = (board: string) =>
+  board.includes(".") ? board : `${board}.recruitee.com`;
+
 export const recruitee: AtsConnector = {
   ats: "recruitee",
   find: companiesAt(String.raw`recruitee\.com`),
   postings: (board) =>
-    fetchJson(`https://${board}.recruitee.com/api/offers/`, Offers).pipe(
+    fetchJson(`https://${hostOf(board)}/api/offers/`, Offers).pipe(
       Effect.map(({ offers }) =>
         offers.map((offer) => ({
           department: offer.department ?? "",

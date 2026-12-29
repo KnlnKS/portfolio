@@ -12,5 +12,10 @@
     "board": "ethon"
   },
   "guessed": true,
-  "searched": "2026-12-09"
+  "searched": "2026-12-09",
+  "override": {
+    "name": "Ethon",
+    "description": "Ethon helps manufacturers use industrial data to monitor processes, identify root causes and improve production.",
+    "why": "The company and hiring board use Ethon. EthonAI AG remains the legal name in the footer at https://www.ethon.com/"
+  }
 }

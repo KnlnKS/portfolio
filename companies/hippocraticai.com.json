@@ -13,5 +13,11 @@
     "ats": "ashby",
     "board": "hippocratic%20ai"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "backedBy": [
+      "capitalg"
+    ],
+    "why": "The company names CapitalG as an investor in its job posting, checked 2026-12-28 at https://jobs.ashbyhq.com/Hippocratic%20AI/da0eeadb-b509-4598-b2c0-be6d3408785b"
+  }
 }

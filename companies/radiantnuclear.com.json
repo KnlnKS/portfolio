@@ -13,6 +13,9 @@
       "ats": "ashby",
       "board": "radiant-industries"
     },
-    "why": "The Ashby board radiant-industries is Radiant, checked by hand: its postings describe Radiant's nuclear microreactors in El Segundo and match the job ids on radiantnuclear.com/careers. radiantnuclear.com links no board that discovery could find or confirm."
+    "backedBy": [
+      "founders-fund"
+    ],
+    "why": "The Ashby board radiant-industries is Radiant, checked by hand: its postings describe Radiant's nuclear microreactors in El Segundo and match the job ids on radiantnuclear.com/careers. radiantnuclear.com links no board that discovery could find or confirm. The company names Founders Fund as an investor in its job posting, checked 2026-12-28 at https://jobs.ashbyhq.com/radiant-industries/1400558a-5f08-452c-ad18-42378a3ae1f0"
   }
 }

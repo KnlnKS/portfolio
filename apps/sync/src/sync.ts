@@ -18,12 +18,10 @@ import { dateYCBoards } from "./yc-dates.ts";
 const isListed = Schema.is(CompanyStatus);
 
 const listed = (records: ReadonlyMap<string, CompanyRecord>) =>
-  addressed(records)
-    .filter(({ record }) => record.investors.length > 0)
-    .flatMap(({ domain, record, slug }) => {
-      const { status, ...company } = effective(record);
-      return isListed(status) ? [{ ...company, domain, slug, status }] : [];
-    });
+  addressed(records).flatMap(({ domain, record, slug }) => {
+    const { status, ...company } = effective(record);
+    return isListed(status) ? [{ ...company, domain, slug, status }] : [];
+  });
 
 export const sync = Effect.fn("sync")(function* sync(options: {
   readonly limit: number | undefined;

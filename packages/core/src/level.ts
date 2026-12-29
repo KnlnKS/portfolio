@@ -47,12 +47,12 @@ const RUNS_A_SHOP =
   /(?:\b(?:caf[eé]|shop|store|restaurant|guest)(?![a-rt-z])[^]*?){3}/u;
 
 const LEADS_PEOPLE =
-  /^(?:(?:senior|sr\.?|group|associate) )?manager\b|\b(?:engineering|engineer|design|team|people|store|area|regional|district|site|plant|branch|production|construction|sdr|bdr|sales development|group product|lead) manager\b|\b(?:team lead(?:er)?|supervisor|foreman)\b/u;
+  /^(?:(?:senior|sr\.?|group|associate) )?manager\b|\b(?:engineering|software development|engineer|design|team|people|store|area|regional|district|site|plant|branch|production|construction|sdr|bdr|sales development|group product|lead) manager\b|\b(?:team lead(?:er)?|supervisor|foreman|direct(?:eur|rice) (?:adjoint(?:e|\(e\))? )?de magasin)\b/u;
 
-const MAY_LEAD_PEOPLE = /\b(?:manager|director)\b/u;
+const MAY_LEAD_PEOPLE = /\b(?:manager|director|lead)\b/u;
 
 const SAYS_IT_LEADS_PEOPLE =
-  /\b(?:(?:your|with|manag\w*|lead\w*|coach\w*|develop\w*|motivat\w*|\d+\+?) direct reports\b|people management (?:experience|responsibilit\w*)|(?:includes?|with) people management\b|manag(?:e|ing) (?:a|your) team\b|lead(?:ing)? (?:a|your) team of \d+|(?:build|grow)(?:ing)?,? and (?:lead|manage|scale)(?:ing)? (?:a|your|the) team\b|manag(?:e|ing),? (?:coach(?:ing)?,? )?and develop (?:a |the |your )?(?:[\w-]+ ){0,3}?(?:team|direct reports?|people|individual contributors|staff)\b|supervis(?:e|ing) (?:a|the|your) (?:team|staff|crew)\b)/u;
+  /\b(?:(?:your|with|manag\w*|lead\w*|coach\w*|develop\w*|motivat\w*|\d+\+?) direct reports\b|people management (?:experience|responsibilit\w*)|people management: (?=oversee|manage|supervise|lead)|(?:includes?|with) people management\b|manag(?:e|ing) (?:a|your) team\b|lead(?:ing)? (?:a|your) team of \w+|lead and train (?:a |the )?(?:\w+ ){0,2}team|supervise and support (?:pharmacists|nurses|staff)|(?:build|grow)(?:ing)?,? and (?:lead|manage|scale)(?:ing)? (?:a|your|the) (?:skilled )?team\b|manag(?:e|ing),? (?:coach(?:ing)?,? )?and develop (?:a |the |your )?(?:[\w-]+ ){0,3}?(?:team|direct reports?|people|individual contributors|staff)\b|supervis(?:e|ing) (?:a|the|your) (?:team|staff|crew)\b)/u;
 
 const SAYS_IT_HAS_NO_REPORTS =
   /\bindividual contributor\b|\b(?:no|without(?: any)?(?: formal)?|not have) (?:direct reports|people management)|\bnot (?:to )?(?:a |include |involve )?(?:people )?manag(?:e|ement|er|ing)\b/u;
@@ -135,7 +135,11 @@ const yearsAsked = (description: string): number | undefined => {
 const byYears = (description: string): Level | undefined => {
   const years = yearsAsked(description);
   if (years === undefined) {
-    return undefined;
+    return /(?:^|[.!?]\s+|\n)(?:new|recent) grad(?:uate)?s (?:are )?welcome[!.]/imu.test(
+      description
+    )
+      ? "junior"
+      : undefined;
   }
   if (years <= MOST_YEARS_OF_A_JUNIOR) {
     return "junior";
@@ -150,6 +154,9 @@ interface Title {
 
 const read = (title: string): Title => {
   let text = title.toLowerCase();
+  if (text.includes("principal(e)") && /\bsenior\b/u.test(text)) {
+    text = text.replaceAll("principal(e)", "");
+  }
   for (const phrase of NAMES_NO_LEVEL) {
     text = text.replace(phrase, "");
   }

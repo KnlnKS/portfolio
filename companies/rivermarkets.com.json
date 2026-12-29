@@ -6,5 +6,12 @@
   "investors": [
     "y-combinator"
   ],
-  "searched": "2026-12-24"
+  "searched": "2026-12-24",
+  "override": {
+    "board": {
+      "ats": "listings",
+      "board": "https://www.rivermarkets.com/careers.html"
+    },
+    "why": "The company lists openings at https://www.rivermarkets.com/careers.html (checked 2026-12-28)."
+  }
 }

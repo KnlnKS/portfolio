@@ -8,5 +8,9 @@
     "insight-partners",
     "madrona"
   ],
-  "searched": "2026-12-26"
+  "searched": "2026-12-26",
+  "override": {
+    "status": "acquired",
+    "why": "Brinqa announced its acquisition of PlexTrac in August 2026. https://www.brinqa.com/news-room/brinqa-acquires-plextrac-ctem"
+  }
 }

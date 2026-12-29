@@ -51,6 +51,25 @@ const boardWith = (
   });
 
 describe("Workday", () => {
+  it.effect(
+    "uses the tenant ID from Chegg's Workday site for search",
+    Effect.fnUntraced(function* chegg() {
+      const host = "osv-chegg.wd5.myworkdayjobs.com";
+      const client = web(({ method }) =>
+        method === "POST"
+          ? Response.json({ total: 1, jobPostings: [job(1)] })
+          : detail()
+      );
+      const board = `${host}/Chegg`;
+      const jobs = yield* backfillWorkday(board).pipe(
+        Effect.provide([client.layer, memory().layer])
+      );
+      expect(client.asked[0]?.url).toBe(
+        `https://${host}/wday/cxs/osv_chegg/Chegg/jobs`
+      );
+      expect(jobs[0]?.url).toBe(`https://${board}${job(1).externalPath}`);
+    })
+  );
   it("keeps tenant, shard and site across locales and ignores application infrastructure", () => {
     expect(
       workday.find(`https://${HOST}/en-US/US_Careers/job/Here/Role_1

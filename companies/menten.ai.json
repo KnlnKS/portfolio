@@ -10,5 +10,12 @@
     "ats": "gem",
     "board": "menten-ai"
   },
-  "searched": "2026-12-27"
+  "searched": "2026-12-27",
+  "override": {
+    "board": {
+      "ats": "listings",
+      "board": "https://menten.ai/careers"
+    },
+    "why": "The company lists openings at https://menten.ai/careers (checked 2026-12-28). Its previous feed did not surface these listings."
+  }
 }

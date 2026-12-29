@@ -37,11 +37,13 @@ export const Ats = Schema.Literals([
   "paycor",
   "paylocity",
   "personio",
+  "phenom",
   "pinpoint",
   "polymer",
   "ukg",
   "zoho",
   "careers",
+  "listings",
   "yc",
 ]);
 export type Ats = typeof Ats.Type;
@@ -86,6 +88,7 @@ export const Pay = Schema.Struct({
 export type Pay = typeof Pay.Type;
 
 export const Posting = Schema.Struct({
+  casual: Schema.optional(Schema.Boolean),
   department: Schema.String,
   description: Schema.String,
   id: Schema.String,
@@ -138,7 +141,8 @@ export const postingsFile = ({ ats, board }: BoardRef) =>
 export const incremental = <Item extends { readonly id: string }, R>(
   ats: Ats,
   list: (board: string) => Effect.Effect<readonly Item[], SourceError, R>,
-  detail: (board: string, item: Item) => Effect.Effect<Posting, SourceError, R>
+  detail: (board: string, item: Item) => Effect.Effect<Posting, SourceError, R>,
+  tolerates?: (error: SourceError) => boolean
 ) =>
   Effect.fn(`${ats}.postings`)(function* postings(board: string) {
     const store = yield* Store;
@@ -166,9 +170,24 @@ export const incremental = <Item extends { readonly id: string }, R>(
         ),
       { concurrency: DETAILS_AT_ONCE }
     ).pipe(
-      Effect.flatMap(([, [failure]]) =>
-        failure ? Effect.fail(failure) : Effect.succeed(open())
-      ),
+      Effect.flatMap(([, failures]) => {
+        const [failure] = failures;
+        if (!failure) {
+          return Effect.succeed(open());
+        }
+        if (!tolerates || !failures.every(tolerates)) {
+          return Effect.fail(failure);
+        }
+        const jobs = open();
+        return jobs.length
+          ? Effect.as(
+              Effect.logWarning(
+                `${ats} board ${board} refused ${failures.length} details. Keeping ${jobs.length} jobs and retrying the refused pages next sync.`
+              ),
+              jobs
+            )
+          : Effect.fail(failure);
+      }),
       Effect.onError(() =>
         store.write(file, {
           published: saved?.published ?? null,

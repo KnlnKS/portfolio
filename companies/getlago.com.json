@@ -11,5 +11,9 @@
     "ats": "yc",
     "board": "lago"
   },
-  "searched": "2026-12-22"
+  "searched": "2026-12-22",
+  "override": {
+    "description": "Lago provides usage metering and billing software for companies that charge customers based on consumption.",
+    "why": "The product has changed since the portfolio description was written. Current offering checked 2026-12-28 at https://getlago.com/"
+  }
 }

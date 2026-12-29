@@ -16,6 +16,9 @@
   "searched": "2026-12-08",
   "override": {
     "fallback": "private",
-    "why": "Its site is live with current content, and no sale or shutdown is reported."
+    "backedBy": [
+      "sequoia"
+    ],
+    "why": "Its site is live with current content, and no sale or shutdown is reported. The company names Sequoia as an investor in its job posting, checked 2026-12-28 at https://jobs.ashbyhq.com/Applied%20Compute/4a7c8c85-0e9c-4e5b-8e94-409bce90f5df"
   }
 }

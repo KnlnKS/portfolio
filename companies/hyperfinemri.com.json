@@ -12,9 +12,10 @@
   },
   "searched": "2026-12-08",
   "override": {
+    "name": "Hyperfine, Inc.",
     "aliases": [
       "hyperfine.io"
     ],
-    "why": "hyperfine.io forwards here: domain change."
+    "why": "hyperfine.io redirects here. The company site names Hyperfine, Inc. and the hiring board says Hyperfine."
   }
 }

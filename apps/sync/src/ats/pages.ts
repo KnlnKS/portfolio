@@ -6,7 +6,7 @@ import { fetchPage, isRefusal, missing } from "../http.ts";
 import { incremental } from "./connector.ts";
 import type { Ats, Page, Posting } from "./connector.ts";
 import { asHtml, jobPostingsIn, stated } from "./structured.ts";
-import { jobIn, writtenOn } from "./written.ts";
+import { cardsOn, jobIn, writtenOn } from "./written.ts";
 import type { Told } from "./written.ts";
 
 const HREF = /<a\b[^>]*?\bhref=["']?([^"'\s>]+)/giu;
@@ -47,7 +47,8 @@ export const jobsListedOn = (pages: readonly Page[], isJob: Links) => {
     const linked = linksOn(page)
       .filter((link) => isJob(link, listing) && !NUMBERED.test(link.pathname))
       .map((link) => ({ id: withoutFragment(link) }));
-    return [...statedOn(page), ...linked];
+    const jobs = [...statedOn(page), ...linked];
+    return jobs.length ? jobs : cardsOn(page);
   });
   return [...new Map(listed.map((job) => [job.id, job])).values()];
 };
@@ -63,7 +64,7 @@ const nextAfter = (page: Page, listing: URL, number: number) =>
     );
   });
 
-const pagesOf = Effect.fnUntraced(function* pagesOf(url: string) {
+export const pagesOf = Effect.fnUntraced(function* pagesOf(url: string) {
   const first = yield* fetchPage(url);
   const listing = new URL(first.url);
   const pages = [first];

@@ -4,6 +4,7 @@ import { isOpening } from "../src/openings.ts";
 
 describe("isOpening", () => {
   it.each([
+    "Early Careers Community - Register Interest",
     "Sample Job",
     "test",
     " Dummy  Posting ",

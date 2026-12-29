@@ -50,6 +50,13 @@ const THIS_JOB_IS_REMOTE = [
 type Phrases = readonly (readonly [Workplace, readonly string[]])[];
 
 const SAID: Phrases = [
+  [
+    "hybrid",
+    [
+      String.raw`\bafter (?:passing )?probation,? (?:the|this) ${ROLE} is hybrid\b`,
+      String.raw`\b${ROLE} is based in [^.\n]{2,55} with hybrid flexibility\b`,
+    ],
+  ],
   ...WORKPLACES.map(
     (workplace) => [workplace, [String.raw`#li[-_ ]?${workplace}\b`]] as const
   ),
@@ -69,6 +76,8 @@ const SAID: Phrases = [
   [
     "hybrid",
     [
+      String.raw`\bwork hybrid \(${SOME_DAYS}${A_WEEK}\)`,
+      String.raw`(?:^|\. |\n)hybrid with (?:\w+ ){0,3}time (?:at|in) (?:the |our )?office\b`,
       String.raw`\bhybrid(?:[ -]remote)? (?:role|position)\b${NOT_A_MIX}`,
       String.raw`\bhybrid,? (?:(?:full|part)[- ]time|${SITE}|[\w]+-based|internship)(?:,? \w+){0,2} ${ROLE}\b`,
       String.raw`\b(?:is a|this) hybrid ${ROLE}\b${NOT_A_MIX}`,
@@ -86,6 +95,7 @@ const SAID: Phrases = [
     "remote",
     [
       String.raw`\bremote[- ]${ROLE}\b`,
+      String.raw`\bor remote within (?:the )?(?:us|u\.s\.|united states|canada|uk|eu)\b`,
       ...THIS_JOB_IS_REMOTE,
       String.raw`\b(?:role|position|job) (?:is|can be) (?:performed |done |based )?(?:fully |100% )?remote(?:ly)?\b`,
       String.raw`\b(?:location|workplace|work type)[:\s–-]{1,4}(?:\w+ ){0,2}remote\b`,
@@ -156,7 +166,7 @@ export const settledWorkplace = (
 };
 
 const NAMES_NO_WORKPLACE =
-  /\b(?:remote|hybrid|distributed) (?:sensing|cloud|systems?|computing|storage|ledgers?|generation|energy|teleoperation)\b/gu;
+  /\bremote flexibility\b|\b(?:remote|hybrid|distributed) (?:sensing|cloud|systems?|computing|storage|caching|ledgers?|generation|energy|teleoperation)\b/gu;
 
 const SPLIT_WEEK = new RegExp(
   String.raw`${SOME_DAYS}(?:${A_WEEK})? (?:in|on)[- ]`,
@@ -168,7 +178,11 @@ export const classifyWorkplace = (text: string): Workplace | null => {
   if (lower.includes("hybrid") || SPLIT_WEEK.test(lower)) {
     return "hybrid";
   }
-  if (/\bremote\b|works? from home|\bhome office\b|distributed/u.test(lower)) {
+  if (
+    /\bremote\b|télétravail complet possible|works? from home|\bhome office\b|distributed/u.test(
+      lower
+    )
+  ) {
     return "remote";
   }
   return /\b(?:on[-_ ]?site|in[- ]office)\b/u.test(lower) ? "onsite" : null;

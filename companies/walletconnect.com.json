@@ -13,9 +13,10 @@
   },
   "searched": "2026-12-24",
   "override": {
+    "name": "WalletConnect",
     "aliases": [
       "walletconnect.network"
     ],
-    "why": "walletconnect.network forwards here: WalletConnect network/foundation domain forwards to the WalletConnect company site (Reown rebranded back to WalletConnect); one org for jobs."
+    "why": "Reown rebranded to WalletConnect. walletconnect.network forwards to the company site."
   }
 }

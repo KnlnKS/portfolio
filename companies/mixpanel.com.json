@@ -11,5 +11,11 @@
     "ats": "greenhouse",
     "board": "mixpanel"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "backedBy": [
+      "sequoia"
+    ],
+    "why": "The company names Sequoia as an investor in its job posting, checked 2026-12-28 at https://job-boards.greenhouse.io/mixpanel/jobs/8511741"
+  }
 }

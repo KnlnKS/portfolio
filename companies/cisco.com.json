@@ -12,9 +12,13 @@
   },
   "searched": "2026-12-16",
   "override": {
+    "board": {
+      "ats": "phenom",
+      "board": "https://careers.cisco.com/global/en"
+    },
     "notBackedBy": [
       "kleiner-perkins"
     ],
-    "why": "Kleiner Perkins backed Cerent, which Cisco bought in 1999, and lists it at this site."
+    "why": "Cisco’s public careers sitemaps list its job pages even when Workday refuses the sync. Kleiner Perkins backed Cerent, which Cisco bought in 1999, and lists it at this site."
   }
 }

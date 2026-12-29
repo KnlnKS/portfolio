@@ -6,7 +6,7 @@ import { Schema } from "effect";
 
 import type { Pay } from "../src/ats/connector.ts";
 import { SOME_DOLLAR } from "../src/described-pay.ts";
-import { casually, salaryOf } from "../src/pay.ts";
+import { postingPay, salaryOf } from "../src/pay.ts";
 
 const shownAt = (
   pay: readonly Pay[],
@@ -123,13 +123,13 @@ describe("salaryOf", () => {
     ).toBe("$35–350k");
   });
 
-  it("reads such a range as its top alone when its bottom is no year's pay, or in money it cannot convert", () => {
+  it("withholds an implausible range instead of inventing a fixed salary at its ceiling", () => {
     expect(
       shown([{ currency: "USD", kind: "yearly", max: 100_000, min: 1200 }])
-    ).toBe("$100k");
+    ).toBe("");
     expect(
       shown([{ currency: "VND", kind: "yearly", max: 124_400, min: 8300 }])
-    ).toBe("VND 124k");
+    ).toBe("");
   });
 
   it("shows no pay below what a year of work pays anywhere, in dollars where it can tell", () => {
@@ -286,11 +286,112 @@ describe("salaryOf", () => {
   });
 });
 
-describe("casually", () => {
+it("does not use a dollar target to relabel an equal euro salary", () => {
+  const pay = postingPay(
+    { pay: [{ ...labelled("", 120, 275), currency: "EUR" }] },
+    "Sales",
+    "US on-target earnings: $120,000-$275,000."
+  );
+  expect(shown(pay, "EUR")).toBe("€120–275k");
+});
+
+const driverPay = (description: string) =>
+  postingPay({ pay: [] }, "Driver", description);
+
+it("keeps the hiring range separate from future earnings and non-guaranteed rates", () => {
+  expect(
+    shown(
+      driverPay(
+        "Our current hiring range for this role: $176,000– $220,000 OTE annually.\nBroader geographic salary bands\nZone 2): $176,000 – $264,000"
+      )
+    )
+  ).toBe("$176–220k OTE");
+  expect(
+    driverPay(
+      "Supporting our customers.\n$16.00/hr Paid Weekly\nPart time role with hours: Monday"
+    )[0]?.kind
+  ).toBe("casual");
+  expect(
+    shown(
+      driverPay(
+        "Per-visit rates plus additional pay for charting can exceed $60 an hour."
+      )
+    )
+  ).toBe("");
+});
+
+describe("postingPay", () => {
+  it.each([
+    [
+      "Base salary and uncapped commission for an expected OTE of $94,500 - $105,000.",
+      "$95–105k OTE",
+    ],
+    [
+      "Compensation Range: $190,000-$230,000.\nThe range represents total compensation, and may include incentive.",
+      "$190–230k total",
+    ],
+    [
+      "Pay transparency: $150,000 for base salary, depending on experience.",
+      "$150k",
+    ],
+  ])("recognizes the basis of %s", (description, expected) => {
+    expect(shown(driverPay(description))).toBe(expected);
+  });
+
+  it("carries a target earnings heading past the market name to the matching feed amounts", () => {
+    const amount = labelled("United States", 65, 75);
+    expect(
+      shown(
+        postingPay(
+          { pay: [amount, amount] },
+          "Installations Specialist",
+          "For this role, the on-target earnings (base pay + commissions) are:\nUnited States\n$65,000—$75,000 USD"
+        )
+      )
+    ).toBe("$65–75k OTE");
+  });
+  it.each([
+    [
+      "Compensation: $137,550 or $157,500 depending on experience.",
+      "$138–158k",
+    ],
+    [
+      "Total cash compensation for this position is $180,000-$225,000, inclusive of Base Salary of 50% and target Bonus or Commission of 50%.",
+      "$90–113k",
+    ],
+  ])("reads the full base pay from %s", (description, expected) => {
+    expect(shown(driverPay(description))).toBe(expected);
+  });
+  it("keeps a total cash label when the range is followed by equity", () => {
+    expect(shown(driverPay("Total comp:$140K–$230K + 0.3%–0.8% equity"))).toBe(
+      "$140–230k total"
+    );
+  });
+  it("does not count commission estimates or total compensation as a base", () => {
+    expect(
+      shown(
+        driverPay(
+          "Compensation Range: This is a commission-only position. The average agent earns $75,000-200,000+ per year."
+        )
+      )
+    ).toBe("");
+    expect(
+      shown(
+        driverPay(
+          "The estimated total compensation range for this position is $150,000 - $160,000 USD (base plus bonus)."
+        )
+      )
+    ).toBe("$150–160k total");
+    expect(
+      shown(
+        driverPay("The base salary range is $150,000 - $160,000, plus bonus.")
+      )
+    ).toBe("$150–160k");
+  });
   it("takes an hour's pay for less than a year's work as a rate alone, wherever the posting says so", () => {
     const hourly: Pay = { ...flat(104_000), kind: "hourly" };
     const kindOf = (title: string, description = "", pay = hourly) =>
-      casually([pay], title, description)[0]?.kind;
+      postingPay({ pay: [pay] }, title, description)[0]?.kind;
     expect([
       kindOf("Nurse Practitioner - PRN"),
       kindOf("Seasonal Retail Associate"),

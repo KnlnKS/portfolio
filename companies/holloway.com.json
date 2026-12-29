@@ -12,6 +12,7 @@
   "searched": "2026-12-08",
   "override": {
     "fallback": "private",
-    "why": "Its site is live with a current book catalog, and no sale or shutdown was found."
+    "why": "Its site is live with a current book catalog, and no sale or shutdown was found. The publisher at https://www.holloway.com/ is unrelated to the music software roles at https://job-boards.greenhouse.io/splice (2026-12-29).",
+    "board": null
   }
 }

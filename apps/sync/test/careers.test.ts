@@ -2,6 +2,7 @@ import { describe, expect, it } from "@effect/vitest";
 import { Effect } from "effect";
 
 import { careers } from "../src/ats/careers.ts";
+import { listings } from "../src/ats/listings.ts";
 import { Reading } from "../src/board.ts";
 import { openBoards } from "../src/last-read.ts";
 import { isOpening } from "../src/openings.ts";
@@ -54,7 +55,123 @@ const answering = (status: number) =>
     ])
   );
 
+const searchRow = (city: string) =>
+  `<table><tr data-job-url="/jobs/${city}"><td><a href="/jobs/${city}">Security Analyst</a></td><td class="job-search-results-location">${city}</td><td class="job-search-results-workplace-types">Hybrid</td></tr></table>`;
+
+describe("listings", () => {
+  it.effect(
+    "ignores lookalike company culture cards without a position link",
+    Effect.fnUntraced(function* positions() {
+      const url = "https://www.beryl8.com/en/careers/working-with-us";
+      const cards = ["Thrive in our culture", "Technical Developer"].map(
+        (title, i) =>
+          `<div class="card"><h5 class="card__title">${title}</h5><a href="${i ? "/en/careers/positions/20" : "/values"}">Read more</a></div>`
+      );
+      const jobs = yield* listings
+        .postings(url)
+        .pipe(Effect.provide(site({ [url]: cards.join("") }).layer));
+      expect(jobs.map((job) => job.title)).toEqual(["Technical Developer"]);
+    })
+  );
+  it.effect(
+    "reads a directly linked Lever job even when it is absent from the public list",
+    Effect.fnUntraced(function* detail() {
+      const url = "https://edera.dev/careers";
+      const link = "https://jobs.lever.co/edera/abc";
+      const [posting] = yield* listings.postings(url).pipe(
+        Effect.provide(
+          site({
+            [url]: `<div class="careers-list_item"><div class="text-weight-medium"><p>Director</p></div><a href="${link}">Details</a></div>`,
+            [link]:
+              '<div class="posting-categories"><div class="location">Seattle, WA</div><div class="workplaceTypes">Remote</div></div>',
+          }).layer
+        )
+      );
+      expect(posting).toMatchObject({
+        url: link,
+        locations: [{ name: "Seattle, WA" }],
+        workplace: "remote",
+      });
+    })
+  );
+  it.effect(
+    "reads location and working mode from the detail when the index carries only a title",
+    Effect.fnUntraced(function* locations() {
+      const url = "https://www.floodmapp.com/careers";
+      const [posting] = yield* listings.postings(url).pipe(
+        Effect.provide(
+          site({
+            [url]:
+              '<div><div><p>Account Executive</p></div><div><a href="/sales">Learn more</a></div></div>',
+            "https://www.floodmapp.com/sales":
+              "<nav><p>Products</p><p>Case Studies</p></nav><h2>Account Executive</h2><p>USA</p><p>Remote - Full-time</p>",
+          }).layer
+        )
+      );
+      expect(posting).toMatchObject({
+        locations: [{ name: "USA" }],
+        workplace: "remote",
+      });
+    })
+  );
+  it.effect(
+    "reads job rows across pages and keeps distinct locations even for the same title",
+    Effect.fnUntraced(function* cards() {
+      const url = "https://careers.rapid7.com/jobs/search";
+      const postings = yield* listings.postings(url).pipe(
+        Effect.provide(
+          site({
+            [url]: `${searchRow("Chicago")}<a href="?page=2">Next</a>`,
+            [`${url}?page=2`]: searchRow("London"),
+          }).layer
+        )
+      );
+      expect(postings).toMatchObject([
+        {
+          title: "Security Analyst",
+          workplace: "hybrid",
+          locations: [{ name: "Chicago" }],
+        },
+        {
+          url: "https://careers.rapid7.com/jobs/London",
+          locations: [{ name: "London" }],
+        },
+      ]);
+    })
+  );
+  it.effect(
+    "points applicants to the employer when application links are email only",
+    Effect.fnUntraced(function* email() {
+      const url = "https://www.outlit.ai/careers";
+      const postings = yield* listings.postings(url).pipe(
+        Effect.provide(
+          site({
+            [url]:
+              '<article><h3>Founding Engineer</h3><a href="mailto:hiring@example.com">Introduce yourself</a></article><article><h3>Company news</h3></article>',
+          }).layer
+        )
+      );
+      expect(postings).toMatchObject([{ title: "Founding Engineer", url }]);
+    })
+  );
+});
+
 describe("careers", () => {
+  it.effect(
+    "keeps inline roles with their own application controls and ignores adjacent marketing cards",
+    Effect.fnUntraced(function* cards() {
+      const postings = yield* reading({
+        [BOARD]: `
+    <div><div>Full time Remote</div><h3>Engineering &amp; Product</h3><p>Build infrastructure.</p><button>Apply</button><button>View role</button></div>
+    <div><div>Full time On-site</div><h3>Customer Success</h3><p>Help clients.</p><button>Apply</button><button>View role</button></div>
+    <div><h3>Our culture</h3><p>Work together.</p><button>Apply</button></div>`,
+      });
+      expect(postings).toMatchObject([
+        { title: "Engineering & Product", workplace: "remote", url: BOARD },
+        { title: "Customer Success", workplace: "onsite", url: BOARD },
+      ]);
+    })
+  );
   it.effect(
     "reads the jobs its careers page links, by their structured data or by what the page says",
     Effect.fnUntraced(function* jobs() {

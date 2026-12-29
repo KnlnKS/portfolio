@@ -10,5 +10,10 @@
     "ats": "teamtailor",
     "board": "jobs.treasure.ai"
   },
-  "searched": "2026-12-16"
+  "searched": "2026-12-16",
+  "override": {
+    "name": "Treasure AI",
+    "description": "Treasure AI combines customer data and AI agents to help businesses personalize marketing and customer experiences.",
+    "why": "The company announced its new name at https://www.treasure.ai/blog/treasure-ai-announcement"
+  }
 }

@@ -17,11 +17,13 @@ import { jobvite } from "./jobvite.ts";
 import { keka } from "./keka.ts";
 import { leapsome } from "./leapsome.ts";
 import { lever } from "./lever.ts";
+import { listings } from "./listings.ts";
 import { manatal } from "./manatal.ts";
 import { oracle } from "./oracle.ts";
 import { paycor } from "./paycor.ts";
 import { paylocity } from "./paylocity.ts";
 import { personio } from "./personio.ts";
+import { phenom } from "./phenom.ts";
 import { pinpoint } from "./pinpoint.ts";
 import { polymer } from "./polymer.ts";
 import { recruitee } from "./recruitee.ts";
@@ -53,11 +55,13 @@ export const connectors: Readonly<Record<Ats, AtsConnector>> = {
   keka,
   leapsome,
   lever,
+  listings,
   manatal,
   oracle,
   paycor,
   paylocity,
   personio,
+  phenom,
   pinpoint,
   polymer,
   recruitee,

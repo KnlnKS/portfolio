@@ -11,7 +11,11 @@ const COMPOUNDS: Rules = [
     "clinical",
     /\b(?:\w*therap(?:y|ist)|veterinary|patholog(?:y|ist)|surgical|physician|nursing) assistants?\b/u,
   ],
-  ["trades", /\bengineering tech(?:nician)?s?\b/u],
+  [
+    "operations",
+    /\b(?:quickflex account manager|workplace (?:&|and) community|site reliability operations analyst|business strategy (?:&|and) operations)\b/u,
+  ],
+  ["trades", /\b(?:engineering tech(?:nician)?s?|cnc machinists?)\b|údržbář/u],
   ["finance", /\b(?:tax|payroll|sox)(?: (?:&|and|[\w-]+)){0,2} compliance\b/u],
   [
     "operations",
@@ -21,15 +25,18 @@ const COMPOUNDS: Rules = [
     "sales",
     /\bforward deployed\b|\bbusiness developers?\b|\blegal engineer\w*/u,
   ],
-  ["finance", /\blegal entity\b/u],
-  ["product", /\bproduct managers?\b/u],
+  [
+    "finance",
+    /\b(?:area collections executive|legal entity|depositary account manager|manager,? corporate development)\b/u,
+  ],
+  ["product", /\b(?:product managers?|agent behavior strategist)\b/u],
   [
     "design",
     /\b(?:brand|communications?|content|events?|growth|marketing)(?: (?:&|and) \w+)? design(?:ers?)?\b(?! engineer)/u,
   ],
   [
     "engineering",
-    /\b(?:software (?:engineer\w*|developer|development)|(?:growth|events?|compliance|regulatory|privacy|ui|talent) (?:(?:software|test) )?(?:engineer\w*|developer))\b/u,
+    /\b(?:accessibility auditor|product development engineering|software (?:engineer\w*|developer|development)|(?:growth|events?|compliance|regulatory|privacy|ui|talent) (?:(?:software|test) )?(?:engineer\w*|developer))\b/u,
   ],
   [
     "engineering",
@@ -53,7 +60,10 @@ const COMPOUNDS: Rules = [
     /\b(?:(?:security|soc|cyber\w*|threat|forensics?|incident response|infosec|comsec|vulnerab\w*) (?:[\w&]+ ){0,2}analyst|information (?:systems? )?security|product security)\b/u,
   ],
   ["operations", /\bsecurity (?:officer|guard)\b/u],
-  ["marketing", /\banalyst relations\b/u],
+  [
+    "marketing",
+    /\b(?:analyst relations|keynotes (?:&|and) executive presentations)\b/u,
+  ],
   [
     "engineering",
     /^(?:(?:head|vp|vice president|director|chief) (?:of )?(?:applied )?ai|(?:applied )?ai(?: platform| algorithm| tech| team)* (?:lead|intern))$/u,
@@ -67,7 +77,7 @@ const TOPICS: Rules = [
   ],
   [
     "people",
-    /\b(?:recruit\w*|talent (?:acqui\w*|advisor|attraction|brand|communit\w*|coordinator|development|experience|management|network|operations|partner|programs?|sourc\w*|specialist|strateg\w*)|(?:head|director|vp|vice president|manager|lead),? (?:of )?talent|sourcer|people (?:&|and|analytics?|analyst|business|experience|onboarding|operations|ops|partner|programs?|systems|team)|(?:chief|director|head|vice president|vp),? (?:of )?people|human resources|hr|hrbp|hris|total rewards|(?:employee|new[- ]hire) onboarding)\b/u,
+    /\b(?:recruit\w*|talent (?:acqui\w*|advisor|attraction|brand|communit\w*|coordinator|development|experience|management|network|operations|partner|programs?|sourc\w*|specialist|strateg\w*)|(?:head|director|vp|vice president|manager|lead),? (?:of )?talent|sourcer|people (?:&|and|analytics?|analyst|business|experience|onboarding|operations|ops|partner|programs?|systems|team)|(?:chief|director|head|vice president|vp),? (?:of )?people|human resources|hr|hrbp|hris|benefits (?:&|and) payroll manager|total rewards|(?:employee|new[- ]hire) onboarding)\b/u,
   ],
   [
     "finance",
@@ -79,7 +89,7 @@ const TOPICS: Rules = [
   ],
   [
     "customer",
-    /\b(?:(?:customer|client) (?:success|support|experience|service|services|care|solutions|management)|support (?:engineer|specialist|agent|analyst)|technical support|implementations?|onboarding|technical account manage(?:r|ment)|csm)\b/u,
+    /\b(?:(?:customer|client) (?:success|support|experience|service|services|care|solutions|management)|support (?:engineer|specialist|agent|analyst)|technical support|complaints team|engagement advisor|implementations?|onboarding|technical account manage(?:r|ment)|csm)\b/u,
   ],
   [
     "retail",
@@ -100,11 +110,11 @@ const TOPICS: Rules = [
   ],
   [
     "data",
-    /\b(?:data (?:scientist|analyst|engineer|science)|analytics|(?:bi|insights?|quantitative|reporting|statistical) analyst|business intelligence)\b/u,
+    /\b(?:(?:director|head|vp),? data (?:&|and) ai|data (?:scientist|analyst|engineer|science|full stack)|analytics|(?:bi|insights?|quantitative|reporting|statistical) analyst|business intelligence)\b/u,
   ],
   [
     "research",
-    /\b(?:research\w*|scientist|economists?|\w*biologist|\w*chemist|\w*physicist|\w*statistic(?:s|ian))\b/u,
+    /\b(?:ar&d|research\w*|scientist|economists?|\w*biologist|\w*chemist|\w*physicist|\w*statistic(?:s|ian))\b/u,
   ],
   [
     "engineering",
@@ -360,7 +370,7 @@ const WITHOUT_A_DEPARTMENT: Rules = [
   ],
   [
     "operations",
-    /\b(?:packing|water spider|storekeeper|spare parts|(?:branch|station|center|practice) manager|branch head|project controls|permit|(?:economic|land|solar) development|data entry|transportes?)\b|経営企画/u,
+    /\b(?:authenticator team|business lead|packing|water spider|storekeeper|spare parts|(?:branch|station|center|practice) manager|branch head|project controls|permit|(?:economic|land|solar) development|data entry|transportes?)\b|経営企画/u,
   ],
 ];
 
@@ -402,6 +412,12 @@ export const classifyFunction = (
   const teams = groups.map((group) =>
     group.toLowerCase().replace(DESIGN_AMONG_OTHERS, "")
   );
+  if (
+    /^sales associate\b/u.test(lower) &&
+    teams.some((group) => /^retail\b/u.test(group))
+  ) {
+    return "retail";
+  }
   const inTeams = (rules: Rules) => teams.map((team) => [team, rules] as const);
   const readings: readonly (readonly [string, Rules])[] = [
     [lead, TITLE_RULES],

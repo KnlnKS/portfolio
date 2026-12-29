@@ -6,5 +6,12 @@
   "investors": [
     "a16z"
   ],
-  "searched": "2026-12-26"
+  "searched": "2026-12-26",
+  "override": {
+    "board": {
+      "ats": "listings",
+      "board": "https://mvmnt.io/careers"
+    },
+    "why": "Open roles checked on 2026-12-29 at https://mvmnt.io/careers"
+  }
 }

@@ -11,5 +11,11 @@
     "ats": "ashby",
     "board": "endurance-energy"
   },
-  "searched": "2026-12-10"
+  "searched": "2026-12-10",
+  "override": {
+    "backedBy": [
+      "founders-fund"
+    ],
+    "why": "The company names Founders Fund as an investor in its job posting, checked 2026-12-28 at https://jobs.ashbyhq.com/endurance-energy/9bd9c56d-475c-40a2-ac80-5bd36642f520"
+  }
 }

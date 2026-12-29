@@ -14,6 +14,10 @@
     "aliases": [
       "dipolelabs.com"
     ],
-    "why": "Renamed Dipole Labs to Dipole; dipolelabs.com forwards to dipole.com."
+    "board": {
+      "ats": "listings",
+      "board": "https://dipole.com/careers"
+    },
+    "why": "Renamed Dipole Labs to Dipole; dipolelabs.com forwards to dipole.com. The company lists openings at https://dipole.com/careers (checked 2026-12-28)."
   }
 }

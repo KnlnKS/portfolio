@@ -12,21 +12,51 @@ import { decodeHTML } from "entities";
 import { unaddressed } from "./ats/connector.ts";
 import type { Location, Pay, Posting } from "./ats/connector.ts";
 import { describedCountry } from "./described-country.ts";
-import { describedPay } from "./described-pay.ts";
 import { plainText } from "./description.ts";
-import { casually, salaryOf } from "./pay.ts";
+import { postingPay, salaryOf } from "./pay.ts";
 import type { Located } from "./places.ts";
 
 const COPIED = /^Copy of | \(copy\)$/gu;
 const SEAT =
   /\b(?:[Rr]elocat\w+ to|[Bb]ased in)(?: the)? (\p{Lu}[^()–,;|]*)|(?:[(|–]| -) ?(\p{Lu}[^()–,;|]*?)[ ‑-][Bb]ased\b/u;
 
+const REPORTING_LOCATION =
+  /\b[Bb]ased in (\p{Lu}[\p{L} .'-]{1,47}, [A-Z]{2})(?=,? (?:and )?reporting to\b| to (?:own|lead|manage)\b)/u;
+
+const JOB_LOCATION =
+  /^Job Location: (\p{Lu}[\p{L} .'-]{1,45}?)(?= About the role:|$)/mu;
+
+const REQUIRED_OFFICE =
+  /\b(?:position|role|job) requires (?:5|five) days on[- ]?site in (?:our |the )?([\p{L} .'-]{2,48}, [A-Z]{2}) (?:headquarters|office)\b/iu;
+
 const bare = (name: string | null | undefined) =>
   name ? [unaddressed(name)] : [];
 
-const seatIn = (title: string) => {
+const BASES =
+  /\b[Tt]his (?:role|position) is based in ([A-Z][\p{L} -]{1,45}) \(or [^()\n]{1,80}\bsites?, (?:i\.?e\.|e\.?g\.)[,]? ([A-Z][\p{L} ,.-]{1,100})\)/u;
+
+const alternativeLocations = (description: string, place: string | null) => {
+  if (
+    /\bopen to multiple locations across North America and Europe\b/iu.test(
+      description
+    )
+  ) {
+    return ["North America", "Europe"].map(unaddressed);
+  }
+  const [, base, others] = BASES.exec(description) ?? [];
+  return base && others
+    ? [base, ...others.split(/, (?:and |or )?/u)].map(unaddressed)
+    : bare(describedCountry(description) ?? place);
+};
+
+const seatIn = (title: string, description: string) => {
   const [, relocated, based] = SEAT.exec(title) ?? [];
-  return bare(relocated ?? based);
+  return bare(
+    relocated ??
+      based ??
+      REPORTING_LOCATION.exec(description)?.[1] ??
+      JOB_LOCATION.exec(description)?.[1]
+  );
 };
 
 const TITLE_TAIL = /^(.*?)\s*(?:\(([^()]*)\)|[-–—|,:]\s*([^-–—|:()]+))$/u;
@@ -59,6 +89,13 @@ interface Prepared {
   readonly workplace: Workplace | null;
 }
 
+const describedFunction = (description: string) => {
+  if (/\bcustomer relations agent/iu.test(description)) {
+    return "customer";
+  }
+  return /\bend-to-end sales process\b/iu.test(description) ? "sales" : null;
+};
+
 const postedBy = (at: Posting["postedAt"], now: number) =>
   at === undefined
     ? null
@@ -67,46 +104,63 @@ const postedBy = (at: Posting["postedAt"], now: number) =>
         onSome: (made) => Math.min(now, DateTime.toEpochMillis(made)),
       });
 
+const HYBRID_OR_REMOTE =
+  /^(\p{Lu}[\p{L} .'-]{1,45}) \([Hh]ybrid\) or (\p{Lu}[\p{L} .'-]{1,45}) \([Rr]emote\)(?= [·|–—-]|$)/mu;
+
+const readPosting = (posting: Posting) => {
+  const description = plainText(posting.description);
+  const title = oneLine(decodeHTML(posting.title)).replaceAll(COPIED, "");
+  if (description.includes(") or ")) {
+    const [, office, remote] = HYBRID_OR_REMOTE.exec(description) ?? [];
+    if (office && remote && office !== remote) {
+      const option = (city: string, workplace: Workplace) => ({
+        description,
+        posting: { ...posting, locations: bare(city), workplace },
+        title,
+      });
+      return [option(office, "hybrid"), option(remote, "remote")];
+    }
+  }
+  return { description, posting, title };
+};
+
 export const prepare = (
   postings: readonly Posting[],
   now: number,
   place: string | null = null
 ): Prepared[] => {
-  const read = postings.map((posting) => ({
-    description: plainText(posting.description),
-    posting,
-    title: oneLine(decodeHTML(posting.title)).replaceAll(COPIED, ""),
-  }));
+  const read = postings.flatMap(readPosting);
   return Array.zipWith(
     read,
     classifyLevels(read),
     ({ description, posting, title }, level) => {
+      const office = REQUIRED_OFFICE.exec(description)?.[1];
       const department = oneLine(posting.department);
       return {
         department,
         job: {
-          fn: classifyFunction(title, oneLine(posting.team ?? ""), department),
+          fn:
+            classifyFunction(title, oneLine(posting.team ?? ""), department) ??
+            describedFunction(description),
           level,
           postedAtMillis: postedBy(posting.postedAt, now),
           title,
           url: posting.url,
         },
         locations: posting.locations,
-        otherwiseIn: bare(describedCountry(description) ?? place),
-        pay: casually(
-          posting.pay.length > 0 ? posting.pay : describedPay(description),
-          title,
-          description
-        ),
-        seat: seatIn(title),
-        workplace: settledWorkplace(
-          posting.workplace ??
-            namedWorkplace(
-              title,
-              posting.locations.map(({ name }) => name).join(" ")
+        otherwiseIn: alternativeLocations(description, place),
+        pay: postingPay(posting, title, description),
+        seat: office ? bare(office) : seatIn(title, description),
+        workplace: office
+          ? "onsite"
+          : settledWorkplace(
+              posting.workplace ??
+                namedWorkplace(
+                  title,
+                  posting.locations.map(({ name }) => name).join(" ")
+                ),
+              description
             ),
-          description
-        ),
       };
     }
   );

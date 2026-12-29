@@ -77,8 +77,12 @@ describe("classifyLevels", () => {
     ["Senior Business Development Representative", "senior"],
     ["Account Development Representative II", "mid"],
     ["Field Enablement Manager - BDR & SMB", "mid"],
+    ["Directrice/Directeur Adjoint(e) de Magasin", "manager"],
     ["Business Development Manager", "mid"],
     ["Emerging Talent & Onboarding Program Manager", "mid"],
+    ["Directeur de comptes principal(e) / Senior Account Executive", "senior"],
+    ["Analyste principal(e) en information financière", "staff"],
+    ["Senior Robotics Engineer / Ingénieur principal(e)", "senior"],
     ["Senior Member of Technical Staff", "senior"],
     ["Staff Accountant", "mid"],
     ["General Counsel", "mid"],
@@ -151,7 +155,23 @@ describe("classifyLevels", () => {
     expect(classifyLevel(title)).toBe(level);
   });
 
+  it("uses an explicit invitation to new graduates only without a grade or minimum experience", () => {
+    expect(classifyLevel("Dietitian", "New grads welcome!")).toBe("junior");
+    expect(
+      classifyLevel(
+        "Dietitian",
+        "New grads welcome to apply for other openings. 5 years of experience required."
+      )
+    ).toBe("senior");
+    expect(classifyLevel("Dietitian", "No new grads welcome.")).toBe("mid");
+  });
   it("counts a manager as one only when the title or the description says they lead people", () => {
+    expect(
+      classifyLevel(
+        "Sr. Clinical Operations Manager",
+        "People Management: Oversee daily operations."
+      )
+    ).toBe("manager");
     expect(classifyLevel("Product Marketing Manager")).toBe("mid");
     expect(classifyLevel("Product Marketing Manager", leadsATeam)).toBe(
       "manager"
@@ -172,6 +192,22 @@ describe("classifyLevels", () => {
     }
     expect(classifyLevel("Account Director")).toBe("senior");
     expect(classifyLevel("Software Engineer", leadsATeam)).toBe("mid");
+  });
+
+  it.each([
+    ["Operations Manager", "Lead and train a dedicated facility team."],
+    [
+      "Clinical Pharmacy Manager",
+      "You will supervise and support pharmacists.",
+    ],
+    ["Strategy Lead", "You'll lead a team of policy strategists."],
+    ["Regional Lead", "Build and lead a skilled team."],
+    [
+      "Software Development Manager",
+      "Responsible for leading, developing, and scaling our software development teams.",
+    ],
+  ])("recognizes staff supervision by a %s", (title, description) => {
+    expect(classifyLevel(title, description)).toBe("manager");
   });
 
   it("counts a sales director as an executive only when the description gives them sellers to lead", () => {

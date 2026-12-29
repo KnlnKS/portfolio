@@ -6,5 +6,12 @@
   "investors": [
     "y-combinator"
   ],
-  "searched": "2026-12-22"
+  "searched": "2026-12-22",
+  "override": {
+    "board": {
+      "ats": "listings",
+      "board": "https://www.ycombinator.com/companies/kenley/jobs/tsr9iXv-full-stack-software-engineer"
+    },
+    "why": "The company lists openings at https://www.ycombinator.com/companies/kenley/jobs/tsr9iXv-full-stack-software-engineer (checked 2026-12-28)."
+  }
 }

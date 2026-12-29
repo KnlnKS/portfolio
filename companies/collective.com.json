@@ -12,6 +12,9 @@
   "searched": "2026-12-13",
   "override": {
     "fallback": "private",
-    "why": "Its site is live; it bought Open Ledger in April 2026 and launched an Insurance Center in July 2026."
+    "backedBy": [
+      "general-catalyst"
+    ],
+    "why": "Its site is live; it bought Open Ledger in April 2026 and launched an Insurance Center in July 2026. The company names General Catalyst as an investor in its job posting, checked 2026-12-28 at https://jobs.ashbyhq.com/collective/ff285c28-960d-4f99-a798-5c86d65ee9a9"
   }
 }

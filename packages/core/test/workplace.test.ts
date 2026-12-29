@@ -17,6 +17,21 @@ const WEEKDAYS = [
 ] as const;
 
 describe("describedWorkplace", () => {
+  it.each([
+    [
+      "Ability to work hybrid (3 days per week) out of our headquarters office.",
+      "hybrid",
+    ],
+    [
+      "At first you will be fully in person. After passing probation, the role is hybrid.",
+      "hybrid",
+    ],
+    ["This role is based in Lehi, Utah, with hybrid flexibility.", "hybrid"],
+    ["Palo Alto, California, or remote within the US.", "remote"],
+  ])("recognizes the offered work arrangement in %s", (text, expected) => {
+    expect(describedWorkplace(text)).toBe(expected);
+  });
+
   it("reads days in the office, or a hybrid policy, as hybrid", () => {
     expect(
       [
@@ -47,6 +62,11 @@ describe("describedWorkplace", () => {
 
   it("finds the line that says so wherever it stands in the description", () => {
     for (const [said, workplace] of [
+      ["Hybrid with meaningful time at the office in Stockholm.", "hybrid"],
+      [
+        "Based in Stockholm. Hybrid with meaningful time at the office.",
+        "hybrid",
+      ],
       ["Location:\nRemote", "remote"],
       ["Work two days from home.", "hybrid"],
       ["Spend three days at our hub.", "hybrid"],
@@ -281,8 +301,19 @@ describe("namedWorkplace", () => {
         ["Analyst I (Hybrid, Austin)", "USA - Remote"],
         ["Account Executive - Hybrid", "Remote (United States)"],
         ["Family Physician - 4 days in clinic, 1 day remote", "Boston, MA"],
+        ["Support (Télétravail complet possible - Brest)", "Brest"],
+        ["Engineer, Distributed Caching", "Seattle"],
         ["Zero Day Engineer", "Austin, TX"],
       ].map(([title = "", places = ""]) => namedWorkplace(title, places))
-    ).toStrictEqual(["onsite", "remote", "hybrid", "hybrid", "hybrid", null]);
+    ).toStrictEqual([
+      "onsite",
+      "remote",
+      "hybrid",
+      "hybrid",
+      "hybrid",
+      "remote",
+      null,
+      null,
+    ]);
   });
 });

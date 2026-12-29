@@ -1,4 +1,5 @@
 import { describe, expect, it } from "@effect/vitest";
+import { formatSalary, thousandsUsd } from "@portfolio/core/salary";
 import { Effect } from "effect";
 
 import { greenhouse } from "../src/ats/greenhouse.ts";
@@ -30,6 +31,63 @@ const read = (jobs: readonly object[]) =>
     );
 
 describe("greenhouse", () => {
+  it.effect(
+    "separates enumerated states without splitting city and state pairs",
+    Effect.fnUntraced(function* states() {
+      const jobs = yield* read([
+        job(1, "Illinois, Missouri, Alabama, Louisiana, or Tennessee"),
+        job(2, "Boston, MA, or Austin, TX"),
+      ]);
+      expect(jobs.map((x) => x.locations.map((y) => y.name))).toEqual([
+        ["Illinois", "Missouri", "Alabama", "Louisiana", "Tennessee"],
+        ["Boston, MA, or Austin, TX"],
+      ]);
+    })
+  );
+
+  it.effect(
+    "keeps the quoted amount when the board gives two possible pay types",
+    Effect.fnUntraced(function* conditional() {
+      const [posting] = yield* read([
+        {
+          ...job(1, "Boston"),
+          pay_input_ranges: [
+            {
+              currency_type: "USD",
+              max_cents: 20_000_000,
+              title: "Zone 2 Pay Range",
+              blurb:
+                "Salary range for non-commissionable roles or on-target earnings for commissionable roles.",
+            },
+          ],
+        },
+      ]);
+      const [pay] = posting?.pay ?? [];
+      expect(formatSalary(150, 200, pay)).toBe("$150–200k base or OTE");
+      expect(pay && thousandsUsd(pay)).toBe(0);
+    })
+  );
+  it.effect(
+    "recognizes a range described as OTE even when it includes base pay",
+    Effect.fnUntraced(function* earnings() {
+      const [posting] = yield* read([
+        {
+          ...job(1, "Boston"),
+          pay_input_ranges: [
+            {
+              currency_type: "USD",
+              max_cents: 30_000_000,
+              title: "Estimated Annual Pay Range",
+              blurb:
+                "<p>Below is the annual on-target earnings (OTE) range, comprised of base compensation and commissions.</p>",
+            },
+          ],
+        },
+      ]);
+      expect(posting?.pay[0]?.label).toContain("OTE");
+    })
+  );
+
   it.effect(
     "takes a job's offices as its places only when its location names just a workplace",
     Effect.fnUntraced(function* runs() {

@@ -12,6 +12,10 @@
     "aliases": [
       "fact-base.jp"
     ],
-    "why": "Renamed Fact Base Inc. to Fact Base; fact-base.jp forwards to fact-base.com."
+    "board": {
+      "ats": "listings",
+      "board": "https://hrmos.co/pages/fact-base/jobs"
+    },
+    "why": "Renamed Fact Base Inc. to Fact Base; fact-base.jp forwards to fact-base.com. The company lists openings at https://hrmos.co/pages/fact-base/jobs (checked 2026-12-28). The HRMOS job list rendered 26 positions in HTML, though the sync client received HTTP 403."
   }
 }

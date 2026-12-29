@@ -6,5 +6,12 @@
   "investors": [
     "a16z"
   ],
-  "searched": "2026-12-24"
+  "searched": "2026-12-24",
+  "override": {
+    "board": {
+      "ats": "listings",
+      "board": "https://app.universal.xyz/careers"
+    },
+    "why": "Open roles checked on 2026-12-29 at https://app.universal.xyz/careers"
+  }
 }

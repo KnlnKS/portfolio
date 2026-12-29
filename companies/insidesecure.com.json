@@ -6,5 +6,10 @@
   "investors": [
     "qualcomm-ventures"
   ],
-  "searched": "2026-12-26"
+  "searched": "2026-12-26",
+  "override": {
+    "name": "Verimatrix",
+    "description": "Verimatrix provides content protection and digital security software.",
+    "why": "Inside Secure took the Verimatrix name after the acquisition, as confirmed at https://www.verimatrix.com/newsroom/verimatrix-completes-sale-of-its-silicon-ip-business-unit-to-rambus/"
+  }
 }

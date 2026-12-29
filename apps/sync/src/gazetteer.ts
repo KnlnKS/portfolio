@@ -129,6 +129,7 @@ const CITY_NICKNAMES: Readonly<Record<string, readonly string[]>> = {
     "SF Bay Area",
     "Silicon Valley",
   ],
+  "St. Louis, MO": ["Saint Louis"],
   "Tel Aviv, Israel": ["TLV"],
 };
 

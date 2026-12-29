@@ -11,5 +11,11 @@
     "ats": "ashby",
     "board": "versemedical"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "backedBy": [
+      "general-catalyst"
+    ],
+    "why": "The company names General Catalyst as an investor in its job posting, checked 2026-12-28 at https://jobs.ashbyhq.com/versemedical/759e012d-08f6-42c8-8ec4-0f802c7ac9e5"
+  }
 }

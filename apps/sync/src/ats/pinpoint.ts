@@ -27,6 +27,7 @@ const Postings = Schema.Struct({
         Schema.Struct({
           city: maybe(Schema.String),
           name: maybe(Schema.String),
+          province: maybe(Schema.String),
         })
       ),
       skills_knowledge_expertise: maybe(Schema.String),
@@ -54,8 +55,12 @@ export const pinpoint: AtsConnector = {
           id: job.id,
           locations: [
             {
-              address: job.location?.city ?? "",
-              name: placeName(job.location?.city, job.location?.name),
+              address: placeName(job.location?.city, job.location?.province),
+              name: placeName(
+                job.location?.city,
+                job.location?.province,
+                job.location?.name
+              ),
             },
           ],
           pay: job.compensation_visible

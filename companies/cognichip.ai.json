@@ -8,6 +8,10 @@
   "searched": "2026-12-18",
   "override": {
     "fallback": "private",
-    "why": "Its site is live with current products and no sale or shutdown is reported."
+    "why": "Its site is live with current products and no sale or shutdown is reported. Open roles checked on 2026-12-29 at https://www.cognichip.ai/careers",
+    "board": {
+      "ats": "listings",
+      "board": "https://www.cognichip.ai/careers"
+    }
   }
 }

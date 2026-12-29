@@ -9,6 +9,9 @@
       "ats": "greenhouse",
       "board": "devrev"
     },
-    "why": "The Greenhouse board devrev is DevRev, hiring in India, checked by hand. It never names devrev.ai, so a guess at it cannot be confirmed. Its site is live and no sale or shutdown is reported."
+    "backedBy": [
+      "khosla-ventures"
+    ],
+    "why": "The Greenhouse board devrev is DevRev, hiring in India, checked by hand. It never names devrev.ai, so a guess at it cannot be confirmed. Its site is live and no sale or shutdown is reported. Khosla Ventures backing confirmed 2026-12-28 at https://devrev.ai/blog/devrev-launches-with-dollar50-million-in-seed-funding-and-a-dev-centric-crm-for-the-product-led-growth-era"
   }
 }

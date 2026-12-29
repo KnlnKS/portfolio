@@ -1,7 +1,7 @@
 import { CONVERTIBLE } from "@portfolio/core/salary";
 
 import type { Pay } from "./ats/connector.ts";
-import { written } from "./ats/stated-pay.ts";
+import { EARNINGS, written } from "./ats/stated-pay.ts";
 
 export const SOME_DOLLAR = "$";
 
@@ -27,7 +27,7 @@ const RANGE = new RegExp(
     String.raw`(?:(?<sign>${SIGN})\s?|(?!401[Kk(])(?=\d[\d,.\s]*\d{3}|\d+[Kk])|(?!\d[\d.]*[^\d$€£₹¥]*${SIGN}\s?\d))`,
     String.raw`${amount("low")},?`,
     String.raw`${A_PERIOD}(?:\s?(?<lowCode>${SIGN_AFTER}))?${A_PERIOD}${IN_THE_LOWEST_MARKET}`,
-    String.raw`(?:\s*(?:[-–—]{1,2}|(?:to|TO|and)\b)\s*(?:up to\s)?|\s(?=${SIGN}\d{2,3},\d{3}))`,
+    String.raw`(?:\s*(?:[-–—]{1,2}|(?:to|TO|and|or)\b)\s*(?:up to\s)?|\s(?=${SIGN}\d{2,3},\d{3}))`,
     String.raw`(?:(?<highSign>${SIGN})\s?)?${amount("high")}${NOT_A_COUNT_OF_TIME}(?:\s?(?<code>${SIGN_AFTER}))?${BEFORE_TAX}`,
     String.raw`(?:\s?(?:\/|per|an?)?\s?(?<period>${PERIOD}))?`,
   ].join(""),
@@ -50,7 +50,7 @@ const SURELY_OF_PAY =
   /\b(?:(?:base|starting|annual|hourly) (?:pay|rate|salary|wage|compensation)|(?:pay|salary|compensation|hiring) (?:range|rate))\b|\b(?:pay|salary|compensation): ?$|💰\s*$/iu;
 const BY_THE_YEAR = /^(?:year|yr|annum|annual)$/u;
 const NOT_OF_PAY =
-  /\b(?:revenue|arr|acv|aum|raised|funding|deals?|quotas?|budgets?|contracts?|valuation|series [a-e]|stipends?|reimburse\w*|allowance|referral|sign-?on|bonus of|loans?|assets|transactions?|customers?|clients?)\b/iu;
+  /\b(?:revenue|arr|acv|aum|raised|funding|deals?|quotas?|budgets?|contracts?|valuation|series [a-e]|stipends?|reimburse\w*|allowance|referral|sign-?on|commission[- ]only|bonus of|loans?|assets|transactions?|customers?|clients?)\b/iu;
 const WHAT_A_SELLER_BRINGS_IN =
   /^(?:ly)?\s*(?:(?:annual|contract|new|recurring|sales|yearly)\s)*(?:arr|acv|bookings|budgets?|quotas?|revenues?|sales|value)\b/iu;
 const RATE = /\b(?:hourly|weekly|monthly)\b/iu;
@@ -69,8 +69,9 @@ const BASE_WITHIN_A_TOTAL = new RegExp(
 );
 
 const EXTRA_BEFORE =
-  /\b(?:bonus(?:es)?|commissions?|equity|grants?|variable|perks?|learning|lunch(?:es)?|meals?|benefits?|insurance|coverage|match|contribut\w*|eligible pay|manag(?:e|ed|ing)|gift|relocation|leave|earn|award|spend|save|premium|commuter|phone|internet|tuition|donat\w*|worth|fees?|performers exceed|401)\b/iu;
-const FOR_SOMETHING = /^\s*(?:in|of|for|to|worth of|towards?)\b/iu;
+  /\b(?:bonus(?:es)?|commissions?|equity|grants?|variable|perks?|learning|lunch(?:es)?|meals?|benefits?|insurance|coverage|match|contribut\w*|eligible pay|manag(?:e|ed|ing)|gift|relocation|leave|earn|award|spend|save|premium|commuter|phone|internet|tuition|donat\w*|worth|fees?|(?:performers|can|may) exceed|401)\b/iu;
+const FOR_SOMETHING =
+  /^\s*(?:in|of|for(?! base salary\b)|to|worth of|towards?)\b/iu;
 const EXTRA_AFTER =
   /^\s*(?:[-–—]\s?\d|%|million|billion|(?:(?!(?:and|before|or|plus|with)\b)[\w-]+\s){0,2}(?:bonus\w*|commissions?|variable|equity|stipends?|grants?|benefits?|sign-?on|allowance|credits?|budget|insurance|deductible|match|perks?|spend)\b)/iu;
 const FOR_A_PIECE =
@@ -115,8 +116,32 @@ const codeOf = ({ code, sign = "" }: Groups, lastCode: string | undefined) =>
   (sign === SOME_DOLLAR ? lastCode : undefined);
 
 const labelled = (named: string, rest: string) => {
+  if (/^\.\s+(?:the|this) range represents total compensation\b/iu.test(rest)) {
+    return "Total compensation:";
+  }
+  if (/\bcommission for (?:an? )?(?:expected )?ote of\s*$/iu.test(named)) {
+    return "OTE";
+  }
   const where = WHERE.exec(rest)?.[0] ?? "";
   return `${named.replace(BASE_WITHIN_A_TOTAL, "").trim()}${where}`.trim();
+};
+
+const withBasis = (pay: Pay, named: string, rest: string): Pay => {
+  if (/\btotal cash compensation\b/iu.test(named)) {
+    const share = /^,? inclusive of base salary of ([1-9]\d?)% and /iu.exec(
+      rest
+    )?.[1];
+    if (share) {
+      const base = (value: number) => Math.round((value * Number(share)) / 100);
+      return {
+        ...pay,
+        min: base(pay.min),
+        max: base(pay.max),
+        label: "Base salary",
+      };
+    }
+  }
+  return { ...pay, label: labelled(named, rest) };
 };
 
 const read = (groups: Groups, code: string | undefined, label: string) => {
@@ -171,6 +196,11 @@ const isAFigureOfPay = ({ groups, label, line, name, rest }: Said) => {
   );
 };
 
+const payLabel = (heading: string, before: string, period = "") =>
+  before.length < SHORTEST_LABEL && !/^h/iu.test(period)
+    ? `${heading} ${before}`
+    : before;
+
 const payIn = (
   description: string,
   pattern: RegExp,
@@ -190,8 +220,7 @@ const payIn = (
         continue;
       }
       const before = line.slice(end, match.index).slice(-LONGEST_LABEL).trim();
-      const label =
-        before.length < SHORTEST_LABEL ? `${heading} ${before}` : before;
+      const label = payLabel(heading, before, groups.period);
       end = match.index + match[0].length;
       const rest = line.slice(end);
       const name = NAMED_AFTER.exec(rest)?.[0] ?? "";
@@ -209,7 +238,7 @@ const payIn = (
         read(groups, code, label);
       if (pay) {
         headingHadPay = true;
-        found.push({ ...pay, label: labelled(named, rest) });
+        found.push(withBasis(pay, named, rest));
       }
     }
     heading = line;
@@ -217,16 +246,38 @@ const payIn = (
   return found;
 };
 
+export const explicitBase = ({ label = "" }: Pay) =>
+  /\b(?:annual salary|base (?:pay|salary))\b/iu.test(label) &&
+  !EARNINGS.test(label);
+
 export const describedPay = (description: string) => {
   if (!HAS_MONEY.test(description)) {
     return [];
   }
   const ranges = payIn(
-    description,
+    description
+      .replaceAll(
+        /on[- ]target earnings \(base pay \+ commissions?\) are:\n([^\n$]{1,55})\n/giu,
+        "$1 OTE: "
+      )
+      .replaceAll(
+        /\.\n(?=(?:the|this) range represents total compensation\b)/giu,
+        ". "
+      ),
     RANGE,
     ({ rest }) => !FOR_A_PIECE.test(rest)
   );
-  return ranges.length > 0
-    ? ranges
-    : payIn(description, FIGURE, isAFigureOfPay);
+  if (ranges.length === 0) {
+    return payIn(description, FIGURE, isAFigureOfPay);
+  }
+  const hiring = ranges.filter(({ label = "" }) =>
+    /\bcurrent hiring range\b/iu.test(label)
+  );
+  const current = hiring.length && !ranges.some(explicitBase) ? hiring : ranges;
+  return current.every(({ label = "" }) => EARNINGS.test(label))
+    ? [
+        ...payIn(description, FIGURE, isAFigureOfPay).filter(explicitBase),
+        ...current,
+      ]
+    : current;
 };

@@ -11,5 +11,12 @@
     "board": "freya"
   },
   "guessed": true,
-  "searched": "2026-12-15"
+  "searched": "2026-12-15",
+  "override": {
+    "board": {
+      "ats": "careers",
+      "board": "https://www.freyavoice.ai/careers"
+    },
+    "why": "The company lists openings at https://www.freyavoice.ai/careers (checked 2026-12-28). Its previous feed did not surface these listings."
+  }
 }

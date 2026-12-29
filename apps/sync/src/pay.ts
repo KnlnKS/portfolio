@@ -3,8 +3,9 @@ import type { Place } from "@portfolio/core/places";
 import { usdRate } from "@portfolio/core/salary";
 import type { Salary } from "@portfolio/core/salary";
 
-import type { Pay } from "./ats/connector.ts";
-import { SOME_DOLLAR } from "./described-pay.ts";
+import type { Pay, Posting } from "./ats/connector.ts";
+import { EARNINGS } from "./ats/stated-pay.ts";
+import { describedPay, explicitBase, SOME_DOLLAR } from "./described-pay.ts";
 import type { Located } from "./places.ts";
 
 const LOWEST_ANNUAL_PAY = 5000;
@@ -45,7 +46,7 @@ const NAMED_CASUAL = new RegExp(
   "iu"
 );
 const DESCRIBED_CASUAL = new RegExp(
-  String.raw`\b(?:(?:type|status|schedule|classification)\s?[:–-]\s?${NOT_ALL_YEAR}(?![^.\n]{0,20}\bfull\b)|(?:1099|independent contractor) (?:position|role|opportunity|basis))`,
+  String.raw`\b(?:(?:type|status|schedule|classification)\s?[:–-]\s?${NOT_ALL_YEAR}(?![^.\n]{0,20}\bfull\b)|(?:1099|independent contractor|part[- ]?time) (?:position|role|opportunity|basis))`,
   "iu"
 );
 const ELSEWHERE =
@@ -69,7 +70,7 @@ const offMedian = ({ currency, max, min }: Salary) =>
 const lowestPayIn = (currency: string) =>
   currency === "INR" ? LOWEST_ANNUAL_PAY_IN_INDIA : LOWEST_ANNUAL_PAY;
 
-const repaired = (pay: Pay): Pay => {
+const repaired = (pay: Pay): Pay | null => {
   const min = Math.min(pay.min, pay.max);
   const max = Math.max(pay.min, pay.max);
   if (max <= min * MOST_A_RANGE_SPANS) {
@@ -88,7 +89,7 @@ const repaired = (pay: Pay): Pay => {
   if (!mistyped) {
     const bottomIsAYearsPay =
       min * usdRate(pay.currency) >= lowestPayIn(pay.currency);
-    return { ...pay, max, min: bottomIsAYearsPay ? min : max };
+    return bottomIsAYearsPay ? { ...pay, max, min } : null;
   }
   return offMedian(lostADigit) <= offMedian(gainedADigit)
     ? lostADigit
@@ -118,13 +119,26 @@ const agreeing = (pay: readonly Pay[]) => {
   return highest > lowest * MOST_CURRENCIES_DIFFER ? [] : pay;
 };
 
-const isBasePay = ({ label = "" }: Pay) =>
+const isBasePay = ({ kind, label = "" }: Pay) =>
+  kind !== "baseOrTarget" &&
   !ON_TARGET.test(label) &&
   !TOTAL.test(label) &&
   (BASE.test(label) || !EXTRA.test(label));
 
 const isOnTarget = ({ kind, label = "" }: Pay) =>
   kind === "yearly" && ON_TARGET.test(label) && !/\bbase\b/iu.test(label);
+
+const payKind = (pay: Pay): Pay => {
+  if (isOnTarget(pay)) {
+    return { ...pay, kind: "onTarget" };
+  }
+  return pay.kind === "yearly" &&
+    /\btotal comp(?:ensation)?(?:\s*:$|\b.*\bbase (?:plus|and|\+) bonus\b)/iu.test(
+      pay.label ?? ""
+    )
+    ? { ...pay, kind: "total" }
+    : pay;
+};
 
 const preferring = (pay: readonly Pay[], wanted: (one: Pay) => boolean) => {
   const kept = pay.filter(wanted);
@@ -193,14 +207,53 @@ const moneyOf = (pay: Pay, currencies: readonly string[]) => {
   return (isTheirOwn && currencies[0]) || pay.currency;
 };
 
-export const casually = (
-  pay: readonly Pay[],
+const sameCurrency = (stated: Pay, described: Pay) =>
+  stated.currency === described.currency ||
+  (described.currency === SOME_DOLLAR && DOLLARS.includes(stated.currency));
+
+const statedOrDescribed = (stated: readonly Pay[], description: string) => {
+  if (stated.length === 0) {
+    return describedPay(description);
+  }
+  if (!EARNINGS.test(description) && !stated.every(isOnTarget)) {
+    return stated;
+  }
+  const described = describedPay(description);
+  const pay = stated.map((one) =>
+    !isOnTarget(one) &&
+    described.some(
+      (other) =>
+        isOnTarget(other) &&
+        other.min === one.min &&
+        other.max === one.max &&
+        sameCurrency(one, other)
+    )
+      ? { ...one, label: `${one.label ?? ""} OTE` }
+      : one
+  );
+  return pay.every(isOnTarget)
+    ? [
+        ...pay,
+        ...described.filter(
+          (base) =>
+            explicitBase(base) &&
+            pay.some(
+              (total) => base.max < total.max && sameCurrency(total, base)
+            )
+        ),
+      ]
+    : pay;
+};
+
+export const postingPay = (
+  { pay, casual }: Pick<Posting, "pay" | "casual">,
   title: string,
   description: string
 ): readonly Pay[] =>
-  pay.map((one) =>
+  statedOrDescribed(pay, description).map((one) =>
     one.kind === "hourly" &&
-    (NAMED_CASUAL.test(title) ||
+    (casual ||
+      NAMED_CASUAL.test(title) ||
       NAMED_CASUAL.test(one.label ?? "") ||
       DESCRIBED_CASUAL.test(description))
       ? { ...one, kind: "casual" }
@@ -214,6 +267,7 @@ export const salaryOf = (
   const pay = agreeing(
     stated
       .map((one) => repaired({ ...one, currency: moneyOf(one, currencies) }))
+      .filter((one) => one !== null)
       .map((one) =>
         isAMonthsPay(one, currencies)
           ? {
@@ -224,7 +278,7 @@ export const salaryOf = (
           : one
       )
       .filter(isAYearsPay)
-      .map((one): Pay => (isOnTarget(one) ? { ...one, kind: "onTarget" } : one))
+      .map(payKind)
   );
   const base = preferring(
     preferring(pay, ({ currency }) => currencies.includes(currency)),
