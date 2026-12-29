@@ -1,6 +1,7 @@
 import { CompanyStatus, epochDay, epochHour } from "@portfolio/core/domain";
 import { Clock, Effect, Schema } from "effect";
 
+import type { Posting } from "./ats/connector.ts";
 import { COMPANIES_AT_ONCE, countByAts } from "./board.ts";
 import { settleClaims } from "./claims.ts";
 import { geography } from "./geonames.ts";
@@ -59,35 +60,32 @@ export const sync = Effect.fn("sync")(function* sync(options: {
     }) {
       const postings =
         board === null ? [] : yield* boards.read(company.name, board);
-      return {
+      const withJobs = (open: readonly Posting[]) => ({
         board,
         company,
         guessed,
-        postings,
-        place,
-        owns,
         part,
-      };
+        jobs: prepare(
+          open.filter(
+            ({ department, title }) => owns(department) && isOpening(title)
+          ),
+          millis,
+          place
+        ),
+      });
+      return board?.ats === "yc"
+        ? { yc: { board: board.board, postings }, withJobs }
+        : withJobs(postings);
     }),
     { concurrency: COMPANIES_AT_ONCE }
   );
   yield* boards.save;
   const dated = yield* dateYCBoards(
-    listedBoards.flatMap(({ board, postings }) =>
-      board?.ats === "yc" ? [{ board: board.board, postings }] : []
-    )
+    listedBoards.flatMap((row) => ("yc" in row ? [row.yc] : []))
   );
-  const read = listedBoards.map(({ postings, place, owns, ...row }) => ({
-    ...row,
-    jobs: prepare(
-      (row.board?.ats === "yc"
-        ? (dated.get(row.board.board) ?? postings)
-        : postings
-      ).filter(({ department, title }) => owns(department) && isOpening(title)),
-      millis,
-      place
-    ),
-  }));
+  const read = listedBoards.map((row) =>
+    "yc" in row ? row.withJobs(dated.get(row.yc.board) ?? row.yc.postings) : row
+  );
   const onBoardWith = locate(
     read.flatMap(({ jobs }) => jobs.flatMap(({ locations }) => locations))
   );
