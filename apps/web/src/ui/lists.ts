@@ -2,6 +2,7 @@ import type { CompanyRef, Investor, Postings } from "@portfolio/core/domain";
 import type { View } from "effect/ui";
 import { Html } from "effect/ui/html";
 
+import type { Prefs } from "../prefs.ts";
 import { AppRoute } from "../routes.ts";
 import {
   ExternalLink,
@@ -58,27 +59,25 @@ const unfolded = (rows: readonly Postings[], opened: readonly string[]) =>
 export const JobRows = <M>(
   h: Html.H<M>,
   {
-    hiding,
     hour,
     live,
+    mode,
+    onHide,
     onOpen,
     onSave,
     opened,
+    prefs,
     rows,
-    saved,
   }: {
-    readonly hiding?: {
-      readonly hidden: readonly string[];
-      readonly onToggle: (keys: readonly string[]) => M;
-      readonly listed: boolean;
-    };
     readonly hour: number | null;
     readonly live: boolean;
-    readonly onOpen: (key: string, next: string) => M;
+    readonly mode: "jobs" | "company" | "hidden";
+    readonly onHide: (key: string) => M;
+    readonly onOpen: (key: string) => M;
     readonly onSave: (key: string) => M;
     readonly opened: readonly string[];
+    readonly prefs: Prefs;
     readonly rows: readonly Postings[];
-    readonly saved: readonly string[];
   }
 ) =>
   Rows(
@@ -87,59 +86,57 @@ export const JobRows = <M>(
     unfolded(rows, opened),
     ([row]) => row.key,
     (postings) => {
-      const [row, next] = postings;
-      const keys = postings.map(({ key }) => key);
-      return hiding && !hiding.listed && hiding.hidden.includes(row.key)
-        ? [
-            h.p
-              .class("undo", "soft")
-              .children(
-                h.span(`Hidden: ${row.title}`),
-                TextButton(h, "Undo", hiding.onToggle(keys)).ref(
-                  JobUndo.at(row.key)
-                )
-              ),
-          ]
-        : [
-            h.div.class("name").children(
-              ExternalLink(h, row.url, row.title, "title").ref(
-                JobTitle.at(row.key)
-              ),
-              h.span
-                .class("tips")
-                .attr("style", `--buttons: ${hiding ? 2 : 1}`)
+      const [row] = postings;
+      const { key, title } = row;
+      const hidden = prefs.hidden.includes(key);
+      if (hidden && mode === "jobs") {
+        return [
+          h.p
+            .class("undo", "soft")
+            .children(
+              h.span(`Hidden: ${title}`),
+              TextButton(h, "Undo", onHide(key)).ref(JobUndo.at(key))
+            ),
+        ];
+      }
+      const saved = prefs.saved.includes(key);
+      return [
+        h.div.class("name").children(
+          ExternalLink(h, row.url, title, "title")
+            .attr("tabindex", row.url ? undefined : "-1")
+            .ref(JobTitle.at(key)),
+          postings.length > 1
+            ? TextButton(
+                h,
+                `View ${count(postings.length)} postings`,
+                onOpen(key),
+                "postings"
+              )
+            : h.span
+                .class("tips", hidden && "hidden-job")
+                .attr("style", `--buttons: ${mode === "company" ? 1 : 2}`)
                 .children(
                   live && [
-                    SaveButton(h, saved.includes(row.key), onSave(row.key)),
-                    hiding &&
+                    !hidden && SaveButton(h, saved, onSave(key)).key("save"),
+                    (hidden || (!saved && mode !== "company")) &&
                       IconToggle(
                         h,
-                        hiding.hidden.includes(row.key) ? "Unhide" : "Hide",
+                        hidden ? "Unhide" : "Hide",
                         "hide",
-                        hiding.hidden.includes(row.key),
-                        hiding.onToggle(keys)
-                      ),
+                        hidden,
+                        onHide(key)
+                      ).key("hide"),
                   ]
                 )
-            ),
-            h.span
-              .class("where", "soft")
-              .children(
-                h.span(
-                  [titled(row.workplace), row.location]
-                    .filter(Boolean)
-                    .join(" · ")
-                ),
-                next &&
-                  TextButton(
-                    h,
-                    `+${count(postings.length - 1)} more`,
-                    onOpen(row.key, next.key)
-                  )
-              ),
-            h.span.class("pay").children(row.salary),
-            h.span.class("age", "soft", "end").children(ago(row.posted, hour)),
-          ];
+        ),
+        h.span
+          .class("where", "soft")
+          .children(
+            [titled(row.workplace), row.location].filter(Boolean).join(" · ")
+          ),
+        h.span.class("pay").children(row.salary),
+        h.span.class("age", "soft", "end").children(ago(row.posted, hour)),
+      ];
     }
   );
 

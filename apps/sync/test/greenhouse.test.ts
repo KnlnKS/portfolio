@@ -1,5 +1,5 @@
 import { describe, expect, it } from "@effect/vitest";
-import { formatSalary, thousandsUsd } from "@portfolio/core/salary";
+import { formatSalary, minimumUsd } from "@portfolio/core/salary";
 import { Effect } from "effect";
 
 import { greenhouse } from "../src/ats/greenhouse.ts";
@@ -55,6 +55,7 @@ describe("greenhouse", () => {
             {
               currency_type: "USD",
               max_cents: 20_000_000,
+              min_cents: 15_000_000,
               title: "Zone 2 Pay Range",
               blurb:
                 "Salary range for non-commissionable roles or on-target earnings for commissionable roles.",
@@ -63,8 +64,8 @@ describe("greenhouse", () => {
         },
       ]);
       const [pay] = posting?.pay ?? [];
-      expect(formatSalary(150, 200, pay)).toBe("$150–200k base or OTE");
-      expect(pay && thousandsUsd(pay)).toBe(0);
+      expect(formatSalary(pay ?? null)).toBe("$150–200k base or OTE");
+      expect(minimumUsd(pay ?? null)).toBe(0);
     })
   );
   it.effect(

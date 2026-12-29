@@ -4,6 +4,6 @@ import { UiSchema } from "effect/ui";
 
 export const PageEvent = UiSchema.TaggedEnum({
   ReachedCompany: { company: CompanyRef },
-  ToggledHidden: { keys: Schema.Array(Schema.String) },
+  ToggledHidden: { key: Schema.String },
   ToggledSaved: { key: Schema.String },
 });

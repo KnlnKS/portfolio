@@ -11,7 +11,7 @@ import { Data } from "../src/data.ts";
 import { AppRoute, SITE } from "../src/routes.ts";
 import { found, site } from "./support.ts";
 
-const overview = { investors: [], payUnits: [], places: [] };
+const overview = { investors: [], places: [] };
 
 const served = site({
   "jobs.json": JSON.stringify(found),
@@ -117,7 +117,7 @@ describe("App", () => {
         yield* drop("Remote");
         expect(router.location().url).toBe("/?loc=gone&pay=150&wp=hybrid");
         yield* drop("Gone");
-        yield* drop("$150k+");
+        yield* drop("$150k minimum");
         expect(router.location().url).toBe("/?wp=hybrid");
         yield* drop("Hybrid");
         expect(router.location().url).toBe("/");

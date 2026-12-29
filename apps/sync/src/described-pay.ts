@@ -149,6 +149,7 @@ const read = (groups: Groups, code: string | undefined, label: string) => {
   const [pay] = written({
     ...groups,
     code,
+    prefix: label,
     period:
       period === "hr"
         ? "hour"

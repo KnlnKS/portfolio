@@ -28,7 +28,7 @@ import {
   searchJobs,
 } from "../src/jobs.ts";
 import type { Place } from "../src/places.ts";
-import { formatSalary, PayUnit, usdRate } from "../src/salary.ts";
+import { formatSalary, Salary, usdRate } from "../src/salary.ts";
 import {
   InvestorSlug,
   between,
@@ -99,7 +99,7 @@ const PLACES: readonly Place[] = [
   ["Europe"],
   ["", "Antarctica"],
 ];
-const PAY = [0, 100_000, 180_000, 250_000, 400_000];
+const PAY = [0, 100_000, 180_000, 199_999, 200_000, 250_000, 400_000];
 const POSTED = Array.from({ length: 40 }, (_, at) => (at + 1) * DAY + at);
 
 const Job = Schema.Struct({
@@ -111,7 +111,7 @@ const Job = Schema.Struct({
   salary: Schema.NullOr(
     Schema.Struct({
       currency: Schema.Literals(["USD", "EUR", "JPY"]),
-      kind: PayUnit.fields.kind,
+      kind: Salary.fields.kind,
       max: Schema.Literals(PAY),
       min: Schema.Literals(PAY),
     })
@@ -179,25 +179,15 @@ const keyed = (job: Listed) => keyOfJob(companyOf(job).slug, job);
 const rampKey = (title: string, places: readonly Place[]) =>
   keyOfJob(ramp.slug, { places, title });
 
-const stepOf = ({ salary }: Listed) =>
-  salary?.kind === "hourly" || salary?.kind === "casual" ? 20.8 : 1000;
-
-const stepsOf = (job: Listed, end: "max" | "min") =>
-  Math.round((job.salary?.[end] ?? 0) / stepOf(job));
-
-const worth = (job: Listed, steps: number) =>
-  job.salary && (job.salary.kind === "yearly" || job.salary.kind === "hourly")
-    ? steps * (stepOf(job) / 1000) * usdRate(job.salary.currency)
-    : 0;
-
 const among = <A>(selected: readonly A[], value: A | null) =>
   selected.length === 0 || selected.some((one) => one === value);
 
-const floorOf = (job: Listed) =>
-  worth(job, stepsOf(job, "min") || stepsOf(job, "max"));
+const floorOf = ({ salary }: Listed) =>
+  salary && (salary.kind === "yearly" || salary.kind === "hourly")
+    ? Math.floor(salary.min * usdRate(salary.currency))
+    : 0;
 
-const reaches = (job: Listed, floor: number) =>
-  worth(job, stepsOf(job, "max") || stepsOf(job, "min")) >= floor;
+const reaches = (job: Listed, floor: number) => floorOf(job) >= floor * 1000;
 
 const NAMED_DEPTHS = [0, 1, 3];
 
@@ -268,11 +258,7 @@ const rowOf = (job: Listed): JobRow => ({
   key: keyed(job),
   location: locationOf(job),
   posted: job.postedAtMillis === null ? null : epochHour(job.postedAtMillis),
-  salary: formatSalary(
-    stepsOf(job, "min"),
-    stepsOf(job, "max"),
-    job.salary ?? undefined
-  ),
+  salary: formatSalary(job.salary),
   title: job.title,
   url: null,
   workplace: job.workplace,
@@ -293,7 +279,7 @@ const closeness = (job: Listed, query: JobQuery) => {
 
 const scoreOf = (job: Listed, query: JobQuery) => {
   if (query.sort === "salary") {
-    return [Math.round(floorOf(job)), 0];
+    return [floorOf(job), 0];
   }
   return query.sort === "newest" || query.q === ""
     ? [0, 0]

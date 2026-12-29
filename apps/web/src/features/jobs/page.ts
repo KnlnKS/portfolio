@@ -57,7 +57,10 @@ import { PREF_LISTS, SearchJobs, sorting, toJobQuery } from "./query.ts";
 
 const PAY = [
   { name: "Any salary", slug: "" },
-  ...PAY_FLOORS.map((floor) => ({ name: `$${floor}k+`, slug: `${floor}` })),
+  ...PAY_FLOORS.map((floor) => ({
+    name: `$${floor}k minimum`,
+    slug: `${floor}`,
+  })),
 ];
 
 const SINCE = {
@@ -114,7 +117,7 @@ const TITLES = {
   inv: "Investor",
   level: "Level",
   loc: "Location",
-  pay: "Salary",
+  pay: "Minimum salary",
   status: "Status",
   wp: "Workplace",
 } as const;
@@ -122,7 +125,7 @@ const TITLES = {
 const SORT_NAMES = {
   newest: "Newest first",
   relevance: "Most relevant first",
-  salary: "Highest salary first",
+  salary: "Highest minimum salary",
 } as const;
 
 const tally = (found: JobGroups) =>
@@ -142,23 +145,19 @@ const Held = Schema.Struct({
 const heldOn = ({ keys, visit }: typeof Held.Type, now: number) =>
   visit === now ? keys : [];
 
-const holding = (
-  held: typeof Held.Type,
-  visit: number,
-  keys: readonly string[]
-) => ({
-  keys: [...new Set([...heldOn(held, visit), ...keys])],
+const holding = (held: typeof Held.Type, visit: number, key: string) => ({
+  keys: [...new Set([...heldOn(held, visit), key])],
   visit,
 });
 
 const JobsMessage = UiSchema.TaggedEnum({
   ChangedFilter: { name: Schema.Literals(JOB_FILTERS), value: Schema.String },
   ClickedMore: { rows: Schema.Int, slug: Schema.String },
-  ClickedOthers: { key: Schema.String, next: Schema.String },
+  OpenedPostings: { key: Schema.String },
   ClickedPage: { page: Schema.Int },
   ClickedSave: { key: Schema.String },
   Reached: { company: CompanyRef },
-  ToggledHidden: { keys: Schema.Array(Schema.String) },
+  ToggledHidden: { key: Schema.String },
 });
 
 const set =
@@ -236,23 +235,22 @@ const JobsPageNoDeps = Html.component({
       $.run(setFilter($.props.route, name, value)),
     ClickedMore: ($, { rows, slug }) =>
       $.evolve({ shown: { ...$.model.shown, [slug]: rows } }),
-    ClickedOthers: ($, { key, next }) =>
+    OpenedPostings: ($, { key }) =>
       $.evolve({ opened: [...$.model.opened, key] }).run(
-        focus(JobTitle.at(next))
+        focus(JobTitle.at(key))
       ),
     ClickedPage: ($, { page }) => $.run(goToPage($.props.route, page)),
     ClickedSave: ($, { key }) =>
       ($.props.route.search.only === "saved"
-        ? $.evolve({ held: holding($.model.held, $.props.visit, [key]) })
+        ? $.evolve({ held: holding($.model.held, $.props.visit, key) })
         : $
       ).emit(PageEvent.ToggledSaved({ key })),
     Reached: ($, { company }) => $.emit(PageEvent.ReachedCompany({ company })),
-    ToggledHidden: ($, { keys }) => {
+    ToggledHidden: ($, { key }) => {
       const { prefs, route, visit } = $.props;
-      const [key = ""] = keys;
       const toggled = $.evolve({
-        held: holding($.model.held, visit, keys),
-      }).emit(PageEvent.ToggledHidden({ keys }));
+        held: holding($.model.held, visit, key),
+      }).emit(PageEvent.ToggledHidden({ key }));
       return route.search.only === "hidden"
         ? toggled
         : toggled.run(
@@ -372,19 +370,15 @@ const JobsPageNoDeps = Html.component({
                 },
                 [
                   JobRows(h, {
-                    hiding: {
-                      hidden: prefs.hidden,
-                      onToggle: (keys) => JobsMessage.ToggledHidden({ keys }),
-                      listed: search.only === "hidden",
-                    },
                     hour,
                     live,
-                    onOpen: (key, next) =>
-                      JobsMessage.ClickedOthers({ key, next }),
+                    mode: search.only === "hidden" ? "hidden" : "jobs",
+                    onHide: (key) => JobsMessage.ToggledHidden({ key }),
+                    onOpen: (key) => JobsMessage.OpenedPostings({ key }),
                     onSave: (key) => JobsMessage.ClickedSave({ key }),
                     opened,
                     rows: linked(rows, linkOf(company.slug)),
-                    saved: prefs.saved,
+                    prefs,
                   }),
                   more > 0 &&
                     TextButton(

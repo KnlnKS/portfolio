@@ -55,7 +55,7 @@ const byTheYear = (
       currency: code,
       kind: times === HOURS_A_YEAR ? "hourly" : "yearly",
       max: high * times,
-      min: (min || high) * times,
+      min: (min ?? 0) * times,
     },
   ];
 };
@@ -121,6 +121,8 @@ const bottomOf = (
     : alike;
 };
 
+const CEILING = /\b(?:up to|maximum|max|at most)[:\s]*$/iu;
+
 export const written = ({
   code,
   high,
@@ -128,6 +130,7 @@ export const written = ({
   low,
   lowMagnitude,
   period,
+  prefix = "",
   sign = "",
 }: Readonly<Record<string, string | undefined>>) => {
   const top = amount(high, highMagnitude);
@@ -135,13 +138,20 @@ export const written = ({
   if (Number.isNaN(top) || Number.isNaN(bottom)) {
     return [];
   }
+  const ceiling = top === null && CEILING.test(prefix);
   return byTheYear(
-    bottom,
-    top,
+    ceiling ? null : bottom,
+    ceiling ? bottom : top,
     code ?? CURRENCIES[sign] ?? (/^[A-Z]{3}$/u.test(sign) ? sign : null),
     period
   );
 };
 
-export const statedPay = (text: string) =>
-  withThousands(written(STATED_PAY.exec(text)?.groups ?? {}));
+export const statedPay = (text: string) => {
+  const match = STATED_PAY.exec(text);
+  return match
+    ? withThousands(
+        written({ ...match.groups, prefix: text.slice(0, match.index) })
+      )
+    : [];
+};

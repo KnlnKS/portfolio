@@ -34,7 +34,7 @@ import {
   placedIn,
 } from "./places.ts";
 import type { Place } from "./places.ts";
-import { formatSalary, PayUnit, stepsOf, thousandsUsd } from "./salary.ts";
+import { formatSalary, minimumUsd } from "./salary.ts";
 import type { Salary } from "./salary.ts";
 import {
   code,
@@ -97,7 +97,6 @@ export const ALL_JOBS: JobQuery = {
 
 export const Overview = Schema.Struct({
   investors: Schema.Array(Investor),
-  payUnits: Schema.Array(PayUnit),
   places: Schema.Array(Choice),
 });
 export type Overview = typeof Overview.Type;
@@ -144,9 +143,10 @@ export const encodeJobIndex = (input: {
   for (const { company } of jobs) {
     companyJobs[company] = (companyJobs[company] ?? 0) + 1;
   }
-  const payUnits = dictionary(
-    ({ currency, kind }: PayUnit) => `${kind} ${currency}`
+  const salaries = dictionary<Salary | null>(
+    (pay) => pay && `${pay.kind} ${pay.currency} ${pay.min} ${pay.max}`
   );
+  const salary = Uint32Array.from(jobs, (job) => salaries.id(job.salary));
   const places = encodePlaces(jobs);
 
   const columns = {
@@ -169,15 +169,9 @@ export const encodeJobIndex = (input: {
         ? hourOf(newer) - hourOf(job)
         : hourOf(job);
     }),
-    payUnit: Uint32Array.from(jobs, ({ salary }) =>
-      salary ? payUnits.id({ currency: salary.currency, kind: salary.kind }) : 0
-    ),
-    salaryMax: Uint32Array.from(jobs, ({ salary }) =>
-      salary ? stepsOf(salary, salary.max) : 0
-    ),
-    salaryMin: Uint32Array.from(jobs, ({ salary }) =>
-      salary ? stepsOf(salary, salary.min) : 0
-    ),
+    salary,
+    salaryLabel: salaries.values.map(formatSalary),
+    salaryMinimum: Uint32Array.from(salaries.values, minimumUsd),
     title: jobs.map((job) => foldable(job.title)),
     workplace: Uint32Array.from(jobs, (job) => code(WORKPLACES, job.workplace)),
     ...investorColumns(input.investors, input.companies),
@@ -186,22 +180,10 @@ export const encodeJobIndex = (input: {
   return encodeTable(
     {
       investors: input.investors,
-      payUnits: payUnits.values,
       places: places.menu,
     } satisfies Overview,
     { ...columns, ...places.columns }
   );
-};
-
-const inUsd = (
-  { payUnits }: Overview,
-  payUnit: Numbers,
-  amounts: Numbers,
-  otherwise: Numbers
-) => {
-  const worth = payUnits.map(thousandsUsd);
-  return (at: number) =>
-    (amounts[at] || otherwise[at] || 0) * (worth[payUnit[at] ?? 0] ?? 0);
 };
 
 const byCompany = (companyJobs: Numbers, postedGap: Numbers) => {
@@ -237,9 +219,9 @@ export const decodeJobIndex = (buffer: ArrayBuffer) => {
   const title = strings(table, "title");
   const companyName = strings(table, "companyName");
   const companySlug = strings(table, "companySlug");
-  const payUnit = numbers(table, "payUnit");
-  const salaryMax = numbers(table, "salaryMax");
-  const salaryMin = numbers(table, "salaryMin");
+  const salary = numbers(table, "salary");
+  const minima = numbers(table, "salaryMinimum");
+  const minimum = (at: number) => minima[salary[at] ?? 0] ?? 0;
 
   const { company, posted } = byCompany(
     numbers(table, "companyJobs"),
@@ -270,10 +252,9 @@ export const decodeJobIndex = (buffer: ArrayBuffer) => {
     location: numbers(table, "location"),
     meta: table.meta,
     payFloor: lazy(() => {
-      const most = inUsd(table.meta, payUnit, salaryMax, salaryMin);
-      const reached = new Uint8Array(payUnit.length);
+      const reached = new Uint8Array(salary.length);
       for (let at = 0; at < reached.length; at += 1) {
-        const pay = most(at);
+        const pay = minimum(at) / 1000;
         let floors = 0;
         while (pay >= (PAY_FLOORS[floors] ?? Infinity)) {
           floors += 1;
@@ -282,12 +263,12 @@ export const decodeJobIndex = (buffer: ArrayBuffer) => {
       }
       return reached;
     }),
-    payUnit,
+    minimum,
     places: decodePlaces(table),
     posted,
     postedWithin: latest((hour: number) => postedWithin(posted, hour)),
-    salaryMax,
-    salaryMin,
+    salary,
+    salaryLabel: strings(table, "salaryLabel"),
     title,
     titleFolded: foldedRows(title),
     workplace: numbers(table, "workplace"),
@@ -316,11 +297,7 @@ const rowAt = (index: JobIndex, at: number, companySlug: string): JobRow => {
     key,
     location: locationOf(places),
     posted: index.posted[at] || null,
-    salary: formatSalary(
-      index.salaryMin[at] ?? 0,
-      index.salaryMax[at] ?? 0,
-      index.meta.payUnits[index.payUnit[at] ?? 0]
-    ),
+    salary: stringAt(index.salaryLabel, index.salary[at] ?? 0),
     title,
     url: null,
     workplace: uncode(WORKPLACES, index.workplace[at]) ?? UNSAID_WORKPLACE,
@@ -401,9 +378,7 @@ const scoreFor = (
   words: Words
 ): Score | undefined => {
   if (query.sort === "salary") {
-    const { meta, payUnit, salaryMax, salaryMin } = index;
-    const least = inUsd(meta, payUnit, salaryMin, salaryMax);
-    return (at) => Math.round(least(at));
+    return index.minimum;
   }
   if (query.sort === "newest" || words.length === 0) {
     return undefined;

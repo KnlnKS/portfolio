@@ -114,8 +114,8 @@ const AppNoDeps = Html.component({
         $.evolve({ prefs }).run(StorePrefs.make(prefs).pipe(Command.asNoop));
       return PageEvent.match(event, {
         ReachedCompany: ({ company }) => $.evolve({ reached: company }),
-        ToggledHidden: ({ keys }) =>
-          keep({ hidden: toggled(hidden, ...keys), saved }),
+        ToggledHidden: ({ key }) =>
+          keep({ hidden: toggled(hidden, key), saved }),
         ToggledSaved: ({ key }) => keep({ hidden, saved: toggled(saved, key) }),
       });
     },
@@ -164,7 +164,7 @@ const AppNoDeps = Html.component({
               hour,
               known: reached?.slug === params.slug ? reached : null,
               live,
-              saved: prefs.saved,
+              prefs,
               slug: params.slug,
             },
           }),

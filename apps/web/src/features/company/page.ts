@@ -8,6 +8,7 @@ import { Html, HtmlHead } from "effect/ui/html";
 
 import { GetCompany } from "../../company.ts";
 import { PageEvent } from "../../events.ts";
+import { Prefs } from "../../prefs.ts";
 import { AppRoute, SITE } from "../../routes.ts";
 import { ExternalLink, Logo, TextButton, focus } from "../../ui/controls.ts";
 import { counted, titled } from "../../ui/format.ts";
@@ -16,8 +17,9 @@ import { Heading, Missing } from "../../ui/page.ts";
 
 const CompanyMessage = UiSchema.TaggedEnum({
   ClickedMore: {},
-  ClickedOthers: { key: Schema.String, next: Schema.String },
+  OpenedPostings: { key: Schema.String },
   ClickedSave: { key: Schema.String },
+  ClickedUnhide: { key: Schema.String },
 });
 
 const BRIEF = 160;
@@ -52,7 +54,7 @@ const CompanyPageNoDeps = Html.component({
     hour: Schema.NullOr(Schema.Int),
     known: Schema.NullOr(CompanyRef),
     live: Schema.Boolean,
-    saved: Schema.Array(Schema.String),
+    prefs: Prefs,
     slug: Schema.String,
   }),
   queries: {
@@ -70,11 +72,13 @@ const CompanyPageNoDeps = Html.component({
   init: () => ({ more: false, opened: [] }),
   update: {
     ClickedMore: ($) => $.evolve({ more: !$.model.more }),
-    ClickedOthers: ($, { key, next }) =>
+    OpenedPostings: ($, { key }) =>
       $.evolve({ opened: [...$.model.opened, key] }).run(
-        focus(JobTitle.at(next))
+        focus(JobTitle.at(key))
       ),
     ClickedSave: ($, { key }) => $.emit(PageEvent.ToggledSaved({ key })),
+    ClickedUnhide: ($, { key }) =>
+      $.emit(PageEvent.ToggledHidden({ key })).run(focus(JobTitle.at(key))),
   },
   view: (h, { more, opened }) => {
     const { known } = h.props;
@@ -142,12 +146,13 @@ const CompanyPageNoDeps = Html.component({
               JobRows(h, {
                 hour: h.props.hour,
                 live: h.props.live,
-                onOpen: (key, next) =>
-                  CompanyMessage.ClickedOthers({ key, next }),
+                mode: "company",
+                onHide: (key) => CompanyMessage.ClickedUnhide({ key }),
+                onOpen: (key) => CompanyMessage.OpenedPostings({ key }),
                 onSave: (key) => CompanyMessage.ClickedSave({ key }),
                 opened,
                 rows: jobs.rows,
-                saved: h.props.saved,
+                prefs: h.props.prefs,
               }),
               jobs.total > jobs.rows.length &&
                 h.p

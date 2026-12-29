@@ -73,7 +73,7 @@ const lowestPayIn = (currency: string) =>
 const repaired = (pay: Pay): Pay | null => {
   const min = Math.min(pay.min, pay.max);
   const max = Math.max(pay.min, pay.max);
-  if (max <= min * MOST_A_RANGE_SPANS) {
+  if (pay.min === 0 || max <= min * MOST_A_RANGE_SPANS) {
     return { ...pay, max, min };
   }
   const inThousands = min * THOUSAND;

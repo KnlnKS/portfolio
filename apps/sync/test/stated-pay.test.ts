@@ -32,11 +32,17 @@ describe("annual", () => {
     expect(top(100, 100, "USD", "Pay Range")).toBe(100);
   });
 
-  it("takes a single figure as both ends of the range", () => {
+  it("keeps a fixed amount distinct from a ceiling", () => {
     const flat = [
       { currency: "USD", kind: "yearly", max: 90_000, min: 90_000 },
     ];
-    expect(annual(null, 90_000, "USD")).toStrictEqual(flat);
+    expect(statedPay("$90K")).toStrictEqual(flat);
+    expect(statedPay("Up to $90K")).toMatchObject([{ min: 0, max: 90_000 }]);
+    for (const min of [null, 0]) {
+      expect(annual(min, 90_000, "USD")).toMatchObject([
+        { min: 0, max: 90_000 },
+      ]);
+    }
     expect(annual(90_000, undefined, "USD")).toStrictEqual(flat);
   });
 
@@ -90,12 +96,6 @@ describe("annual", () => {
     expect(top(1, 100, "USD")).toBe(100);
     expect(top(150, 180, "USD", "1 HOUR")).toBe(374_400);
     expect(written({ high: "350", low: "230", sign: "$" })[0]?.max).toBe(350);
-  });
-
-  it("takes a range from nothing as its top alone", () => {
-    expect(annual(0, 90_000, "USD")).toMatchObject([
-      { max: 90_000, min: 90_000 },
-    ]);
   });
 
   it("has no salary without a currency or an amount", () => {

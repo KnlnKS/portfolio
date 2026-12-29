@@ -52,10 +52,8 @@ export const list = (value: string | undefined) =>
 export const among = <A extends string>(values: readonly A[], value?: string) =>
   values.filter((known) => list(value).includes(known));
 
-export const toggled = (keys: readonly string[], ...flipped: string[]) => [
-  ...keys.filter((key) => !flipped.includes(key)),
-  ...flipped.filter((key) => !keys.includes(key)),
-];
+export const toggled = (keys: readonly string[], key: string) =>
+  keys.includes(key) ? keys.filter((value) => value !== key) : [...keys, key];
 
 const FIRST_PAGE: Record<string, undefined> = { page: undefined };
 

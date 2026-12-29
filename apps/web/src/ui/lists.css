@@ -157,8 +157,7 @@
 }
 
 .job-row .title > span,
-.undo > span,
-.where > span {
+.undo > span {
   overflow: hidden;
   text-overflow: ellipsis;
 }
@@ -199,12 +198,6 @@
   }
 }
 
-.job-row .where {
-  display: flex;
-  gap: 0 var(--space-1);
-  overflow: visible;
-}
-
 .row .text-button {
   flex: none;
   color: var(--blue);
@@ -220,7 +213,7 @@
 }
 
 .row .icon-button,
-.where .text-button {
+.name .postings {
   position: relative;
   z-index: 1;
 }
@@ -236,6 +229,10 @@
 
   gap: var(--gap);
   min-width: calc(var(--buttons) * (var(--icon) + var(--gap)) - var(--gap));
+}
+
+.name .hidden-job {
+  justify-content: flex-end;
 }
 
 .row [aria-pressed="true"],
@@ -257,14 +254,21 @@
 }
 
 @media (pointer: coarse) {
+  .job-row .name {
+    gap: var(--space-3);
+  }
+
   .name .tips {
     --gap: var(--space-4);
+  }
 
+  .name .tips,
+  .name .postings {
     margin-left: auto;
   }
 
   .row .icon-button::before,
-  .where .text-button::before {
+  .name .postings::before {
     position: absolute;
     inset: -13px;
     content: "";
@@ -308,14 +312,15 @@
   }
 
   .job-row .title {
-    display: block;
     font-size: var(--text-m);
+    overflow-wrap: anywhere;
     white-space: normal;
   }
 
   .job-row .where {
-    flex-wrap: wrap;
     grid-area: where;
+    overflow-wrap: anywhere;
+    white-space: normal;
   }
 
   .job-row .pay {
@@ -326,6 +331,7 @@
     grid-area: age;
   }
 
+  .job-row .postings,
   .job-row > span {
     font-size: var(--text-s);
   }

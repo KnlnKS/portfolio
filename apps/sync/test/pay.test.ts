@@ -1,6 +1,6 @@
 import { describe, expect, it } from "@effect/vitest";
 import type { Place } from "@portfolio/core/places";
-import { formatSalary, stepsOf } from "@portfolio/core/salary";
+import { formatSalary } from "@portfolio/core/salary";
 import type { Salary } from "@portfolio/core/salary";
 import { Schema } from "effect";
 
@@ -12,16 +12,7 @@ const shownAt = (
   pay: readonly Pay[],
   places: readonly Place[],
   ...currencies: readonly string[]
-) => {
-  const salary = salaryOf(pay, { currencies, places });
-  return salary
-    ? formatSalary(
-        stepsOf(salary, salary.min),
-        stepsOf(salary, salary.max),
-        salary
-      )
-    : "";
-};
+) => formatSalary(salaryOf(pay, { currencies, places }));
 
 const shown = (pay: readonly Pay[], ...currencies: readonly string[]) =>
   shownAt(pay, [], ...currencies);
@@ -95,6 +86,10 @@ describe("salaryOf", () => {
       }
     }
   );
+
+  it("never promotes a ceiling into a minimum", () => {
+    expect(shown([labelled("Base salary", 0, 200)])).toBe("Up to $200k");
+  });
 
   it("reads a range with a digit lost from one end as the range nearer the pay most jobs offer", () => {
     expect(
@@ -252,7 +247,7 @@ describe("salaryOf", () => {
     expect(shown(pay, "MXN")).toBe("MXN 340k");
     expect(shown(pay, "MXN", "USD")).toBe("$340k");
     expect(shown(pay, "EUR")).toBe("$340k");
-    expect(shown([flat(249_999, SOME_DOLLAR)], "MXN")).toBe("$250k");
+    expect(shown([flat(249_999, SOME_DOLLAR)], "MXN")).toBe("$249k");
   });
 
   it("reads a million or more dollars as the money of the posting's own country", () => {
@@ -324,7 +319,7 @@ describe("postingPay", () => {
   it.each([
     [
       "Base salary and uncapped commission for an expected OTE of $94,500 - $105,000.",
-      "$95–105k OTE",
+      "$94–105k OTE",
     ],
     [
       "Compensation Range: $190,000-$230,000.\nThe range represents total compensation, and may include incentive.",
@@ -353,11 +348,11 @@ describe("postingPay", () => {
   it.each([
     [
       "Compensation: $137,550 or $157,500 depending on experience.",
-      "$138–158k",
+      "$137–157k",
     ],
     [
       "Total cash compensation for this position is $180,000-$225,000, inclusive of Base Salary of 50% and target Bonus or Commission of 50%.",
-      "$90–113k",
+      "$90–112k",
     ],
   ])("reads the full base pay from %s", (description, expected) => {
     expect(shown(driverPay(description))).toBe(expected);

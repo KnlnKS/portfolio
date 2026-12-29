@@ -21,7 +21,9 @@ const browsing = {
   visit: 0,
 };
 
-const FOLDED = ["ramp-1", "ramp-2", "ramp-3"] as const;
+const actions = ["Save", "Hide"].map((name) =>
+  HtmlLocator.role("button", { name })
+);
 
 const opened = (live: boolean, jobs = found) =>
   Effect.map(HtmlScene.make(JobsPage, { ...browsing, live }), (scene) =>
@@ -38,25 +40,16 @@ const unlinked = (jobs: JobGroups): JobGroups => ({
 
 describe("JobsPage", () => {
   it.effect(
-    "stands one row for every posting of a title, hides them all with it, and lists each on its own once opened",
+    "offers Save and Hide for each posting only after expanding a group",
     () =>
       Effect.gen(function* folded() {
-        const scene = yield* opened(true, listing(...FOLDED));
-        const titles = () =>
-          scene.all(HtmlLocator.role("link", { name: "Engineer" })).length;
-        expect(titles()).toBe(1);
-        const toggle = (name: string, hidden: readonly string[]) =>
-          scene
-            .click(HtmlLocator.role("button", { name }))
-            .emitted(PageEvent.ToggledHidden({ keys: FOLDED }))
-            .resolve(HtmlCommand.Focus, { found: true })
-            .props((props) => ({ ...props, prefs: { hidden, saved: [] } }));
-        toggle("Hide", FOLDED);
-        toggle("Undo", []);
+        const scene = yield* opened(true, listing(KEY, "ramp-2", "ramp-3"));
+        const counts = () => actions.map((button) => scene.all(button).length);
+        expect(counts()).toStrictEqual([0, 0]);
         scene
-          .click(HtmlLocator.role("button", { name: "+2 more" }))
+          .click(HtmlLocator.role("button", { name: "View 3 postings" }))
           .resolve(HtmlCommand.Focus, { found: true });
-        expect(titles()).toBe(3);
+        expect(counts()).toStrictEqual([3, 3]);
       })
   );
 
@@ -100,13 +93,10 @@ describe("JobsPage", () => {
     Effect.gen(function* asleep() {
       const scene = yield* opened(false);
       scene.expect(HtmlLocator.role("link", { name: "Engineer" })).toExist();
-      const buttons = () =>
-        ["Save", "Hide"].map(
-          (name) => scene.all(HtmlLocator.role("button", { name })).length
-        );
-      expect(buttons()).toStrictEqual([0, 0]);
+      const counts = () => actions.map((button) => scene.all(button).length);
+      expect(counts()).toStrictEqual([0, 0]);
       scene.props((props) => ({ ...props, live: true }));
-      expect(buttons()).toStrictEqual([1, 1]);
+      expect(counts()).toStrictEqual([1, 1]);
     })
   );
 
@@ -143,16 +133,20 @@ describe("JobsPage", () => {
         });
         const asked = () =>
           scene.current.queryInfo().find(({ name }) => name === "jobs")?.args;
+        scene.keepPending("overview").loaded("jobs", { ...found, without: [] });
+        expect(
+          scene.all(
+            HtmlLocator.role("button", { name: saved ? "Hide" : "Save" })
+          )
+        ).toHaveLength(0);
         scene
-          .keepPending("overview")
-          .loaded("jobs", { ...found, without: [] })
           .click(
             HtmlLocator.role("button", { name: saved ? "Unsave" : "Unhide" })
           )
           .emitted(
             saved
               ? PageEvent.ToggledSaved({ key: KEY })
-              : PageEvent.ToggledHidden({ keys: [KEY] })
+              : PageEvent.ToggledHidden({ key: KEY })
           )
           .props((props) => ({ ...props, prefs: browsing.prefs }));
         expect(asked()).toMatchObject({ only: [KEY] });
@@ -175,7 +169,7 @@ describe("JobsPage", () => {
             .flatMap(({ args, name }) => (name === "jobs" ? [args] : []));
         scene
           .click(HtmlLocator.role("button", { name: "Hide" }))
-          .emitted(PageEvent.ToggledHidden({ keys: [KEY] }))
+          .emitted(PageEvent.ToggledHidden({ key: KEY }))
           .resolve(HtmlCommand.Focus, { found: true })
           .props((props) => ({
             ...props,

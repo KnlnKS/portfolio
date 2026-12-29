@@ -10,14 +10,9 @@ const PayKind = Schema.Literals([
 ]);
 type PayKind = typeof PayKind.Type;
 
-export const PayUnit = Schema.Struct({
+export const Salary = Schema.Struct({
   currency: Schema.String,
   kind: PayKind,
-});
-export type PayUnit = typeof PayUnit.Type;
-
-export const Salary = Schema.Struct({
-  ...PayUnit.fields,
   max: Schema.Number,
   min: Schema.Number,
 });
@@ -74,29 +69,33 @@ export const CONVERTIBLE = Object.keys(USD_RATES);
 export const usdRate = (currency: string) => USD_RATES[currency] ?? 0;
 
 const THOUSAND = 1000;
+const MILLION = 1_000_000;
 export const HOURS_A_YEAR = 2080;
 const CENTS = 100;
 
-const isRate = (kind: PayKind) => kind === "hourly" || kind === "casual";
+const SUFFIX: Record<PayKind, string> = {
+  baseOrTarget: " base or OTE",
+  casual: "/hr",
+  hourly: "/hr",
+  onTarget: " OTE",
+  total: " total",
+  yearly: "",
+};
 
-const stepOf = (kind: PayKind) =>
-  isRate(kind) ? HOURS_A_YEAR / CENTS : THOUSAND;
-
-export const stepsOf = ({ kind }: PayUnit, yearly: number) =>
-  Math.round(yearly / stepOf(kind));
-
-export const thousandsUsd = ({ currency, kind }: PayUnit) =>
-  kind === "hourly" || kind === "yearly"
-    ? (stepOf(kind) / THOUSAND) * usdRate(currency)
+export const minimumUsd = (salary: Salary | null) =>
+  salary && (salary.kind === "hourly" || salary.kind === "yearly")
+    ? Math.floor(salary.min * usdRate(salary.currency))
     : 0;
 
-const compact = (thousands: number) =>
-  thousands >= 1000
-    ? `${Number((thousands / 1000).toFixed(1))}M`
-    : `${Math.round(thousands)}k`;
+const compact = (annual: number) =>
+  annual >= MILLION
+    ? `${Number((annual / MILLION).toFixed(1))}M`
+    : `${Math.floor(annual / THOUSAND)}k`;
 
-const rate = (cents: number) =>
-  cents % CENTS === 0 ? `${cents / CENTS}` : (cents / CENTS).toFixed(2);
+const rate = (annual: number) => {
+  const cents = Math.round((annual * CENTS) / HOURS_A_YEAR);
+  return cents % CENTS === 0 ? `${cents / CENTS}` : (cents / CENTS).toFixed(2);
+};
 
 const between = (from: string, to: string) => {
   if (from === to) {
@@ -107,25 +106,13 @@ const between = (from: string, to: string) => {
     : `${from}–${to}`;
 };
 
-const SUFFIX: Partial<Record<PayKind, string>> = {
-  onTarget: " OTE",
-  baseOrTarget: " base or OTE",
-  total: " total",
-};
-
-export const formatSalary = (
-  min: number,
-  max: number,
-  unit: PayUnit | undefined
-) => {
-  const high = max || min;
-  if (!unit || high <= 0) {
+export const formatSalary = (salary: Salary | null) => {
+  if (!salary || (salary.max || salary.min) <= 0) {
     return "";
   }
-  const { currency, kind } = unit;
+  const { currency, kind, min, max } = salary;
   const symbol = CURRENCY_SYMBOLS[currency] ?? `${currency} `;
-  const low = min || high;
-  return isRate(kind)
-    ? `${symbol}${between(rate(low), rate(high))}/hr`
-    : `${symbol}${between(compact(low), compact(high))}${SUFFIX[kind] ?? ""}`;
+  const format = kind === "hourly" || kind === "casual" ? rate : compact;
+  const amount = between(format(min || max), format(max || min));
+  return `${min ? "" : "Up to "}${symbol}${amount}${SUFFIX[kind]}`;
 };
