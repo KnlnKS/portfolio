@@ -89,11 +89,18 @@ pnpm --filter @portfolio/web run plan      # preview
 pnpm run deploy                            # build and deploy
 ```
 
-In `.github/workflows/`, `discover.yml` runs discovery daily and commits the records, failing when a firm’s page no longer reads as its connector expects, `sync.yml` runs the sync and deploys hourly and on every push to `main`, failing after the deploy when most boards on one system did not answer, and `ci.yml` runs the gate on every push to `main` and every pull request. The sync needs two repository secrets, `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID`; to make them:
+In `.github/workflows/`, `discover.yml` runs discovery daily and commits the records. It fails when a firm’s page no longer reads as its connector expects. `ci.yml` runs the gate on every push to `main` and every pull request.
+
+`sync.yml` reads every recorded board hourly and on each push to `main`. Seven readers each produce one file. The publisher checks that every company with a board appears exactly once, resolves locations and competing claims across all results, and builds the snapshot. If most boards on a system fail, the run reports the outage after deploying the snapshot.
+
+To benchmark a pushed feature branch, run `gh workflow run sync.yml --ref <branch>`. Branch runs build and prerender the site. Only `main` checks Cloudflare credentials and deploys.
+
+Set the repository secrets `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` for deployment. The Worker uses `SYNC_DISPATCH_TOKEN` to start the hourly workflow on GitHub.
 
 ```sh
 pnpm --filter @portfolio/web exec alchemy profile edit --add Cloudflare   # sign in to Cloudflare
 pnpm --filter @portfolio/web exec alchemy provider cloudflare token       # prints a scoped API token
 gh secret set CLOUDFLARE_API_TOKEN                                         # paste the token
 gh secret set CLOUDFLARE_ACCOUNT_ID                                        # paste the account ID
+gh secret set SYNC_DISPATCH_TOKEN                                         # paste the workflow dispatch token
 ```

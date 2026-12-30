@@ -60,6 +60,12 @@ Boards spelled about 2,000 places 6,128 ways; 99% of job-locations naming a plac
 - A board's answer is kept as its schema decoded it, which is 1.34 to 2.4 times smaller than the raw answer (n8n's Ashby board 1.15 MB against 1.91 MB, December 2026), so the file records the schema's shape and a schema that reads more fields fetches it again. Naming the file after the shape instead left every older shape's file behind: one worktree's cache reached 7,626 files and 2.0 GB, against 3,387 and 832 MB.
 - What is looked up is read again after 30 days, a thirtieth of it a run: kept forever, an early read outlived the site. A company sold after its page was first read stayed private for the investors whose pages say so (Salesforce Ventures, Craft, Emergence). dragonfly.xyz stayed a Dragonfly portfolio company after it began forwarding to the firm's own dragonfly.com, and a homepage that once refused a script was never asked again.
 
+## Reading in parallel (`read.ts`, `sync.yml`)
+
+- [One runner](https://github.com/KnlnKS/portfolio/actions/runs/52592922313) took 222 s for sync alone. Greenhouse's 1,222 boards at 66 ms apart need at least 80 s on one runner. Five readers split the large feeds by board so each shared board has one request and one history. Workday stays together for its cluster limits. The remaining systems share a runner with independent read slots.
+- [Dover alone](https://github.com/KnlnKS/portfolio/actions/runs/52704709607) took 108 s for 71 boards. With empty detail caches, 14 boards returned 429. With the last sync's cache and 350 ms between requests on each feed reader, all 71 answered within 18 s. One Zoho GET waited the full 60 s, so a second request starts after 5 s if the first is still waiting.
+- A second round of runner setup cost 21 s. The publisher starts alongside the readers and waits for them before downloading their results. [Dispatch through prerender](https://github.com/KnlnKS/portfolio/actions/runs/52706255828) took 85 s with warm caches on 30 December 2026, including 6,215 distinct boards. This excludes Cloudflare deployment. An empty cache, a provider cooldown or a backlog of YC dates can still take minutes.
+
 ## A board that does not answer (`last-read.ts`)
 
 - On 28 December 2026 a new required pay field invalidated 827 YC boards while the last successful days still decoded. The next snapshot put 2,494 of 2,699 YC jobs in the same hour. A day proves a board answered, but only a complete listing proves a job was absent. Partial detail reads may resume without replacing that listing.

@@ -3,6 +3,7 @@ import {
   Context,
   DateTime,
   Effect,
+  Exit,
   FileSystem,
   Layer,
   Path,
@@ -11,6 +12,22 @@ import {
 } from "effect";
 
 import type { SourceError } from "./http.ts";
+
+const CACHED_BOARD = /^(?:answers|postings|remembered)\/.+\.json$/u;
+
+const partitionCache = Effect.fnUntraced(function* partitionCache(
+  root: string,
+  used: ReadonlySet<string>
+) {
+  const fs = yield* FileSystem.FileSystem;
+  const path = yield* Path.Path;
+  const files = yield* fs.readDirectory(root, { recursive: true });
+  yield* Effect.forEach(
+    files.filter((file) => CACHED_BOARD.test(file) && !used.has(file)),
+    (file) => fs.remove(path.join(root, file)),
+    { concurrency: 32, discard: true }
+  );
+}, Effect.orDie);
 
 export class Store extends Context.Service<
   Store,
@@ -22,16 +39,26 @@ export class Store extends Context.Service<
     readonly write: (file: string, value: unknown) => Effect.Effect<void>;
   }
 >()("sync/Store") {
-  static readonly layer = (root: string) =>
+  static readonly layer = (root: string, partition = false) =>
     Layer.effect(
       Store,
       Effect.gen(function* layer() {
         const fs = yield* FileSystem.FileSystem;
         const path = yield* Path.Path;
         const writing = yield* Semaphore.make(1);
+        const used = partition ? new Set<string>() : undefined;
+        if (used) {
+          yield* Effect.addFinalizer((exit) =>
+            Exit.isSuccess(exit) ? partitionCache(root, used) : Effect.void
+          );
+        }
+        const fileOf = (file: string) => {
+          used?.add(file);
+          return path.join(root, file);
+        };
         return Store.of({
           read: (file, schema) =>
-            fs.readFileString(path.join(root, file)).pipe(
+            fs.readFileString(fileOf(file)).pipe(
               Effect.flatMap((text) =>
                 Schema.decodeEffect(Schema.fromJsonString(schema))(text).pipe(
                   Effect.tapError((issue) =>
@@ -46,7 +73,7 @@ export class Store extends Context.Service<
             ),
           write: Effect.fnUntraced(
             function* write(file, value) {
-              const target = path.join(root, file);
+              const target = fileOf(file);
               const draft = `${target}.tmp`;
               yield* fs.makeDirectory(path.dirname(target), {
                 recursive: true,

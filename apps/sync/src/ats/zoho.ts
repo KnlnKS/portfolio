@@ -1,7 +1,13 @@
 import { Effect, Schema } from "effect";
 import { decodeHTML } from "entities";
 
-import { fetchText, maybe, missing, parseJson } from "../http.ts";
+import {
+  SentAgainAfter,
+  fetchText,
+  maybe,
+  missing,
+  parseJson,
+} from "../http.ts";
 import { incremental, locatedAt, matches } from "./connector.ts";
 import type { AtsConnector } from "./connector.ts";
 
@@ -34,7 +40,10 @@ const jobsIn = Effect.fnUntraced(function* jobsIn(
   written: RegExp,
   decoded: (jobs: string) => string
 ) {
-  const jobs = written.exec(yield* fetchText(url))?.[1];
+  const html = yield* fetchText(url).pipe(
+    Effect.provideService(SentAgainAfter, "5 seconds")
+  );
+  const jobs = written.exec(html)?.[1];
   return jobs === undefined
     ? yield* missing(url, "Nothing here: the page names no jobs")
     : yield* parseJson(url, Jobs)(decoded(jobs));

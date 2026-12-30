@@ -6,7 +6,7 @@ import { TestClock } from "effect/testing";
 import { postingsFile } from "../src/ats/connector.ts";
 import type { BoardRef } from "../src/ats/connector.ts";
 import { Reading } from "../src/board.ts";
-import { SHOWN_FOR_DAYS, openBoards } from "../src/last-read.ts";
+import { SHOWN_FOR_DAYS, openBoards, systemsDown } from "../src/last-read.ts";
 import { memory, refuse, stuck, web } from "./support.ts";
 
 const TODAY = 20_000;
@@ -55,7 +55,7 @@ const readOn = (
     yield* boards.save;
     return {
       dates: read.flatMap((jobs) => jobs.map(({ postedAt }) => postedAt)),
-      down: boards.down(),
+      down: systemsDown(boards.asked),
       ids: read.map((jobs) => jobs.map(({ id }) => id)),
     };
   }).pipe(Effect.provide([site.layer, store.layer, Reading.layer]));

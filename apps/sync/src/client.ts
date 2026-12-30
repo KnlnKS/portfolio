@@ -45,6 +45,7 @@ const MILLIS_APART: Readonly<Record<string, number>> = {
   "boards-api.greenhouse.io": 66,
   "careers.cisco.com": 150,
   "jobs.ashbyhq.com": 20,
+  "jobs.dover.com": 350,
   "recruiting.paylocity.com": 300,
   "www.battery.com": 1650,
   "www.insightpartners.com": 1500,

@@ -1,6 +1,7 @@
 import { NodeServices } from "@effect/platform-node";
 import { describe, expect, it } from "@effect/vitest";
 import { DAY_MILLIS } from "@portfolio/core/domain";
+import type { Path } from "effect";
 import { Effect, FileSystem, Schema } from "effect";
 import { TestClock } from "effect/testing";
 
@@ -15,7 +16,7 @@ const onDisk = Effect.fnUntraced(function* onDisk<A, E>(
     store: Store["Service"],
     root: string,
     fs: FileSystem.FileSystem
-  ) => Effect.Effect<A, E>
+  ) => Effect.Effect<A, E, FileSystem.FileSystem | Path.Path>
 ) {
   const fs = yield* FileSystem.FileSystem;
   const root = yield* fs.makeTempDirectoryScoped();
@@ -24,6 +25,36 @@ const onDisk = Effect.fnUntraced(function* onDisk<A, E>(
 }, Effect.provide(NodeServices.layer));
 
 describe("Store", () => {
+  it.effect(
+    "partitions only completed reads, retaining reused answers, new postings and pacing",
+    () =>
+      onDisk(
+        Effect.fnUntraced(function* partition(store, root, fs) {
+          const kept = "answers/kept.json";
+          const other = "postings/gem/other.json";
+          const added = "postings/gem/new.json";
+          const state = "workday/wd1.json";
+          for (const file of [kept, other, state]) {
+            yield* store.write(file, { jobs: 1 });
+          }
+          const reader = Store.layer(root, true);
+          yield* Effect.exit(
+            Effect.fail("stopped").pipe(Effect.provide(reader))
+          );
+          expect(yield* fs.exists(`${root}/${other}`)).toBe(true);
+          yield* Effect.gen(function* finished() {
+            const cache = yield* Store;
+            yield* cache.read(kept, Counts);
+            yield* cache.write(added, { jobs: 2 });
+          }).pipe(Effect.provide(reader));
+          expect(yield* fs.exists(`${root}/${other}`)).toBe(false);
+          for (const file of [kept, added, state]) {
+            expect(yield* fs.exists(`${root}/${file}`)).toBe(true);
+          }
+        })
+      )
+  );
+
   it.effect(
     "starts over from a file it cannot read, or that nobody wrote",
     () =>

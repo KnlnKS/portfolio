@@ -1,7 +1,7 @@
 import { Array as Arr, Clock, Effect, Schema } from "effect";
 import { HttpClient, HttpClientError } from "effect/http";
 
-import { SavedPostings, postingsFile } from "./ats/connector.ts";
+import { Ats, SavedPostings, postingsFile } from "./ats/connector.ts";
 import type { BoardRef, Posting } from "./ats/connector.ts";
 import { connectors } from "./ats/registry.ts";
 import { readBoard, warnUnread } from "./board.ts";
@@ -82,13 +82,24 @@ const orLast = (ref: BoardRef, hasAnswered: boolean) =>
     )
   );
 
+export const Answer = Schema.Struct({ ats: Ats, answered: Schema.Boolean });
+
+export const systemsDown = (asked: readonly (typeof Answer.Type)[]) =>
+  Object.entries(Arr.groupBy(asked, ({ ats }) => ats))
+    .filter(
+      ([, boards]) =>
+        boards.length > 1 &&
+        boards.filter(({ answered }) => !answered).length > boards.length / 2
+    )
+    .map(([ats]) => ats);
+
 export const openBoards = Effect.fn("openBoards")(function* openBoards(
   today: number
 ) {
   const store = yield* Store;
   const before = (yield* store.read(FILE, Days)) ?? {};
   const days = new Map<string, number>();
-  const asked: { readonly answered: boolean; readonly ats: string }[] = [];
+  const asked: (typeof Answer.Type)[] = [];
 
   const read = Effect.fn("openBoards.read")(function* read(
     name: string,
@@ -126,15 +137,7 @@ export const openBoards = Effect.fn("openBoards")(function* openBoards(
   });
 
   return {
-    down: () =>
-      Object.entries(Arr.groupBy(asked, ({ ats }) => ats))
-        .filter(
-          ([, boards]) =>
-            boards.length > 1 &&
-            boards.filter(({ answered }) => !answered).length >
-              boards.length / 2
-        )
-        .map(([ats]) => ats),
+    asked,
     read,
     save: Effect.suspend(() => store.write(FILE, Object.fromEntries(days))),
   };

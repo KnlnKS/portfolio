@@ -1,16 +1,20 @@
-import { UNSAID_WORKPLACE } from "@portfolio/core/domain";
-import type { Workplace } from "@portfolio/core/domain";
+import {
+  JobFunction,
+  Level,
+  UNSAID_WORKPLACE,
+  Workplace,
+} from "@portfolio/core/domain";
 import { classifyFunction } from "@portfolio/core/function";
 import type { IndexedJob } from "@portfolio/core/jobs";
 import { classifyLevels } from "@portfolio/core/level";
 import type { Place } from "@portfolio/core/places";
 import { oneLine } from "@portfolio/core/text";
 import { namedWorkplace, settledWorkplace } from "@portfolio/core/workplace";
-import { Array, DateTime, Option } from "effect";
+import { Array, DateTime, Option, Schema } from "effect";
 import { decodeHTML } from "entities";
 
-import { unaddressed } from "./ats/connector.ts";
-import type { Location, Pay, Posting } from "./ats/connector.ts";
+import { Location, Pay, unaddressed } from "./ats/connector.ts";
+import type { Posting } from "./ats/connector.ts";
 import { describedCountry } from "./described-country.ts";
 import { plainText } from "./description.ts";
 import { postingPay, salaryOf } from "./pay.ts";
@@ -79,15 +83,22 @@ export interface NormalizedJob extends Omit<IndexedJob, "company"> {
   readonly url: string;
 }
 
-interface Prepared {
-  readonly department: string;
-  readonly job: Omit<NormalizedJob, "places" | "role" | "salary" | "workplace">;
-  readonly locations: readonly Location[];
-  readonly otherwiseIn: readonly Location[];
-  readonly pay: readonly Pay[];
-  readonly seat: readonly Location[];
-  readonly workplace: Workplace | null;
-}
+export const Prepared = Schema.Struct({
+  department: Schema.String,
+  job: Schema.Struct({
+    fn: Schema.NullOr(JobFunction),
+    level: Level,
+    postedAtMillis: Schema.NullOr(Schema.Int),
+    title: Schema.String,
+    url: Schema.String,
+  }),
+  locations: Schema.Array(Location),
+  otherwiseIn: Schema.Array(Location),
+  pay: Schema.Array(Pay),
+  seat: Schema.Array(Location),
+  workplace: Schema.NullOr(Workplace),
+});
+type Prepared = typeof Prepared.Type;
 
 const describedFunction = (description: string) => {
   if (/\bcustomer relations agent/iu.test(description)) {

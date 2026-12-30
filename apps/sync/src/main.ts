@@ -1,16 +1,35 @@
 import { NodeRuntime, NodeServices } from "@effect/platform-node";
-import { Effect, Layer, Option, Runtime } from "effect";
+import { Config, Effect, Layer, Option, Runtime } from "effect";
 import { Argument, Command, Flag } from "effect/cli";
 
 import { backfillWorkday } from "./ats/workday.ts";
 import { Reading } from "./board.ts";
 import { HttpLive } from "./client.ts";
 import { discover } from "./discover.ts";
+import { READERS, readBatch } from "./read.ts";
 import { Records } from "./records.ts";
 import { Store } from "./store.ts";
 import { sync } from "./sync.ts";
 import { ConsiderBoards } from "./vc/consider.ts";
 import { investors } from "./vc/registry.ts";
+
+const cache = Layer.unwrap(
+  Effect.map(
+    Config.Boolean("PARTITION_CACHE").pipe(Config.withDefault(false)),
+    (partition) => Store.layer(".cache", partition)
+  )
+);
+
+const OUT = "../web/public";
+
+const read = Command.make(
+  "read",
+  { reader: Argument.Literals("reader", READERS) },
+  ({ reader }) => readBatch(reader)
+);
+const assemble = Command.make("assemble", {}, () =>
+  sync({ assemble: true, out: OUT })
+);
 
 const run = Command.make(
   "sync",
@@ -25,7 +44,7 @@ const run = Command.make(
     ),
     out: Flag.String("out").pipe(
       Flag.withDescription("Where the site's data files and logos are written"),
-      Flag.withDefault("../web/public")
+      Flag.withDefault(OUT)
     ),
   },
   ({ limit, only, out }) =>
@@ -70,7 +89,7 @@ const exitWhenDone: Runtime.Teardown = (exit, onExit) => {
 
 NodeRuntime.runMain(
   Command.make("portfolio-sync").pipe(
-    Command.withSubcommands([run, find, backfill]),
+    Command.withSubcommands([run, read, assemble, find, backfill]),
     Command.run({ version: "0.1.0" }),
     Effect.provide(
       Layer.mergeAll(
@@ -78,10 +97,7 @@ NodeRuntime.runMain(
         Records.layer("../../companies"),
         Reading.layer,
         ConsiderBoards.layer
-      ).pipe(
-        Layer.provideMerge(Store.layer(".cache")),
-        Layer.provideMerge(NodeServices.layer)
-      )
+      ).pipe(Layer.provideMerge(cache), Layer.provideMerge(NodeServices.layer))
     )
   ),
   { teardown: exitWhenDone }
