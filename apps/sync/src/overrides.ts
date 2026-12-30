@@ -62,4 +62,8 @@ export const WEBSITES: Readonly<
     "https://www.scalevp.com/portfolio/regie-ai": "regie.ai",
     "https://www.scalevp.com/portfolio/sixfold": "sixfold.ai",
   },
+  "threshold-ventures": {
+    "Vera Health": "verahealth.ai",
+    Yammer: "yammer.com",
+  },
 };

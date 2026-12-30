@@ -15,6 +15,7 @@ import {
   HttpClientRequest,
 } from "effect/http";
 
+import { browserTransport } from "./browser-transport.ts";
 import {
   ANSWERS_WITHIN,
   NOT_MODIFIED,
@@ -23,7 +24,6 @@ import {
 } from "./http.ts";
 import { Store } from "./store.ts";
 import { workdayRequests } from "./workday-client.ts";
-import { workdayTransport } from "./workday-transport.ts";
 import { ycRequests } from "./yc-client.ts";
 
 const RETRIES = 5;
@@ -158,9 +158,18 @@ export const answering = (
 export const HttpLive = Layer.effect(
   HttpClient.HttpClient,
   Effect.gen(function* live() {
+    const browser = yield* browserTransport;
+    const client = HttpClient.transform(
+      yield* HttpClient.HttpClient,
+      (response, request) =>
+        request.url.startsWith("https://atomico.com/partners") ||
+        request.url === "https://threshold.vc/portfolio"
+          ? browser.execute(request)
+          : response
+    );
     return workdayRequests(
-      answering(yield* HttpClient.HttpClient, yield* ycRequests(yield* Store)),
-      yield* workdayTransport,
+      answering(client, yield* ycRequests(yield* Store)),
+      browser,
       yield* Store
     );
   })

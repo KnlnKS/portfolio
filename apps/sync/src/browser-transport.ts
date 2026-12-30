@@ -137,7 +137,7 @@ export const withFallback = (
   );
 };
 
-export const workdayTransport = Effect.gen(function* workdayClient() {
+export const browserTransport = Effect.gen(function* browserClient() {
   const native = withFallback(
     yield* browser("chrome"),
     yield* browser("safari")

@@ -3,10 +3,10 @@ import { DateTime, Effect, Fiber, Schema } from "effect";
 import { HttpClient } from "effect/http";
 import { TestClock } from "effect/testing";
 
+import { withFallback } from "../src/browser-transport.ts";
 import { fetchText } from "../src/http.ts";
 import { Store } from "../src/store.ts";
 import { workdayRequests } from "../src/workday-client.ts";
-import { withFallback } from "../src/workday-transport.ts";
 import { web, memory, refuse } from "./support.ts";
 
 const board = "https://acme.wd1.myworkdayjobs.com/jobs";

@@ -1,7 +1,7 @@
 import { expect, it } from "@effect/vitest";
 import { Effect } from "effect";
 
-import { withFallback } from "../src/workday-transport.ts";
+import { withFallback } from "../src/browser-transport.ts";
 import { web } from "./support.ts";
 
 it.effect(

@@ -3,6 +3,7 @@ import { Effect, Schema } from "effect";
 
 import { DESCRIBED_BEST_BY, OWN_SITE } from "../src/companies.ts";
 import { companyDomain } from "../src/url.ts";
+import { atomico } from "../src/vc/atomico.ts";
 import { benchmark } from "../src/vc/benchmark.ts";
 import { capitalgCompanies } from "../src/vc/capitalg.ts";
 import { ciscoCompanies } from "../src/vc/cisco-investments.ts";
@@ -28,6 +29,7 @@ import { investors } from "../src/vc/registry.ts";
 import { sanityCompanies } from "../src/vc/sanity.ts";
 import { sapphireStatus } from "../src/vc/sapphire.ts";
 import { southParkCommons } from "../src/vc/south-park-commons.ts";
+import { threshold } from "../src/vc/threshold.ts";
 import { tigerGlobal } from "../src/vc/tiger-global.ts";
 import { webflow } from "../src/vc/webflow.ts";
 import { wordpress } from "../src/vc/wordpress.ts";
@@ -175,6 +177,66 @@ const portfolioFrom = (
     Effect.provide([site.layer, memory().layer, ConsiderBoards.layer])
   );
 };
+
+const getroPage = (names: string[]) =>
+  JSON.stringify({
+    results: {
+      companies: names.map((name) => ({ name })),
+      count: names.length,
+    },
+  });
+
+const nextPage = (pageProps: unknown) =>
+  `<script id="__NEXT_DATA__" type="application/json">${JSON.stringify({ props: { pageProps } })}</script>`;
+
+it.effect(
+  "takes only Atomico’s cumulative final page and preserves exits on the hiring board",
+  () =>
+    Effect.gen(function* partnerships() {
+      const site = "https://atomico.com/partners";
+      const active = {
+        name: "Active",
+        slug: "active",
+        status: { name: "Current" },
+      };
+      const exited = { name: "Past", slug: "past", status: { name: "Exited" } };
+      const rows = yield* portfolioFrom(atomico, {
+        [site]: nextPage({ filteredContent: { count: 2, data: [active] } }),
+        [`${site}?page=2`]: nextPage({
+          filteredContent: { count: 2, data: [active, exited] },
+        }),
+        [`${site}/active`]: nextPage({
+          sidebar: { socials: { website: { url: "https://active.io/ " } } },
+        }),
+        [`${site}/past`]: nextPage({ sidebar: { socials: null } }),
+        "https://api.getro.com/api/v2/collections/36986/search/companies":
+          getroPage(["Past"]),
+      });
+      expect(rows).toMatchObject([
+        { name: "Active", status: "private", website: "https://active.io/" },
+        { name: "Past", exited: true, status: undefined },
+      ]);
+    })
+);
+
+it.effect(
+  "reads the complete Threshold tab once even when another tab repeats the company",
+  () =>
+    Effect.gen(function* tabs() {
+      const card = `<div class="company_collection-item"><div class="text-size-xlarge">One</div>
+      <div class="text-weight-bold">M&amp;A</div><div class="text-weight-bold">M&amp;A</div>
+      <a href="https://one.co">Company website</a></div>`;
+      const rows = yield* portfolioFrom(threshold, {
+        "https://threshold.vc/portfolio": `<div data-w-tab="Tab 2">${card}</div><div data-w-tab="Tab 4">${card}</div>`,
+        "https://jobs.threshold.vc/companies": '{"csrfToken":"t"}',
+        "https://jobs.threshold.vc/api-boards/search-companies":
+          '{"companies":[]}',
+      });
+      expect(rows).toMatchObject([
+        { name: "One", status: "acquired", website: "https://one.co" },
+      ]);
+    })
+);
 
 const generalAtlanticItem = (name: string, website: string, exit: string) => `
   <div class="investments-item">

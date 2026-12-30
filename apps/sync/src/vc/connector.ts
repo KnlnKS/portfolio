@@ -147,6 +147,7 @@ export const withBoard = <R1, R2>(
           ? company
           : own;
         return {
+          ...own,
           ...company,
           copy: words.copy,
           description: words.description,

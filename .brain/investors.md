@@ -30,7 +30,7 @@ Only what a connector cannot show.
 
 - **a16z**: an exited company may still read "Active".
 - **Accel**: "Current status" is unset for some companies still running.
-- **Atomico**: atomico.com answers every script, robots.txt included, with Vercel's checkpoint (429); read from its Getro board.
+- **Atomico** returns HTTP 429 to the default client. Its [directory](https://atomico.com/partners) grows cumulatively with each page. On 30 December 2026, the first and fourth pages held 40 and 132 entries respectively, including 49 exits. An exit does not say how the company left.
 - **Bain Capital Ventures**: more companies load through a server action whose id changes every deploy. Its board is all of Bain Capital's; private equity holdings are tagged `bain-pe` and left out, and asking for `bain-ventures` alone returns one company.
 - **Battery**: websites appear only on company pages. The site answers about 40 pages a minute, then a Cloudflare 429; at 36 a minute all 100 were answered, so it is asked every 1.65 s. Its robots.txt asks a 600 s crawl delay (a day and a half a run), which is not kept.
 - **Bedrock**: companies are named only by logo alt text; Bitcoin is listed and is not a company. The site names five companies in all (December 2026).
@@ -65,7 +65,7 @@ Only what a connector cannot show.
 - **Scale**: System Initiative is left out: systeminit.com no longer resolves, and nothing public says Swamp is the same company.
 - **South Park Commons**: since 26 December 2026 the jobs page draws a few jobs and loads the rest from `/jobs-data.json`. Since 18 December 2026 the list gives a company's stage as a number, `stageRank`, where it gave a word. 8 is acquired: all 17 companies an archived page calls Acquired have it, as do Tezi, Lica and Convogo, bought in 2026, and Flowstate, whose sale nothing else reports. 9 is Meesho alone, which is public, and one case is too few to read. The rest are funding stages, and companies that shut down keep theirs (Rooted, Partyhat, Blackwing), so they are no status.
 - **Spark**: the "all companies" list names 46, and the sector lists below it repeat them (December 2026).
-- **Threshold**: threshold.vc answers scripts with a Cloudflare challenge (403); read from its Consider board.
+- **Threshold** returns HTTP 403 to the default client. The [full portfolio](https://threshold.vc/portfolio) has 91 cards including 23 exits, but the Exits tab shows only 11. The mobile layout repeats the status. Vera Health’s link contains its description and Yammer’s URL has a malformed host.
 - **Thrive**: thrivecap.com names no company; read from its Getro board, which leaves some holdings out. Ethos went offline in April 2025, Thrive One needs a login, and 13F filings list only public holdings.
 - **Y Combinator**: Algolia answers at most 1,000 hits a query and 50 queries a request; the page's search key expires within two days. Its "Acquired" names no buyer, and in December 2026 six companies it so marks had no sale a search could find and were still shipping (Gem, Rutter, Courier, Doppler, Axoni, Coursedog); a private-equity stake may be what it counts. Its word still stands: it marks 763 recorded companies acquired, 625 on its word alone, and 12 were corrected by hand.
 - **Zeev**: Seal's website is DocuSign's post about buying it, Novee's the template `www.company.com`.
