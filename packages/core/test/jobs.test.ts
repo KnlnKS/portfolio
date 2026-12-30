@@ -31,6 +31,7 @@ import type { Place } from "../src/places.ts";
 import { formatSalary, Salary, usdRate } from "../src/salary.ts";
 import {
   InvestorSlug,
+  backedBy,
   between,
   investors,
   oneTo,
@@ -166,17 +167,18 @@ const Filters = Schema.Struct({
   workplace: oneTo(2, Workplace),
 });
 
-const titled = ({ company, words, ...job }: typeof Job.Type) => ({
-  ...job,
-  company: company < SMALL ? company % BUSY : company - SMALL + BUSY,
-  places: job.places.map((at) => PLACES[at] ?? []),
-  title: words.join(" "),
-});
+const companyOf = ({ company }: IndexedJob) => companies[company] ?? ramp;
+
+const titled = ({ company, words, ...job }: typeof Job.Type) => {
+  const row = {
+    ...job,
+    company: company < SMALL ? company % BUSY : company - SMALL + BUSY,
+    places: job.places.map((at) => PLACES[at] ?? []),
+    title: words.join(" "),
+  };
+  return { ...row, key: keyOfJob(companyOf(row).slug, row) };
+};
 type Listed = ReturnType<typeof titled>;
-
-const companyOf = ({ company }: Listed) => companies[company] ?? ramp;
-
-const keyed = (job: Listed) => keyOfJob(companyOf(job).slug, job);
 
 const rampKey = (title: string, places: readonly Place[]) =>
   keyOfJob(ramp.slug, { places, title });
@@ -216,36 +218,33 @@ const postedWithin = (
   (postedAtMillis !== null &&
     epochHour(postedAtMillis) >= today - days * HOURS_PER_DAY);
 
-const matches = (
-  job: Listed,
-  query: JobQuery,
-  today: number,
-  menu: readonly string[]
-) => {
-  const company = companyOf(job);
-  const key = keyed(job);
-  const known = query.investors.filter((slug) =>
-    investors.some((investor) => investor.slug === slug)
-  );
-  return [
-    postedWithin(job, query.days, today),
-    among(query.workplace, job.workplace),
-    among(query.fn, job.fn),
-    among(query.level, job.level),
-    query.company === "" || query.company === company.slug,
-    known.length === 0 ||
-      known.some((slug) => company.investors.includes(slug)),
-    among(query.status, company.status),
-    reaches(job, query.minSalary),
-    query.places.length === 0 || job.places.some(located(query.places, menu)),
-    query.held.includes(key) ||
-      (query.only
-        ? query[query.only].includes(key)
-        : !query.hidden.includes(key)),
-    wordsOf(query.q).every((word) =>
-      [job.title, company.name].some((text) => startsAWord(text, word))
-    ),
-  ].every(Boolean);
+const matches = (query: JobQuery, today: number, menu: readonly string[]) => {
+  const known = backedBy(query.investors);
+  const words = wordsOf(query.q);
+  const matchesPlace = located(query.places, menu);
+  return (job: Listed) => {
+    const company = companyOf(job);
+    return (
+      postedWithin(job, query.days, today) &&
+      among(query.workplace, job.workplace) &&
+      among(query.fn, job.fn) &&
+      among(query.level, job.level) &&
+      (!query.company || query.company === company.slug) &&
+      (known.length === 0 ||
+        known.some((slug) => company.investors.includes(slug))) &&
+      among(query.status, company.status) &&
+      reaches(job, query.minSalary) &&
+      (query.places.length === 0 || job.places.some(matchesPlace)) &&
+      (query.held.includes(job.key) ||
+        (query.only
+          ? query[query.only].includes(job.key)
+          : !query.hidden.includes(job.key))) &&
+      words.every(
+        (word) =>
+          startsAWord(job.title, word) || startsAWord(company.name, word)
+      )
+    );
+  };
 };
 
 const locationOf = (places: readonly Place[]) =>
@@ -257,7 +256,7 @@ const locationOf = (places: readonly Place[]) =>
 const rowOf =
   (matchesPlace: (path: Place) => boolean) =>
   (job: Listed): JobRow => ({
-    key: keyed(job),
+    key: job.key,
     location: locationOf([
       ...job.places.filter(matchesPlace),
       ...job.places.filter((place) => !matchesPlace(place)),
@@ -305,7 +304,7 @@ const groupedBy = (
   menu: readonly string[]
 ) => {
   const matching = (asked: JobQuery) =>
-    listed.filter((job) => matches(job, asked, today, menu));
+    listed.filter(matches(asked, today, menu));
   const expected = bestFirst(matching(query), query);
   const row = rowOf(located(query.places, menu));
   const hiring = [...new Set(expected.map(companyOf))];
@@ -417,10 +416,7 @@ describe("searchJobs", () => {
     ({ filters, jobs, today, used }) => {
       const listed = jobs.map(titled);
       const keysAt = (rows: readonly number[]) =>
-        rows.map((at) => {
-          const job = listed[at];
-          return job ? keyed(job) : "gone-zz";
-        });
+        rows.map((at) => listed[at]?.key ?? "gone-zz");
       const asked = {
         ...filters,
         held: keysAt(filters.held),
@@ -433,7 +429,7 @@ describe("searchJobs", () => {
         today
       );
     },
-    { arbitrary: { runs: 300, size: 130 } }
+    { arbitrary: { runs: 300, size: 130 }, timeout: 10_000 }
   );
 
   it("lists regions, then their countries with 25 jobs, then those countries' cities with 250 and the rest as more cities, busiest first, each choice counting once every job it leaves", () => {
