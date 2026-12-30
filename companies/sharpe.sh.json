@@ -1,10 +1,9 @@
 {
   "name": "Sharpe",
-  "status": "private",
+  "status": "inactive",
   "description": "Agents for quantitative research and financial data science.",
   "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
-  ],
-  "searched": "2026-12-20"
+  ]
 }

@@ -6,5 +6,9 @@
   "investors": [
     "norwest"
   ],
-  "searched": "2026-12-16"
+  "board": {
+    "ats": "jazzhr",
+    "board": "cytovale"
+  },
+  "searched": "2026-12-30"
 }

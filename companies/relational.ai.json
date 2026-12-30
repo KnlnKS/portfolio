@@ -7,11 +7,7 @@
     "menlo-ventures",
     "madrona"
   ],
-  "board": {
-    "ats": "greenhouse",
-    "board": "relationalai"
-  },
-  "searched": "2026-12-29",
+  "searched": "2026-12-30",
   "override": {
     "fallback": "private",
     "why": "Its site is live, and no sale or shutdown is reported."

@@ -1,8 +1,8 @@
 {
   "name": "microsandbox",
   "status": "private",
-  "description": "a computer for AI agents, wherever you need it.",
-  "describedBy": "y-combinator",
+  "description": "Open-source microVM sandboxes for AI agents and untrusted code. Run locally on macOS, Linux, and Windows, or in our managed cloud.",
+  "describedBy": "microsandbox.dev",
   "investors": [
     "y-combinator"
   ],

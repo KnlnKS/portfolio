@@ -1,8 +1,8 @@
 {
   "name": "Canary",
   "status": "private",
-  "description": "Adversarial AI that breaks your AI",
-  "describedBy": "y-combinator",
+  "description": "Canary checks your agent's decisions against what you asked for, tries to break the app and reports what failed. Try it in Claude Code, Codex or Cursor.",
+  "describedBy": "canary.fly",
   "investors": [
     "y-combinator"
   ],

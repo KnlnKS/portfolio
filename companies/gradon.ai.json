@@ -1,5 +1,6 @@
 {
   "name": "Gradon",
+  "slug": "gradon-ai",
   "status": "private",
   "description": "Legora for AEC (Architecture, Engineering, & Construction) firms",
   "describedBy": "y-combinator",
@@ -10,5 +11,5 @@
     "ats": "yc",
     "board": "gradon"
   },
-  "searched": "2026-12-18"
+  "searched": "2026-12-30"
 }

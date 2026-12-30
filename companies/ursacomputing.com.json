@@ -5,7 +5,7 @@
   "investors": [
     "gv"
   ],
-  "searched": "2026-12-20",
+  "searched": "2026-12-30",
   "override": {
     "fallback": "acquired",
     "why": "ursacomputing.com no longer resolves; the company merged into Voltron Data, the Apache Arrow company formed from it."

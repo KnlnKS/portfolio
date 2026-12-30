@@ -7,5 +7,10 @@
   "investors": [
     "nea"
   ],
-  "searched": "2026-12-16"
+  "board": {
+    "ats": "ashby",
+    "board": "amp"
+  },
+  "guessed": true,
+  "searched": "2026-12-30"
 }

@@ -7,5 +7,9 @@
   "investors": [
     "y-combinator"
   ],
-  "searched": "2026-12-16"
+  "board": {
+    "ats": "yc",
+    "board": "isengard-industries-inc"
+  },
+  "searched": "2026-12-30"
 }

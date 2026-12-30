@@ -9,7 +9,11 @@
     "capitalg",
     "matrix"
   ],
-  "searched": "2026-12-20",
+  "board": {
+    "ats": "careers",
+    "board": "https://www.care.com/child-care-jobs"
+  },
+  "searched": "2026-12-30",
   "override": {
     "status": "acquired",
     "why": "IAC bought Care.com for about $500 million in February 2020."

@@ -3,9 +3,7 @@
   "slug": "everyonemedicines-com",
   "description": "Individualized precision therapeutics",
   "describedBy": "khosla-ventures",
-  "investors": [
-    "khosla-ventures"
-  ],
+  "investors": [],
   "override": {
     "status": "inactive",
     "fallback": "private",

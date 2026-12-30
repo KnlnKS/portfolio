@@ -1,7 +1,7 @@
 {
   "name": "Fresco",
   "status": "private",
-  "description": "Upload drawings and specs for a free Division 8 takeoff. Faster bids, fewer mistakes.",
+  "description": "Fresco reads the door schedule, floor plans, elevations and 087100 spec together and flags what disagrees, so a Division 8 takeoff takes minutes, not days.",
   "describedBy": "fresco.build",
   "investors": [
     "y-combinator"

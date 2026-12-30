@@ -5,7 +5,11 @@
   "investors": [
     "sequoia"
   ],
-  "searched": "2026-12-16",
+  "board": {
+    "ats": "adp",
+    "board": "a832d453-6bcf-4421-aa6a-f2a4cf0b96ea/9201147381424_3"
+  },
+  "searched": "2026-12-30",
   "override": {
     "fallback": "private",
     "why": "Its site is live with current apparel and esports content, and no sale or shutdown is reported."

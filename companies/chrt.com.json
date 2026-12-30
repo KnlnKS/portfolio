@@ -1,7 +1,7 @@
 {
   "name": "chrt",
   "status": "private",
-  "description": "chrt is a logistics platform for time-critical shipping",
+  "description": "a platform for time-critical logistics operated by AI agents",
   "describedBy": "y-combinator",
   "investors": [
     "y-combinator"

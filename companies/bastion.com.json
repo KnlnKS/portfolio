@@ -1,7 +1,7 @@
 {
   "name": "Bastion",
   "status": "private",
-  "description": "The full stack, trusted stablecoin solution to securely issue, custody, move, and convert digital assets, under our licenses or your own.",
+  "description": "Secure, scalable stablecoin infrastructure for enterprises: embedded wallets and custody, payments, USDC rewards and stablecoin issuance via one API.",
   "describedBy": "bastion.com",
   "investors": [
     "a16z"
