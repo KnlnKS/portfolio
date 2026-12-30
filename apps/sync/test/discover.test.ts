@@ -2,7 +2,6 @@ import { NodeServices } from "@effect/platform-node";
 import { describe, expect, it } from "@effect/vitest";
 import { Cause, Effect, Exit, FileSystem, Layer, Logger } from "effect";
 
-import { Reading } from "../src/board.ts";
 import { discover } from "../src/discover.ts";
 import { Records, UNSEARCHED } from "../src/records.ts";
 import type { CompanyRecord } from "../src/records.ts";
@@ -64,7 +63,6 @@ const discovered = Effect.fnUntraced(function* discovered(
       Layer.mergeAll(
         Records.layer(root),
         memory().layer,
-        Reading.layer,
         ConsiderBoards.layer,
         Logger.layer([Logger.make(({ message }) => said.push(String(message)))])
       ).pipe(Layer.provideMerge(scripted.layer))

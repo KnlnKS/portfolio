@@ -1,6 +1,7 @@
 import {
   Cause,
   Clock,
+  Context,
   Effect,
   Layer,
   Schedule,
@@ -50,9 +51,16 @@ export const sendingAgain = (client: HttpClient.HttpClient) =>
   );
 
 const A_MINUTE = 60_000;
-const MILLIS_APART: Readonly<Record<string, number>> = {
+const GreenhouseInterval = Context.Reference<number>("GreenhouseInterval", {
+  defaultValue: () => 66,
+});
+
+export const discoveryPace = Effect.provideService(GreenhouseInterval, 121);
+
+type Interval = number | Effect.Effect<number>;
+const MILLIS_APART: Readonly<Record<string, Interval>> = {
   "apply.workable.com": 50,
-  "boards-api.greenhouse.io": 66,
+  "boards-api.greenhouse.io": GreenhouseInterval,
   "careers.cisco.com": 150,
   "jobs.ashbyhq.com": 20,
   "jobs.dover.com": 350,
@@ -62,7 +70,7 @@ const MILLIS_APART: Readonly<Record<string, number>> = {
   "www.insightpartners.com": 1500,
 };
 
-const turnsEvery = (apart: number) => {
+const turnsEvery = (apart: Interval) => {
   const gate = Semaphore.makeUnsafe(1);
   let refusedUntil = 0;
   return {
@@ -70,9 +78,11 @@ const turnsEvery = (apart: number) => {
       refusedUntil = now + A_MINUTE;
     }),
     turn: gate.withPermits(1)(
-      Effect.flatMap(Clock.currentTimeMillis, (now) =>
-        Effect.sleep(Math.max(apart, refusedUntil - now))
-      )
+      Effect.gen(function* wait() {
+        const delay = typeof apart === "number" ? apart : yield* apart;
+        const now = yield* Clock.currentTimeMillis;
+        yield* Effect.sleep(Math.max(delay, refusedUntil - now));
+      })
     ),
   };
 };
@@ -85,13 +95,17 @@ const takingTurns = (client: HttpClient.HttpClient) => {
     ])
   );
   return HttpClient.transform(client, (response, request) => {
-    const host = hosts.get(URL.parse(request.url)?.host ?? "");
+    const name = URL.parse(request.url)?.host ?? "";
+    const host = hosts.get(name);
     return host
       ? Effect.gen(function* inTurn() {
           yield* host.turn;
           const answer = yield* response;
           if (answer.status === TOO_MANY_REQUESTS) {
             yield* host.refused;
+            yield* Effect.logWarning(
+              `${name} answered 429, pausing for a minute`
+            );
           }
           return answer;
         })

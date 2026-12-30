@@ -3,7 +3,12 @@ import { slugify } from "@portfolio/core/ids";
 import { load } from "cheerio";
 import { DateTime, Effect, Schema } from "effect";
 
-import { COMPANIES_AT_ONCE, countByAts, findBoard } from "./board.ts";
+import {
+  BOARDS_AT_ONCE,
+  COMPANIES_AT_ONCE,
+  boardSearch,
+  countByAts,
+} from "./board.ts";
 import {
   OWN_SITE,
   aboutOf,
@@ -15,7 +20,13 @@ import {
   withSlugs,
 } from "./companies.ts";
 import type { Company, Portfolio } from "./companies.ts";
-import { broken, fetchPage, isRefusal, isUnreadable } from "./http.ts";
+import {
+  broken,
+  fetchPage,
+  isRefusal,
+  isUnreadable,
+  sourceFailure,
+} from "./http.ts";
 import {
   Records,
   UNSEARCHED,
@@ -96,6 +107,9 @@ const asOnHomepage = (company: Company, page: Homepage | null | undefined) => {
     : named;
 };
 
+const homepages = (domains: readonly string[]) =>
+  remembered("homepages", domains, Homepage, homepage, COMPANIES_AT_ONCE);
+
 const asOnHomepages = Effect.fn("asOnHomepages")(function* asOnHomepages(
   portfolios: readonly Portfolio[],
   known: ReadonlyMap<string, CompanyRecord>
@@ -103,12 +117,8 @@ const asOnHomepages = Effect.fn("asOnHomepages")(function* asOnHomepages(
   const aliases = aliasesIn(known);
   const notBackedBy = notBackedByIn(known);
   const listed = mergeCompanies(portfolios, aliases, notBackedBy);
-  const pages = yield* remembered(
-    "homepages",
-    listed.map(({ domain }) => domain),
-    Homepage,
-    homepage,
-    COMPANIES_AT_ONCE
+  const pages = yield* homepages(
+    listed.flatMap(({ domain }) => (known.has(domain) ? [] : [domain]))
   );
   const moves = new Map(
     listed.flatMap((company): [string, string][] => {
@@ -172,9 +182,28 @@ export const discover = Effect.fn("discover")(function* discover(
   const records = yield* Records;
   const today = epochDay(DateTime.toEpochMillis(yield* DateTime.now));
   const known = yield* records.read;
-  const portfolios = yield* Effect.forEach(
-    investors,
-    (connector) => portfolioOf(connector, known),
+  const boards = yield* boardSearch(today);
+  const systems = Map.groupBy(known, ([, { board }]) => board?.ats);
+  for (const [system, companies] of systems) {
+    yield* Effect.forEach(
+      companies,
+      ([domain, record]) => {
+        const { name, status } = corrected(record, record.override);
+        const company = { domain, name, names: [name], status };
+        return isSearchable(company, record.override)
+          ? boards.prepare(company, record)
+          : Effect.void;
+      },
+      { concurrency: system ? BOARDS_AT_ONCE : 64, discard: true }
+    ).pipe(Effect.forkChild);
+  }
+  const [portfolios] = yield* Effect.all(
+    [
+      Effect.forEach(investors, (connector) => portfolioOf(connector, known), {
+        concurrency: "unbounded",
+      }),
+      homepages([...known.keys()]),
+    ],
     { concurrency: "unbounded" }
   );
   const { companies, movedFrom } = yield* asOnHomepages(portfolios, known);
@@ -193,7 +222,7 @@ export const discover = Effect.fn("discover")(function* discover(
   );
 
   let done = 0;
-  let unanswered = 0;
+  const unanswered: string[] = [];
   const found = yield* Effect.forEach(
     atAddresses,
     Effect.fnUntraced(function* record(listed) {
@@ -201,9 +230,11 @@ export const discover = Effect.fn("discover")(function* discover(
       const override = previous?.override;
       const company = corrected(listed, override);
       const finding = isSearchable(company, override)
-        ? yield* findBoard(company, previous ?? UNSEARCHED, today).pipe(
-            Effect.catch(() => {
-              unanswered += 1;
+        ? yield* boards.find(company, previous ?? UNSEARCHED).pipe(
+            Effect.catch((error) => {
+              unanswered.push(
+                `${URL.parse(error.url)?.host ?? error.url} ${sourceFailure(error)}`
+              );
               return Effect.succeed(UNSEARCHED);
             })
           )
@@ -239,9 +270,15 @@ export const discover = Effect.fn("discover")(function* discover(
     { concurrency: COMPANIES_AT_ONCE, discard: true }
   );
 
-  if (unanswered > 0) {
+  if (unanswered.length > 0) {
     yield* Effect.logWarning(
-      `${unanswered} companies got no answer about their board; looking again next run`
+      `${unanswered.length} companies got no answer about their board; looking again next run`,
+      Object.fromEntries(
+        Array.from(
+          Map.groupBy(unanswered, (reason) => reason),
+          ([reason, failures]) => [reason, failures.length]
+        )
+      )
     );
   }
   const unlabelled = found

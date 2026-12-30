@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
 
 concurrency:
-  group: discover
+  group: discover-${{ github.ref }}
   cancel-in-progress: false
 
 permissions:
@@ -51,5 +51,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "Record the companies and boards found on $(date -u +%F)"
-          git pull --rebase
-          git push
+          if [ "$GITHUB_REF" = refs/heads/main ]; then
+            git pull --rebase
+            git push
+          fi

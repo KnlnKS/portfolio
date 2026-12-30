@@ -4,7 +4,7 @@ import { Argument, Command, Flag } from "effect/cli";
 
 import { backfillWorkday } from "./ats/workday.ts";
 import { Reading } from "./board.ts";
-import { HttpLive } from "./client.ts";
+import { HttpLive, discoveryPace } from "./client.ts";
 import { discover } from "./discover.ts";
 import { READERS, readBatch } from "./read.ts";
 import { Records } from "./records.ts";
@@ -74,7 +74,9 @@ const backfill = Command.make(
   )
 );
 
-const find = Command.make("discover", {}, () => discover(investors)).pipe(
+const find = Command.make("discover", {}, () =>
+  discover(investors).pipe(discoveryPace)
+).pipe(
   Command.withDescription(
     "Read every investor's portfolio and record each company and its board"
   )

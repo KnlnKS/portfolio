@@ -3,7 +3,7 @@ import { Clock, Data, Effect, Fiber, Layer, Schema } from "effect";
 import { HttpClient, HttpClientError, HttpClientResponse } from "effect/http";
 import { TestClock } from "effect/testing";
 
-import { answering, sendingAgain } from "../src/client.ts";
+import { answering, discoveryPace, sendingAgain } from "../src/client.ts";
 import { SentAgainAfter, fetchJsonCached, fetchText } from "../src/http.ts";
 import { memory, refuse } from "./support.ts";
 
@@ -169,7 +169,7 @@ describe("answering", () => {
   );
 
   it.effect(
-    "asks Greenhouse once every 66 ms and other hosts at once, and lets a request wait longer than it may take",
+    "keeps discovery below 500 Greenhouse requests a minute without slowing other hosts or timing out queued requests",
     () =>
       Effect.gen(function* paced() {
         const board = "https://boards-api.greenhouse.io/v1/boards/acme/jobs";
@@ -177,7 +177,7 @@ describe("answering", () => {
           Effect.succeed(new Response("ok"))
         );
         const ask = (url: string) =>
-          Effect.forEach(Array.from({ length: 2000 }), () => fetchText(url), {
+          Effect.forEach(Array.from({ length: 1000 }), () => fetchText(url), {
             concurrency: "unbounded",
           }).pipe(
             Effect.provide(
@@ -185,15 +185,15 @@ describe("answering", () => {
             ),
             Effect.forkChild
           );
-        const boards = yield* ask(board);
+        const boards = yield* ask(board).pipe(discoveryPace);
         yield* ask(URL);
-        yield* TestClock.adjust("66 seconds");
+        yield* TestClock.adjust("1 minute");
         expect(Object.fromEntries(sent)).toStrictEqual({
-          [URL]: 2000,
-          [board]: 1000,
+          [URL]: 1000,
+          [board]: 495,
         });
         yield* TestClock.adjust("3 minutes");
-        expect(yield* Fiber.join(boards)).toHaveLength(2000);
+        expect(yield* Fiber.join(boards)).toHaveLength(1000);
       })
   );
 

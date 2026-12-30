@@ -8,7 +8,7 @@ import {
   missing,
   parseJson,
 } from "../http.ts";
-import { incremental, locatedAt, matches } from "./connector.ts";
+import { incremental, locatedAt, matches, subdomain } from "./connector.ts";
 import type { AtsConnector } from "./connector.ts";
 
 const LISTED = /<input\b[^>]*?\bvalue="([^"]*)"[^>]*?\bid="jobs"/u;
@@ -49,14 +49,20 @@ const jobsIn = Effect.fnUntraced(function* jobsIn(
     : yield* parseJson(url, Jobs)(decoded(jobs));
 });
 
+const BOARD = new RegExp(
+  String.raw`${subdomain()}(\.zohorecruit\.(?:com\.au|ca|com|eu|in))(?:/jobs/(\w+))?`,
+  "giu"
+);
+
 export const zoho: AtsConnector = {
   ats: "zoho",
   readWithin: "12 minutes",
   find: (html) =>
     matches(
       html,
-      /(?<![\w.-])([a-z0-9][\w-]*\.zohorecruit\.(?:com\.au|ca|com|eu|in))(?:\/jobs\/(\w+))?/giu,
-      ([, host = "", site = "Careers"]) => `${host.toLowerCase()}/jobs/${site}`
+      BOARD,
+      ([, company = "", host = "", site = "Careers"]) =>
+        `${(company + host).toLowerCase()}/jobs/${site}`
     ).filter((board) => !board.startsWith("www.")),
   postings: incremental(
     "zoho",

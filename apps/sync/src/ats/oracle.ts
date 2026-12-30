@@ -69,7 +69,7 @@ export const oracle: AtsConnector = {
   find: (html) =>
     matches(
       html,
-      /(?<![\w.-])([a-z0-9][\w.-]*\.oraclecloud\.com)\/hcmUI\/CandidateExperience\/[\w-]+\/sites\/([\w-]+)/giu,
+      /(?<=(?<![\w.-])([a-z0-9][\w.-]*\.oraclecloud\.com))\/hcmUI\/CandidateExperience\/[\w-]+\/sites\/([\w-]+)/giu,
       ([, host = "", site = ""]) => `${host.toLowerCase()}/${site}`
     ),
   postings: incremental(

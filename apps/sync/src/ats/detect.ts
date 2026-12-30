@@ -98,14 +98,17 @@ export const findBoards = (text: string): BoardRef[] => {
   );
 };
 
-const candidates = (prospect: Prospect, own: string, all = own) => {
+const candidates = (prospect: Prospect, all: string, own?: string) => {
+  const boards = findBoards(all);
   const named = (ref: BoardRef) => namedAfter(ref, prospect);
   const unnamed =
     prospect.status === "acquired"
       ? []
-      : findBoards(own).filter((ref) => !named(ref));
+      : (own === undefined ? boards : findBoards(own)).filter(
+          (ref) => !named(ref)
+        );
   return [
-    ...findBoards(all).filter(named),
+    ...boards.filter(named),
     ...(unnamed.length > UNNAMED_AT_MOST ? [] : unnamed),
   ];
 };
@@ -155,7 +158,11 @@ const text = (pages: readonly Page[]) =>
 const isOwn = ({ own }: Loaded) => own;
 
 const boardsOn = (prospect: Prospect, pages: readonly Loaded[]) =>
-  candidates(prospect, text(pages.filter(isOwn)), text(pages));
+  candidates(
+    prospect,
+    text(pages),
+    pages.every(isOwn) ? undefined : text(pages.filter(isOwn))
+  );
 
 const leadsIn = ({ html }: Page) => {
   const page = unescape(html);
@@ -223,6 +230,9 @@ const scan = Effect.fn("detect.scan")(function* scan(prospect: Prospect) {
   for (const stage of [() => Effect.succeed(home), ...HOPS.map(hop), scripts]) {
     const pages = yield* stage(read);
     read.push(pages);
+    if (!pages.length) {
+      continue;
+    }
     const leads = unseen(pages.filter(isOwn).flatMap(leadsIn));
     const found = boardsOn(prospect, [
       ...pages,

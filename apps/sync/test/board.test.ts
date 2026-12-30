@@ -3,7 +3,7 @@ import { between } from "@portfolio/core/test/support";
 import { Effect, Exit, Fiber, Schema } from "effect";
 import { TestClock } from "effect/testing";
 
-import { Reading, findBoard, isDue, readBoard } from "../src/board.ts";
+import { Reading, boardSearch, isDue, readBoard } from "../src/board.ts";
 import type { Company } from "../src/companies.ts";
 import { sourceFailure } from "../src/http.ts";
 import { UNSEARCHED } from "../src/records.ts";
@@ -51,20 +51,17 @@ const onLever = (board: string) => ({ ats: "lever" as const, board });
 const onYc = { ats: "yc" as const, board: "acme" };
 const YC_JOBS = "https://www.workatastartup.com/companies/acme";
 
-const pageData = (props: object) =>
-  new Response(
-    `<div data-page="${JSON.stringify({ props }).replaceAll('"', "&quot;")}"></div>`
+const ycListing = (jobs: readonly object[]) => {
+  const data = JSON.stringify({ props: { company: { jobs } } });
+  return new Response(
+    `<div data-page="${data.replaceAll('"', "&quot;")}"></div>`
   );
-
-const ycListing = (jobs: readonly object[]) => pageData({ company: { jobs } });
+};
 
 const onYcAnd = (ycJobs: readonly object[], board: string) =>
   web(({ url }) => {
     if (url === YC_JOBS) {
       return ycListing(ycJobs);
-    }
-    if (url.startsWith("https://www.workatastartup.com/jobs/")) {
-      return pageData({ job: {} });
     }
     return url === lever(board) ? Response.json([]) : refuse(404);
   });
@@ -79,18 +76,26 @@ const hinted = (...boards: string[]) => ({
   hints: boards.map((board) => `https://jobs.lever.co/${board}/1`),
 });
 
+const onSite = (board: string, roles: readonly object[]) =>
+  web(({ url }) => {
+    if (url === "https://acme.com/") {
+      return new Response(`https://jobs.lever.co/${board}/1`);
+    }
+    return url === lever(board) ? Response.json(roles) : refuse(404);
+  });
+
+const withSite = (site: ReturnType<typeof web>) =>
+  Effect.provide([site.layer, memory().layer, ConsiderBoards.layer]);
+
 const find = (
   site: ReturnType<typeof web>,
   previous: Finding = UNSEARCHED,
-  company = acme
+  company = acme,
+  today = TODAY
 ) =>
-  findBoard(company, previous, TODAY).pipe(
-    Effect.provide([
-      site.layer,
-      memory().layer,
-      Reading.layer,
-      ConsiderBoards.layer,
-    ])
+  boardSearch(today).pipe(
+    Effect.flatMap((boards) => boards.find(company, previous)),
+    withSite(site)
   );
 
 const ycBoardOf = (jobs: readonly object[], company = onYcToo(acme)) =>
@@ -183,6 +188,50 @@ describe("readBoard", () => {
 });
 
 describe("findBoard", () => {
+  it.effect("keeps checking other systems when one fills its queue", () => {
+    const site = slow(() => Response.json([ROLE]));
+    return Effect.gen(function* independent() {
+      const boards = yield* boardSearch(TODAY);
+      const refs = [
+        ...Array.from({ length: 20 }, (_, index) => onLever(String(index))),
+        { ats: "greenhouse", board: "acme" } as const,
+      ];
+      const reads = yield* Effect.forEach(
+        refs,
+        (board) => boards.prepare(acme, recorded({ board })),
+        { concurrency: "unbounded" }
+      ).pipe(Effect.forkChild);
+      yield* TestClock.adjust("2 seconds");
+      yield* Fiber.join(reads);
+      expect(site.atOnce.most).toBe(17);
+    }).pipe(Effect.provide([site.layer, memory().layer]));
+  });
+
+  it.effect(
+    "checks listing titles without fetching details, even on numbered boards",
+    Effect.fnUntraced(function* titles() {
+      const workable = "https://apply.workable.com/api/v1/widget/accounts/123";
+      const greenhouse = "https://boards-api.greenhouse.io/v1/boards/acme/jobs";
+      const site = serving({
+        [workable]: { jobs: [{ title: "Join our talent pool" }] },
+        [greenhouse]: { jobs: [{ title: "Engineer" }] },
+      });
+      const previous = recorded({
+        board: { ats: "workable", board: "123" },
+        searched: 1,
+      });
+      const company = { ...acme, hints: ["https://boards.greenhouse.io/acme"] };
+      expect((yield* find(site, previous, company)).board).toStrictEqual({
+        ats: "greenhouse",
+        board: "acme",
+      });
+      expect(site.asked.map(({ url }) => url)).toStrictEqual([
+        workable,
+        greenhouse,
+      ]);
+    })
+  );
+
   it.effect(
     "confirms a Workday board without reading the remaining pages or any details",
     Effect.fnUntraced(function* probe() {
@@ -263,6 +312,43 @@ describe("findBoard", () => {
     })
   );
 
+  it.effect("reuses an early scan until the company is sold or renamed", () => {
+    const site = onSite("buyer", [ROLE]);
+    return Effect.gen(function* refreshed() {
+      const boards = yield* boardSearch(TODAY);
+      yield* boards.prepare(acme, UNSEARCHED);
+      expect(site.asked.map(({ url }) => url)).toStrictEqual([
+        "https://acme.com/",
+        lever("buyer"),
+      ]);
+      const lookup = (company: Company) =>
+        boards.find(company, UNSEARCHED).pipe(Effect.map(({ board }) => board));
+      expect(yield* lookup(acme)).toStrictEqual(onLever("buyer"));
+      expect(site.asked).toHaveLength(2);
+      const sold = { ...acme, status: "acquired" } as const;
+      expect(yield* lookup(sold)).toBeNull();
+      expect(yield* lookup({ ...sold, name: "Buyer" })).toStrictEqual(
+        onLever("buyer")
+      );
+    }).pipe(withSite(site));
+  });
+
+  it.effect(
+    "checks the same quiet board once across its record, hints and careers page",
+    Effect.fnUntraced(function* once() {
+      const site = onSite("acme", []);
+      const previous = recorded({ board: onLever("acme"), searched: 1 });
+      expect(yield* find(site, previous, hinted("acme"))).toStrictEqual({
+        ...previous,
+        searched: TODAY,
+      });
+      expect(site.asked.map(({ url }) => url)).toStrictEqual([
+        lever("acme"),
+        "https://acme.com/",
+      ]);
+    })
+  );
+
   it.effect(
     "takes the first board found that has jobs, else the first that answers",
     () =>
@@ -292,12 +378,7 @@ describe("findBoard", () => {
     "reads the company's own site when every board its investors name is gone",
     () =>
       Effect.gen(function* past() {
-        const site = web(({ url }) => {
-          if (url === "https://acme.com/") {
-            return new Response("https://jobs.lever.co/acme/1");
-          }
-          return url === lever("acme") ? Response.json([ROLE]) : refuse(404);
-        });
+        const site = onSite("acme", [ROLE]);
         const found = yield* find(site, undefined, hinted("acme-old"));
         expect(found).toStrictEqual({
           ...recorded({ board: onLever("acme") }),
@@ -369,16 +450,9 @@ describe("findBoard", () => {
         expect(yield* find(site, known, company)).toStrictEqual(known);
 
         const due = looksAgain(acme.domain, TODAY);
-        expect(
-          yield* findBoard(company, known, due).pipe(
-            Effect.provide([
-              site.layer,
-              memory().layer,
-              Reading.layer,
-              ConsiderBoards.layer,
-            ])
-          )
-        ).toStrictEqual(recorded({ board: onLever("acme"), searched: due }));
+        expect(yield* find(site, known, company, due)).toStrictEqual(
+          recorded({ board: onLever("acme"), searched: due })
+        );
       })
   );
 

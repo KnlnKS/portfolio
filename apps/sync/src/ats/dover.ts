@@ -2,6 +2,7 @@ import { classifyWorkplace } from "@portfolio/core/workplace";
 import { Effect, Schema } from "effect";
 
 import { fetchJson, maybe } from "../http.ts";
+import { hasOpening } from "../openings.ts";
 import { incremental, linked, unaddressed } from "./connector.ts";
 import type { AtsConnector } from "./connector.ts";
 import { annual } from "./stated-pay.ts";
@@ -72,6 +73,7 @@ export const dover: AtsConnector = {
     String.raw`(?:jobs\.dover\.com|app\.dover\.com/(?:jobs|apply))/(?![\w-]+/careers/)([a-z0-9][\w-]*)`,
     String.raw`dover\.com/[\w-]+/careers/(${CAREERS_PAGE_ID})`
   ),
+  hiring: (board) => Effect.map(listed(board), hasOpening),
   postings: incremental("dover", listed, (_board, listing) =>
     fetchJson(`${API}/inbound/application-portal-job/${listing.id}`, Job).pipe(
       Effect.map((job) => {

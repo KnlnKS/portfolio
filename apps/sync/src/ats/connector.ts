@@ -4,8 +4,9 @@ import { Salary } from "@portfolio/core/salary";
 import { Array as Arr, Effect, Schema } from "effect";
 import type { HttpClient } from "effect/http";
 
-import { isMissing } from "../http.ts";
+import { fetchJson, isMissing } from "../http.ts";
 import type { SourceError } from "../http.ts";
+import { hasOpening } from "../openings.ts";
 import { Store } from "../store.ts";
 
 export const Ats = Schema.Literals([
@@ -198,6 +199,13 @@ export const incremental = <Item extends { readonly id: string }, R>(
     );
   });
 
+const Titles = Schema.Struct({
+  jobs: Schema.Array(Schema.Struct({ title: Schema.String })),
+});
+
+export const hiringAt = (url: string) =>
+  Effect.map(fetchJson(url, Titles), ({ jobs }) => hasOpening(jobs));
+
 export const matches = (
   html: string,
   pattern: RegExp,
@@ -211,5 +219,8 @@ export const linked = (...patterns: readonly string[]) => {
   ];
 };
 
-export const companiesAt = (host: string) =>
-  linked(String.raw`(?<![\w.-])([a-z0-9][\w-]*)\.${host}\b`);
+export const subdomain = (slug = String.raw`([a-z0-9][\w-]*)`) =>
+  String.raw`(?<=(?<![\w.-])${slug})`;
+
+export const companiesAt = (host: string, slug?: string) =>
+  linked(String.raw`${subdomain(slug)}\.${host}\b`);

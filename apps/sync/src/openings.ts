@@ -17,3 +17,6 @@ export const isOpening = (title: string) => {
   const said = oneLine(title).toLowerCase();
   return said !== "" && !NO_OPENINGS.some((pattern) => pattern.test(said));
 };
+
+export const hasOpening = (jobs: readonly { readonly title: string }[]) =>
+  jobs.some(({ title }) => isOpening(title));

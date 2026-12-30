@@ -56,7 +56,7 @@ export const rippling: AtsConnector = {
   find: linked(
     `ats\\.rippling\\.com/(?:[a-z]{2}-[A-Z]{2}/)?(?:embed/|api/v\\d/board/)?(?!api/|embed/)${BOARD_SLUG}/jobs`,
     `boardId\\s*=\\s*['"]${BOARD_SLUG}['"](?=[\\s\\S]{0,1500}ats\\.rippling\\.com/embed/)`,
-    String.raw`<\w+(?=[^>]*\bid=["']rr-job-board["'])[^>]*\bdata-job-board-id=["']${BOARD_SLUG}["']`
+    String.raw`<\w+\b(?=[^>]*\bid=["']rr-job-board["'])[^>]*\bdata-job-board-id=["']${BOARD_SLUG}["']`
   ),
   postings: incremental(
     "rippling",

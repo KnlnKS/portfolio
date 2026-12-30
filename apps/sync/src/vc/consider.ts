@@ -1,7 +1,13 @@
 import { Cache, Context, Effect, Layer, Schema, Semaphore } from "effect";
 import type { HttpClient } from "effect/http";
 
-import { capture, fetchJson, fetchPage, maybe } from "../http.ts";
+import {
+  SentAgainAfter,
+  capture,
+  fetchJson,
+  fetchPage,
+  maybe,
+} from "../http.ts";
 import type { SourceError } from "../http.ts";
 import { HINTS } from "./connector.ts";
 import type { ConsiderListing, PortfolioCompany } from "./connector.ts";
@@ -116,7 +122,7 @@ export const consider = Effect.fn("consider")(function* consider(
       query: { promoteFeatured: true },
       size: COMPANIES_AT_MOST,
     }
-  );
+  ).pipe(Effect.provideService(SentAgainAfter, "5 seconds"));
   return companies
     .filter(
       ({ investorSlugs }) =>

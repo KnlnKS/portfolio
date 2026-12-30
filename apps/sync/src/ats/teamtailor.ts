@@ -3,7 +3,7 @@ import { load } from "cheerio";
 import { Effect, Schema } from "effect";
 
 import { decodeFrom, fetchText, missing } from "../http.ts";
-import { incremental, locatedAt, matches } from "./connector.ts";
+import { incremental, companiesAt, locatedAt, matches } from "./connector.ts";
 import type { AtsConnector } from "./connector.ts";
 import { jobPostingsIn, stated } from "./structured.ts";
 
@@ -56,13 +56,15 @@ const itemsIn = (xml: string) => {
     });
 };
 
+const hosted = companiesAt(
+  String.raw`teamtailor\.com`,
+  String.raw`([a-z0-9][\w-]*(?:\.na)?)`
+);
+
 export const teamtailor: AtsConnector = {
   ats: "teamtailor",
   find: (html) => [
-    ...matches(
-      html,
-      /(?<![\w.-])([a-z0-9][\w-]*(?:\.na)?)\.teamtailor\.com\b/giu
-    )
+    ...hosted(html)
       .filter((company) => !NOT_COMPANIES.has(company))
       .map((company) => `${company}.teamtailor.com`),
     ...(html.includes("teamtailor")

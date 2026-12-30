@@ -89,7 +89,9 @@ pnpm --filter @portfolio/web run plan      # preview
 pnpm run deploy                            # build and deploy
 ```
 
-In `.github/workflows/`, `discover.yml` runs discovery daily and commits the records. It fails when a firm’s page no longer reads as its connector expects. `ci.yml` runs the gate on every push to `main` and every pull request.
+In `.github/workflows/`, `discover.yml` runs daily. It commits the records and fails if a firm’s page no longer reads as its connector expects. Only `main` pushes those commits. To time discovery on a branch, run `gh workflow run discover.yml --ref <branch>`. The job restores the cache and runs the commit hook on the runner.
+
+`ci.yml` runs the gate on every push to `main` and every pull request.
 
 `sync.yml` reads every recorded board hourly and on each push to `main`. Eight readers each produce one file. The publisher checks that every company with a board appears exactly once, resolves locations and competing claims across all results, and builds the snapshot. If most boards on a system fail, the run reports the outage after deploying the snapshot.
 

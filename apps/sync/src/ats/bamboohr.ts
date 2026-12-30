@@ -2,7 +2,12 @@ import type { Workplace } from "@portfolio/core/domain";
 import { Effect, Schema } from "effect";
 
 import { fetchUnforwarded, maybe, parseJson } from "../http.ts";
-import { incremental, matches, placeName, unaddressed } from "./connector.ts";
+import {
+  companiesAt,
+  incremental,
+  placeName,
+  unaddressed,
+} from "./connector.ts";
 import type { AtsConnector } from "./connector.ts";
 
 const Place = Schema.Struct({
@@ -57,11 +62,7 @@ const workplaceOf = ({ isRemote, locationType }: Opening) =>
 
 export const bamboohr: AtsConnector = {
   ats: "bamboohr",
-  find: (html) =>
-    matches(
-      html,
-      /(?<![\w.-])(?!www\.)([a-z0-9][\w-]*)\.bamboohr\.com\/(?:careers|jobs)/giu
-    ),
+  find: companiesAt(String.raw`bamboohr\.com/(?:careers|jobs)`),
   postings: incremental(
     "bamboohr",
     (board) =>

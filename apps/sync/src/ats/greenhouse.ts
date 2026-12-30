@@ -4,7 +4,7 @@ import { decodeHTML } from "entities";
 
 import { fetchJson, fetchJsonCached, fetchText, maybe } from "../http.ts";
 import type { SourceError } from "../http.ts";
-import { BOARD_SLUG, linked, unaddressed } from "./connector.ts";
+import { BOARD_SLUG, hiringAt, linked, unaddressed } from "./connector.ts";
 import type { AtsConnector, Pay } from "./connector.ts";
 import { annual, earningsLabel } from "./stated-pay.ts";
 
@@ -114,6 +114,7 @@ export const greenhouse: AtsConnector = {
       html.matchAll(/[?&]gh_jid=(\d+)/gu),
       ([, job]) => `https://boards.greenhouse.io/embed/job_app?token=${job}`
     ),
+  hiring: (board) => hiringAt(`${API}/${board}/jobs`),
   vouching: (board) =>
     board.includes(".")
       ? Effect.succeed("")

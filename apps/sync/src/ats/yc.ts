@@ -2,6 +2,7 @@ import { Effect, Schema } from "effect";
 import { decodeHTML } from "entities";
 
 import { capture, fetchStaying, maybe, parseJson } from "../http.ts";
+import { hasOpening } from "../openings.ts";
 import { BOARD_SLUG, incremental, linked, unaddressed } from "./connector.ts";
 import type { AtsConnector } from "./connector.ts";
 import { statedPay } from "./stated-pay.ts";
@@ -68,13 +69,17 @@ const spelledOut = (location: string) => {
 
 type Listed = (typeof Company.Type)["props"]["company"]["jobs"][number];
 
+const jobs = (board: string) =>
+  Effect.map(
+    listing(`${SITE}/companies/${board}`, Company),
+    ({ props }) => props.company.jobs
+  );
+
 const postings = incremental(
   "yc",
   (board) =>
-    listing(`${SITE}/companies/${board}`, Company).pipe(
-      Effect.map(({ props }) =>
-        props.company.jobs.map((job) => ({ ...job, id: String(job.id) }))
-      )
+    Effect.map(jobs(board), (listed) =>
+      listed.map((job) => ({ ...job, id: String(job.id) }))
     ),
   (_board, job: Omit<Listed, "id"> & { readonly id: string }) => {
     const url = `${SITE}/jobs/${job.id}`;
@@ -102,5 +107,6 @@ export const yc: AtsConnector = {
     String.raw`workatastartup\.com/companies/${BOARD_SLUG}`,
     String.raw`ycombinator\.com/companies/${BOARD_SLUG}/jobs\b`
   ),
+  hiring: (board) => Effect.map(jobs(board), hasOpening),
   postings,
 };

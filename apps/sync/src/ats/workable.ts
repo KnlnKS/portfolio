@@ -2,7 +2,14 @@ import { classifyWorkplace } from "@portfolio/core/workplace";
 import { Array as Arr, Effect, Schema } from "effect";
 
 import { fetchJson, fetchPage, fetchText, maybe } from "../http.ts";
-import { BOARD_SLUG, incremental, linked, locatedAt } from "./connector.ts";
+import {
+  BOARD_SLUG,
+  hiringAt,
+  incremental,
+  linked,
+  locatedAt,
+  subdomain,
+} from "./connector.ts";
 import type { AtsConnector } from "./connector.ts";
 import { statedPay } from "./stated-pay.ts";
 
@@ -40,7 +47,7 @@ const placesOf = (job: typeof Job.Type) =>
 
 const accountsIn = linked(
   String.raw`apply\.workable\.com/(?:api/v\d/(?:widget/)?accounts/)?(?!j/|api/)${BOARD_SLUG}`,
-  String.raw`\b${BOARD_SLUG}\.workable\.com`,
+  String.raw`${subdomain(BOARD_SLUG)}\.workable\.com`,
   String.raw`\bwhr_embed\(\s*(\d+)`
 );
 
@@ -55,6 +62,9 @@ const slugOf = (board: string, jobs: readonly (typeof Job.Type)[]) => {
     : Effect.succeed(board);
 };
 
+const account = (board: string) =>
+  `https://apply.workable.com/api/v1/widget/accounts/${board}`;
+
 export const workable: AtsConnector = {
   ats: "workable",
   find: (html) => accountsIn(html).filter((board) => !NOT_ACCOUNTS.has(board)),
@@ -63,11 +73,12 @@ export const workable: AtsConnector = {
       html.matchAll(/apply\.workable\.com\/j\/([\dA-F]+)\b/giu),
       ([, job]) => `https://apply.workable.com/j/${job}`
     ),
+  hiring: (board) => hiringAt(account(board)),
   postings: incremental(
     "workable",
     Effect.fnUntraced(function* list(board: string) {
       const { jobs } = yield* fetchJson(
-        `https://apply.workable.com/api/v1/widget/accounts/${board}?details=true`,
+        `${account(board)}?details=true`,
         Account
       );
       const slug = yield* slugOf(board, jobs);
