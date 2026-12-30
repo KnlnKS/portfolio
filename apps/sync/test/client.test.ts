@@ -4,7 +4,7 @@ import { HttpClient, HttpClientError, HttpClientResponse } from "effect/http";
 import { TestClock } from "effect/testing";
 
 import { answering, sendingAgain } from "../src/client.ts";
-import { fetchJsonCached, fetchText } from "../src/http.ts";
+import { SentAgainAfter, fetchJsonCached, fetchText } from "../src/http.ts";
 import { memory, refuse } from "./support.ts";
 
 const URL = "https://source.example/pets";
@@ -43,6 +43,29 @@ const scripted = (
 const Pet = Schema.Struct({ name: Schema.String });
 
 describe("sendingAgain", () => {
+  it.effect(
+    "a fast refusal on the second request cannot discard the first answer",
+    () =>
+      Effect.gen(function* original() {
+        const { client } = scripted((times) =>
+          times === 1
+            ? Effect.delay(Effect.succeed(new Response("jobs")), "6 seconds")
+            : Effect.succeed(refuse(403))
+        );
+        const page = yield* fetchText(URL).pipe(
+          Effect.provideService(SentAgainAfter, "5 seconds"),
+          Effect.provideService(
+            HttpClient.HttpClient,
+            HttpClient.filterStatusOk(sendingAgain(client))
+          ),
+          Effect.result,
+          Effect.forkChild
+        );
+        yield* TestClock.adjust("6 seconds");
+        expect(yield* Fiber.join(page)).toMatchObject({ success: "jobs" });
+      })
+  );
+
   it.effect(
     "asks again when a kept answer's revalidation has not answered in two seconds, and nothing else",
     () =>

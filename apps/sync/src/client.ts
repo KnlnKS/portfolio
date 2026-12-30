@@ -14,7 +14,12 @@ import {
   HttpClientRequest,
 } from "effect/http";
 
-import { ANSWERS_WITHIN, SentAgainAfter, TOO_MANY_REQUESTS } from "./http.ts";
+import {
+  ANSWERS_WITHIN,
+  NOT_MODIFIED,
+  SentAgainAfter,
+  TOO_MANY_REQUESTS,
+} from "./http.ts";
 import { Store } from "./store.ts";
 import { workdayRequests } from "./workday-client.ts";
 import { workdayTransport } from "./workday-transport.ts";
@@ -31,11 +36,16 @@ export const sendingAgain = (client: HttpClient.HttpClient) =>
       if (after === null) {
         return response;
       }
-      // @effect-diagnostics-next-line raceFirstWithSleepToTimeout:off -- a hedge, not a timeout: the first attempt keeps running beside the second, and timeoutOrElse would cancel it
-      return Effect.raceFirst(
-        response,
-        Effect.delay(client.execute(request), after)
+      const second = client.execute(request).pipe(
+        Effect.delay(after),
+        Effect.flatMap((reply) =>
+          reply.status === 200 || reply.status === NOT_MODIFIED
+            ? Effect.succeed(reply)
+            : Effect.never
+        ),
+        Effect.catch(() => Effect.never)
       );
+      return Effect.raceFirst(response, second);
     })
   );
 

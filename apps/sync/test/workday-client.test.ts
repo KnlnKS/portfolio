@@ -200,6 +200,27 @@ it.effect("a recovered host spaces probes after a successful listing", () =>
   }).pipe(Effect.provide(memory().layer))
 );
 
+it.effect("restores normal paging after four successful probes per pause", () =>
+  Effect.gen(function* recovery() {
+    const site = web(({ url }) =>
+      url === board ? new Response("ok") : refuse(429)
+    );
+    const run = requests(site.client, yield* Store);
+    for (const seconds of [30, 60]) {
+      const refused = yield* run(`${board}/refused`);
+      yield* TestClock.adjust(seconds * 1000);
+      yield* Fiber.join(refused);
+      const before = site.asked.length;
+      const pages = yield* run(...Array.from({ length: 9 }, () => board));
+      yield* TestClock.adjust("2999 millis");
+      expect(site.asked.length - before).toBe(3);
+      yield* TestClock.adjust("1 second");
+      expect(site.asked.length - before).toBe(9);
+      yield* Fiber.join(pages);
+    }
+  }).pipe(Effect.provide(memory().layer))
+);
+
 it.effect(
   "one burst of refusals pauses its host once and leaves another employer running",
   () =>

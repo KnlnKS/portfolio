@@ -109,6 +109,13 @@ const makeCluster = (file: string, store: Store["Service"]) => {
   return { read, record };
 };
 
+const makeHost = () => ({
+  gate: Semaphore.makeUnsafe(HOST_CONCURRENCY),
+  next: 0,
+  until: 0,
+  probes: 0,
+});
+
 export const workdayRequests = (
   client: HttpClient.HttpClient,
   workday: HttpClient.HttpClient,
@@ -119,7 +126,7 @@ export const workdayRequests = (
     workday: Semaphore.makeUnsafe(CLUSTER_CONCURRENCY),
   };
   const clusters = new Map<string, ReturnType<typeof makeCluster>>();
-  const hosts = new Map<string, { gate: Semaphore.Semaphore; next: number }>();
+  const hosts = new Map<string, ReturnType<typeof makeHost>>();
   return HttpClient.transform(client, (response, request) => {
     const [, tenant, region] = HOST.exec(request.url) ?? [];
     if (!tenant || !region) {
@@ -130,10 +137,7 @@ export const workdayRequests = (
     const cluster =
       clusters.get(key) ?? makeCluster(`workday/${key}.json`, store);
     clusters.set(key, cluster);
-    const turns = hosts.get(host) ?? {
-      gate: Semaphore.makeUnsafe(HOST_CONCURRENCY),
-      next: 0,
-    };
+    const turns = hosts.get(host) ?? makeHost();
     hosts.set(host, turns);
     const defer = (status: number) =>
       HttpClientResponse.fromWeb(request, new Response(null, { status }));
@@ -166,18 +170,31 @@ export const workdayRequests = (
       if (until > now) {
         return defer(TOO_MANY_REQUESTS);
       }
-      if (until > 0 && until + RECOVERY_WINDOW > now) {
-        return yield* turns.gate.withPermits(HOST_CONCURRENCY)(
-          Effect.gen(function* recover() {
-            const wait = turns.next - (yield* Clock.currentTimeMillis);
-            if (wait > 0) {
-              yield* Effect.sleep(wait);
-            }
-            return yield* dispatch;
-          })
-        );
+      if (turns.until !== until) {
+        turns.until = until;
+        turns.probes = 0;
       }
-      return yield* turns.gate.withPermits(1)(dispatch);
+      if (
+        !until ||
+        until + RECOVERY_WINDOW <= now ||
+        turns.probes >= HOST_CONCURRENCY
+      ) {
+        return yield* turns.gate.withPermits(1)(dispatch);
+      }
+      return yield* turns.gate.withPermits(HOST_CONCURRENCY)(
+        Effect.gen(function* recover() {
+          if (turns.probes >= HOST_CONCURRENCY) {
+            return yield* dispatch;
+          }
+          const wait = turns.next - (yield* Clock.currentTimeMillis);
+          if (wait > 0) {
+            yield* Effect.sleep(wait);
+          }
+          const answer = yield* dispatch;
+          turns.probes = answer.status === 200 ? turns.probes + 1 : 0;
+          return answer;
+        })
+      );
     }).pipe(Effect.flatMap(HttpClientResponse.filterStatusOk));
   });
 };

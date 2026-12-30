@@ -65,7 +65,7 @@ Workday requires system `curl` 7.84 or newer. A 403 or 429 without `Retry-After`
 Workday has two readers, one for wd5 and one for all other clusters. Each runs up to 12 requests at once, with a limit of four per host and 24 across Workday. Reads pause from Friday 11 p.m. to Saturday 3 a.m. Pacific for weekly maintenance.
 
 - A final 403 or 429 pauses the host for at least 30 seconds. A 503 pauses the cluster. Throttles on other hosts leave an employer eligible.
-- During the first five minutes after a pause, each recovering host starts one request at a time, at least a second apart. A further refusal during recovery doubles the host’s pause up to 15 minutes.
+- For up to five minutes after a pause, each recovering host starts one request at a time, at least a second apart. Four consecutive successes restore normal paging. Another refusal within five minutes doubles the host’s pause up to 15 minutes.
 - Longer `Retry-After` deadlines take precedence. The cache preserves deadlines across runs.
 
 ## Sources

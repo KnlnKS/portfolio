@@ -2,7 +2,7 @@ import { oneLine } from "@portfolio/core/text";
 import { Effect } from "effect";
 import { decodeHTML } from "entities";
 
-import { fetchPage, isRefusal, missing } from "../http.ts";
+import { SentAgainAfter, fetchPage, isRefusal, missing } from "../http.ts";
 import { incremental } from "./connector.ts";
 import type { Ats, Page, Posting } from "./connector.ts";
 import { asHtml, jobPostingsIn, stated } from "./structured.ts";
@@ -64,13 +64,16 @@ const nextAfter = (page: Page, listing: URL, number: number) =>
     );
   });
 
+const readPage = (url: string) =>
+  fetchPage(url).pipe(Effect.provideService(SentAgainAfter, "5 seconds"));
+
 export const pagesOf = Effect.fnUntraced(function* pagesOf(url: string) {
-  const first = yield* fetchPage(url);
+  const first = yield* readPage(url);
   const listing = new URL(first.url);
   const pages = [first];
   let next = nextAfter(first, listing, 2);
   while (next && pages.length < MOST_PAGES) {
-    const page = yield* fetchPage(next.href);
+    const page = yield* readPage(next.href);
     pages.push(page);
     next = nextAfter(page, listing, pages.length + 1);
   }
@@ -100,7 +103,7 @@ export const jobPages = (
       if ("title" in job) {
         return job;
       }
-      const page = yield* fetchPage(job.id).pipe(
+      const page = yield* readPage(job.id).pipe(
         Effect.catchIf(isRefusal, () =>
           Effect.fail(missing(job.id, "Nothing here: the page is refused"))
         )

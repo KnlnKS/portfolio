@@ -22,7 +22,7 @@ import { Store } from "./store.ts";
 export const ANSWERS_WITHIN = "60 seconds";
 const REVALIDATION_ANSWERS_WITHIN = "2 seconds";
 const REDIRECTION = 300;
-const NOT_MODIFIED = 304;
+export const NOT_MODIFIED = 304;
 const BAD_REQUEST = 400;
 export const FORBIDDEN = 403;
 const NOT_FOUND = 404;
