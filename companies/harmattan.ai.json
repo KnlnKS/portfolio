@@ -1,0 +1,17 @@
+{
+  "name": "Harmattan AI",
+  "description": "Coordinated Saturation at the Edge",
+  "describedBy": "harmattan.ai",
+  "investors": [
+    "firstmark"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "harmattan-ai"
+  },
+  "searched": "2026-12-30",
+  "override": {
+    "fallback": "private",
+    "why": "Harmattan AI announced its Series B and continues to hire directly."
+  }
+}

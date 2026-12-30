@@ -1,0 +1,14 @@
+{
+  "name": "SpectraLink",
+  "status": "public",
+  "description": "Spectralink enterprise-grade smartphone solutions are used in voice-critical, mobility-heavy industries such as healthcare, retail, manufacturing & hospitality.",
+  "describedBy": "spectralink.com",
+  "investors": [
+    "menlo-ventures"
+  ],
+  "searched": "2026-12-30",
+  "override": {
+    "status": "private",
+    "why": "Sun Capital acquired SpectraLink from Polycom and relaunched it as a standalone business."
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "name": "MetaverseGo",
+  "investors": [],
+  "override": {
+    "notBackedBy": [
+      "dragonfly"
+    ],
+    "why": "MetaverseGo’s domain now redirects to an unrelated betting site."
+  }
+}

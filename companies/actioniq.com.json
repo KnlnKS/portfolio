@@ -6,7 +6,14 @@
   "investors": [
     "a16z",
     "amplify-partners",
+    "firstmark",
     "cisco-investments"
   ],
-  "searched": "2026-12-20"
+  "searched": "2026-12-20",
+  "override": {
+    "aliases": [
+      "actioniq.co"
+    ],
+    "why": "FirstMark links to actioniq.co for the customer data platform ActionIQ."
+  }
 }

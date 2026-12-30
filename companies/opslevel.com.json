@@ -1,5 +1,6 @@
 {
   "name": "OpsLevel",
+  "status": "private",
   "description": "OpsLevel is the engine that runs your software factory, with catalog context, agentic workflows, and guardrails that bring in people when it matters.",
   "describedBy": "opslevel.com",
   "investors": [

@@ -1,0 +1,16 @@
+{
+  "name": "Remitly",
+  "status": "public",
+  "description": "Remitly is a mobile payments service that enables users to make person-to-person international money transfers from the US.",
+  "describedBy": "threshold-ventures",
+  "investors": [
+    "threshold-ventures"
+  ],
+  "override": {
+    "board": {
+      "ats": "workday",
+      "board": "remitly.wd5.myworkdayjobs.com/Remitly_Careers"
+    },
+    "why": "Remitly’s job search identifies its Workday tenant. The careers homepage returns navigation links as jobs."
+  }
+}

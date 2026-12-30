@@ -9,6 +9,9 @@
   "searched": "2026-12-20",
   "override": {
     "fallback": "acquired",
-    "why": "Acquired by Mastercard in 2019."
+    "notBackedBy": [
+      "menlo-ventures"
+    ],
+    "why": "Acquired by Mastercard in 2019. Menlo credits this investment to Matt Murphy’s time at Kleiner Perkins."
   }
 }

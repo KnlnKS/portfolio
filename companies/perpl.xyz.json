@@ -1,0 +1,17 @@
+{
+  "name": "Perpl",
+  "description": "Perpl improves financial systems by creating a clear pricing engine on an effective blockchain.",
+  "describedBy": "dragonfly",
+  "investors": [
+    "dragonfly"
+  ],
+  "board": {
+    "ats": "gem",
+    "board": "aionex-xyz"
+  },
+  "searched": "2026-12-30",
+  "override": {
+    "fallback": "private",
+    "why": "Perpl runs the exchange and links to its own Aionex careers board."
+  }
+}

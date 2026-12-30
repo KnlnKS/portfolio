@@ -1,10 +1,11 @@
 {
   "name": "Flapping Airplanes",
   "status": "private",
-  "description": "Flapping Airplanes is a foundational AI research lab devoted to solving the data efficiency problem.",
-  "describedBy": "sequoia",
+  "description": "Flapping Airplanes is a foundational AI research lab devoted to solving the problem of data efficiency.",
+  "describedBy": "menlo-ventures",
   "investors": [
     "sequoia",
+    "menlo-ventures",
     "index-ventures",
     "bain-capital-ventures",
     "gv",

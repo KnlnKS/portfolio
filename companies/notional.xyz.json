@@ -1,0 +1,9 @@
+{
+  "name": "notional-xyz",
+  "description": "A single account to trade Hyperliquid, Polymarket and more soon with cross exchange margin.",
+  "describedBy": "notional.xyz",
+  "investors": [
+    "dragonfly"
+  ],
+  "searched": "2026-12-30"
+}

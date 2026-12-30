@@ -4,10 +4,14 @@
   "description": "PartyDAO is a decentralized platform that builds multiplayer crypto software and products. It was formed in May 2021 and is based in Brooklyn, New York.",
   "describedBy": "a16z",
   "investors": [
-    "a16z"
+    "a16z",
+    "dragonfly"
   ],
   "override": {
     "status": "inactive",
-    "why": "Shut down: PartyDAO deprecated its product; team joined Stripe (acquihire)"
+    "aliases": [
+      "party.app"
+    ],
+    "why": "Shut down: PartyDAO deprecated its product; team joined Stripe (acquihire) Party and PartyBid are the same PartyDAO project for collective purchases."
   }
 }

@@ -1,0 +1,14 @@
+{
+  "name": "Epocrates",
+  "status": "public",
+  "description": "Epocrates is a medical application that provides healthcare professionals access to clinical information at the point of care.",
+  "describedBy": "threshold-ventures",
+  "investors": [
+    "threshold-ventures"
+  ],
+  "searched": "2026-12-30",
+  "override": {
+    "status": "acquired",
+    "why": "Epocrates became part of athenahealth after its IPO."
+  }
+}

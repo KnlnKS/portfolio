@@ -1,0 +1,15 @@
+{
+  "name": "Riot Games",
+  "status": "acquired",
+  "description": "Riot Games. Developer of League of Legends, VALORANT, Teamfight Tactics, Legends of Runeterra, Wild Rift, 2XKO, and Riftbound. Creators of Arcane. Home of LOL and VALORANT Esports.",
+  "describedBy": "riotgames.com",
+  "investors": [
+    "firstmark"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "riotgames"
+  },
+  "guessed": true,
+  "searched": "2026-12-30"
+}

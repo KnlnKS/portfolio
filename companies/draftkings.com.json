@@ -1,9 +1,11 @@
 {
   "name": "DraftKings",
+  "status": "public",
   "description": "Sign up today and bet online legally and securely with DraftKings Sportsbook on mobile and desktop.",
   "describedBy": "draftkings.com",
   "investors": [
-    "redpoint"
+    "redpoint",
+    "firstmark"
   ],
   "board": {
     "ats": "workday",

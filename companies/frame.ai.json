@@ -1,0 +1,11 @@
+{
+  "name": "Frame.ai",
+  "status": "acquired",
+  "investors": [
+    "firstmark"
+  ],
+  "override": {
+    "board": null,
+    "why": "HubSpot acquired Frame.ai and redirects its careers page to HubSpot jobs."
+  }
+}

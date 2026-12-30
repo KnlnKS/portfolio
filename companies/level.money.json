@@ -1,0 +1,10 @@
+{
+  "name": "Level",
+  "slug": "level-money",
+  "description": "Level is a stablecoin backed by restaked dollar tokens.",
+  "describedBy": "dragonfly",
+  "investors": [
+    "dragonfly"
+  ],
+  "searched": "2026-12-30"
+}

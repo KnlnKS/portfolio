@@ -15,8 +15,9 @@
   "override": {
     "notBackedBy": [
       "iconiq",
-      "accel"
+      "accel",
+      "menlo-ventures"
     ],
-    "why": "Palo Alto Networks bought Twistlock and Demisto in 2019; ICONIQ lists the first at this site, and Accel the second at demisto.com, which forwards here."
+    "why": "Palo Alto Networks bought Twistlock and Demisto in 2019; ICONIQ lists the first at this site, and Accel the second at demisto.com, which forwards here. Menlo credits this investment to Venky Ganesan’s time at Globespan."
   }
 }

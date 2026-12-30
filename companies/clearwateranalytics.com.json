@@ -1,0 +1,15 @@
+{
+  "name": "Clearwater Analytics",
+  "status": "public",
+  "description": "Clearwater Analytics is a leading provider of SaaS-based investment accounting, reporting, and analytics solutions.",
+  "describedBy": "menlo-ventures",
+  "investors": [],
+  "searched": "2026-12-30",
+  "override": {
+    "status": "private",
+    "notBackedBy": [
+      "menlo-ventures"
+    ],
+    "why": "Clearwater Analytics announced the completion of its take-private transaction. Menlo credits this investment to JP Sanday’s time at Summit Partners."
+  }
+}

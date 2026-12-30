@@ -1,0 +1,10 @@
+{
+  "name": "Quickwit",
+  "status": "acquired",
+  "description": "Sub-second search & analytics engine on cloud storage",
+  "describedBy": "quickwit.io",
+  "investors": [
+    "firstmark"
+  ],
+  "searched": "2026-12-30"
+}

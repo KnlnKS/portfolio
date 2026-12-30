@@ -1,0 +1,17 @@
+{
+  "name": "INVIDI",
+  "description": "INVIDI provides addressable and programmatic TV advertising services and solutions.",
+  "describedBy": "menlo-ventures",
+  "investors": [
+    "menlo-ventures"
+  ],
+  "board": {
+    "ats": "bamboohr",
+    "board": "invidi"
+  },
+  "searched": "2026-12-30",
+  "override": {
+    "fallback": "acquired",
+    "why": "DIRECTV acquired a majority stake in INVIDI, which still hires under its own name."
+  }
+}

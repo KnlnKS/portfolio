@@ -1,0 +1,13 @@
+{
+  "name": "Qatalog",
+  "description": "Qatalog's AI-powered work hub, with enterprise search and AI agents, continues ClickUp's mission to eliminate work sprawl and maximize human productivity.",
+  "describedBy": "qatalog.com",
+  "investors": [
+    "atomico"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "board": null,
+    "why": "ClickUp bought Qatalog. The Ashby board belongs to ClickUp."
+  }
+}

@@ -1,9 +1,10 @@
 {
   "name": "Squad Health",
-  "description": "Get patients on therapy faster with AI that speeds up benefits, prior authorizations, and patient assistance. Every drug, every payer — free for all providers.",
-  "describedBy": "squadhealth.ai",
+  "description": "Squad Health’s AI platform handles all of the administrative work associated with specialty prescriptions, freeing up practitioners to focus on patients.",
+  "describedBy": "menlo-ventures",
   "investors": [
-    "khosla-ventures"
+    "khosla-ventures",
+    "menlo-ventures"
   ],
   "board": {
     "ats": "ashby",

@@ -1,10 +1,11 @@
 {
   "name": "Phylo",
   "status": "private",
-  "description": "Biomedical super-intelligence and AI agents to accelerate the pace of discovery",
-  "describedBy": "a16z",
+  "description": "Phylo is an applied research lab building the best agentic intelligence to accelerate discoveries for every biomedical scientist.",
+  "describedBy": "menlo-ventures",
   "investors": [
     "a16z",
+    "menlo-ventures",
     "8vc"
   ],
   "board": {

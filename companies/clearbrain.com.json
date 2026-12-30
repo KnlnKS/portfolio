@@ -1,9 +1,10 @@
 {
   "name": "ClearBrain",
   "status": "acquired",
-  "description": "Causal Analytics for Growth Teams",
-  "describedBy": "y-combinator",
+  "description": "ClearBrain’s technology continuously simulates A/B tests on marketers' conversion goals, sifting through historical data to isolate the causal effect of every user action.",
+  "describedBy": "menlo-ventures",
   "investors": [
+    "menlo-ventures",
     "y-combinator",
     "pear-vc"
   ],

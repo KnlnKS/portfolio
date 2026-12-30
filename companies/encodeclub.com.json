@@ -1,0 +1,12 @@
+{
+  "name": "Encode Club",
+  "description": "Join a community of innovators and future-proof your skills with cutting-edge technologies that are reshaping our digital landscape.",
+  "describedBy": "encodeclub.com",
+  "investors": [
+    "dragonfly"
+  ],
+  "override": {
+    "board": null,
+    "why": "The Zoho board belongs to Footium, a separate company."
+  }
+}

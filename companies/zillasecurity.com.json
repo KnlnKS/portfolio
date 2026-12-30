@@ -1,0 +1,13 @@
+{
+  "name": "Zilla Security",
+  "status": "acquired",
+  "description": "Modern identity governance and administration with automated access reviews, lifecycle management and continuous visibility across all identities with Idira®.",
+  "describedBy": "zillasecurity.com",
+  "investors": [
+    "firstmark"
+  ],
+  "override": {
+    "board": null,
+    "why": "Zilla’s domain now leads to Palo Alto Networks and its company-wide job board."
+  }
+}

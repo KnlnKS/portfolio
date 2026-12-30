@@ -1,5 +1,6 @@
 {
   "name": "Harbor Lab",
+  "status": "private",
   "description": "Harbor Lab provides software for ship owners, management companies, and charterers' internal disbursements departments.",
   "describedBy": "atomico",
   "investors": [

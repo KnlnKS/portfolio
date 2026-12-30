@@ -1,8 +1,9 @@
 {
   "name": "Bluenote",
-  "description": "Bluenote enables life sciences companies to put their documentation on auto-pilot. From SOPs and protocols to pre-clinical reports, INDs, NDAs, BLAs, CSRs, PMAs, and more, leading organizations are accelerating submissions by 50–75%, getting to market first, and delivering breakthroughs to patients",
-  "describedBy": "lux-capital",
+  "description": "Bluenote AI builds agents for life sciences companies to automate all mechanical work and bring medical breakthroughs to patients sooner.",
+  "describedBy": "menlo-ventures",
   "investors": [
+    "menlo-ventures",
     "lux-capital"
   ],
   "board": {

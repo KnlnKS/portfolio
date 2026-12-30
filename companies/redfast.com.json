@@ -1,0 +1,13 @@
+{
+  "name": "Redfast",
+  "description": "Redfast is a data-driven system for subscription businesses that aims to transform churn into retention.",
+  "describedBy": "menlo-ventures",
+  "investors": [
+    "menlo-ventures"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "board": null,
+    "why": "Recurly bought Redfast. The Workable board lists jobs across Recurly."
+  }
+}

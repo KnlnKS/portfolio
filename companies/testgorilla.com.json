@@ -1,0 +1,14 @@
+{
+  "name": "TestGorilla",
+  "status": "private",
+  "description": "TestGorilla's screening tests identify the best candidates and make hiring decisions faster, easier, and bias-free.",
+  "describedBy": "atomico",
+  "investors": [
+    "atomico"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "testgorilla"
+  },
+  "searched": "2026-12-30"
+}

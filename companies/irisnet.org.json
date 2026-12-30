@@ -1,0 +1,9 @@
+{
+  "name": "IRISnet",
+  "description": "IRISnet is the foundation for next-gen DApps. Built with Cosmos-SDK, IRIS Hub enables cross-chain interoperability while providing modules to support DeFi.",
+  "describedBy": "dragonfly",
+  "investors": [
+    "dragonfly"
+  ],
+  "searched": "2026-12-30"
+}

@@ -10,5 +10,11 @@
     "ats": "careers",
     "board": "https://careers.netapp.com/saved-jobs"
   },
-  "searched": "2026-12-26"
+  "searched": "2026-12-26",
+  "override": {
+    "notBackedBy": [
+      "menlo-ventures"
+    ],
+    "why": "Menlo links Spinnaker Networks to its buyer NetApp."
+  }
 }

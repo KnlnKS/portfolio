@@ -1,9 +1,11 @@
 {
   "name": "Ritten",
+  "status": "private",
   "description": "Ritten delivers cutting-edge medical records software that helps clinicians and administrators provide personalized, data-informed care.",
   "describedBy": "8vc",
   "investors": [
-    "8vc"
+    "8vc",
+    "threshold-ventures"
   ],
   "searched": "2026-12-26",
   "override": {

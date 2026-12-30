@@ -8,6 +8,9 @@
   "searched": "2026-12-29",
   "override": {
     "fallback": "private",
-    "why": "Its site is live with a 2026 footer; it bought Ironforge in February 2026 and posted a new wallet in November 2026."
+    "aliases": [
+      "socean.fi"
+    ],
+    "why": "Its site is live with a 2026 footer; it bought Ironforge in February 2026 and posted a new wallet in November 2026. Socean redirects to Sanctum for Solana liquid staking."
   }
 }

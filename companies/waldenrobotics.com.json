@@ -1,8 +1,9 @@
 {
   "name": "Walden Robotics",
-  "description": "We're ramping up fast with a world-class team and hiring broadly across robotics, AI, operations, product, and business.",
-  "describedBy": "waldenrobotics.com",
+  "description": "Walden Robotics is a full-stack Physical AI company building and deploying general-purpose robots that put human ingenuity to work at industrial scale.",
+  "describedBy": "menlo-ventures",
   "investors": [
+    "menlo-ventures",
     "nventures"
   ],
   "board": {

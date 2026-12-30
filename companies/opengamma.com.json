@@ -1,10 +1,11 @@
 {
   "name": "OpenGamma",
-  "status": "private",
+  "status": "acquired",
   "description": "Join the leading firms using OpenGamma's derivatives margin analytics to improve their capital efficiency.",
   "describedBy": "opengamma.com",
   "investors": [
-    "accel"
+    "accel",
+    "firstmark"
   ],
   "board": {
     "ats": "greenhouse",

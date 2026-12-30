@@ -1,0 +1,18 @@
+{
+  "name": "Teaching Strategies",
+  "description": "Teaching Strategies is the #1 provider of early childhood solutions in the country.",
+  "describedBy": "menlo-ventures",
+  "investors": [],
+  "board": {
+    "ats": "pinpoint",
+    "board": "teaching-strategies"
+  },
+  "searched": "2026-12-30",
+  "override": {
+    "fallback": "acquired",
+    "notBackedBy": [
+      "menlo-ventures"
+    ],
+    "why": "Menlo names KKR as the buyer of Teaching Strategies. Menlo credits this investment to JP Sanday’s time at Summit Partners."
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Boomi",
+  "status": "acquired",
+  "description": "Turn complexity into endless possibility with Boomi, a single platform that integrates applications, APIs, data, and AI agents.",
+  "describedBy": "boomi.com",
+  "investors": [
+    "firstmark"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "boomilp"
+  },
+  "searched": "2026-12-30",
+  "override": {
+    "status": "private",
+    "why": "Dell sold Boomi to Francisco Partners and TPG. Boomi now operates as a standalone private company."
+  }
+}

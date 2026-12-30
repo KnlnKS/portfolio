@@ -1,8 +1,10 @@
 {
   "name": "Topos Bio",
+  "status": "private",
   "description": "Modeling proteins to develop therapeutics for neurodegenerative diseases.",
   "describedBy": "neo",
   "investors": [
+    "threshold-ventures",
     "neo"
   ],
   "board": {

@@ -1,0 +1,17 @@
+{
+  "name": "Remanence Labs",
+  "description": "Remanence is the continual-learning platform for companies running agents in production.",
+  "describedBy": "remanencelabs.ai",
+  "investors": [
+    "firstmark"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "remanence"
+  },
+  "searched": "2026-12-30",
+  "override": {
+    "fallback": "private",
+    "why": "FirstMark lists Remanence Labs as an AI startup and the company links directly to its Ashby board."
+  }
+}

@@ -3,6 +3,7 @@
   "description": "AVAX, created by Ava Labs, is a cryptocurrency that uses Avalanche consensus.",
   "describedBy": "initialized",
   "investors": [
+    "dragonfly",
     "initialized"
   ],
   "board": {

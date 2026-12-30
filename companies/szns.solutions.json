@@ -1,0 +1,17 @@
+{
+  "name": "SZNS",
+  "description": "SZNS Labs Inc. is a software development and technology advisory firm accelerating enterprise transformations using cloud-native, crypto-native, and AI-native technologies.",
+  "describedBy": "dragonfly",
+  "investors": [
+    "dragonfly"
+  ],
+  "board": {
+    "ats": "workable",
+    "board": "szns"
+  },
+  "searched": "2026-12-30",
+  "override": {
+    "fallback": "private",
+    "why": "SZNS Solutions operates as a cloud consultancy and hires as SZNS Solutions LLC."
+  }
+}

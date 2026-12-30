@@ -5,12 +5,16 @@
   "describedBy": "greylock",
   "investors": [
     "greylock",
+    "threshold-ventures",
     "madrona",
     "tiger-global"
   ],
   "searched": "2026-12-20",
   "override": {
     "status": "acquired",
-    "why": "Rocket Companies completed its acquisition of Redfin on 1 July 2025."
+    "notBackedBy": [
+      "menlo-ventures"
+    ],
+    "why": "Rocket Companies completed its acquisition of Redfin on 1 July 2025. Menlo credits this investment to Venky Ganesan’s time at Globespan."
   }
 }

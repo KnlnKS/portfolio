@@ -1,0 +1,14 @@
+{
+  "name": "Ezra",
+  "status": "acquired",
+  "description": "Function and Ezra provide an MRI screening for potential early cancer and abnormalities in up to 13 organs. Book a scan today.",
+  "describedBy": "ezra.com",
+  "investors": [
+    "firstmark"
+  ],
+  "board": {
+    "ats": "careers",
+    "board": "https://www.ezra.com/careers"
+  },
+  "searched": "2026-12-30"
+}

@@ -6,6 +6,9 @@
   "searched": "2026-12-23",
   "override": {
     "fallback": "acquired",
-    "why": "Acquired by SK Telecom in 2019 and later sold to Trax."
+    "notBackedBy": [
+      "menlo-ventures"
+    ],
+    "why": "Acquired by SK Telecom in 2019 and later sold to Trax. Menlo credits this investment to Matt Murphy’s time at Kleiner Perkins."
   }
 }

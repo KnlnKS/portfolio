@@ -6,6 +6,9 @@
   "searched": "2026-12-21",
   "override": {
     "fallback": "acquired",
-    "why": "Acquired by Apple in 2018."
+    "notBackedBy": [
+      "menlo-ventures"
+    ],
+    "why": "Acquired by Apple in 2018. Menlo credits this investment to Matt Murphy’s time at Kleiner Perkins."
   }
 }

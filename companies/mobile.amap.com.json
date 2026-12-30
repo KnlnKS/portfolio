@@ -1,0 +1,15 @@
+{
+  "name": "AutoNavi",
+  "status": "public",
+  "description": "AutoNavi is a Chinese web mapping, navigation, and location-based services provider.",
+  "describedBy": "menlo-ventures",
+  "investors": [],
+  "searched": "2026-12-30",
+  "override": {
+    "status": "acquired",
+    "notBackedBy": [
+      "menlo-ventures"
+    ],
+    "why": "Alibaba acquired AutoNavi after its IPO. Menlo credits this investment to Matt Murphy’s time at Kleiner Perkins."
+  }
+}

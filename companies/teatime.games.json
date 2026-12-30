@@ -1,0 +1,10 @@
+{
+  "name": "Teatime Games",
+  "investors": [],
+  "override": {
+    "notBackedBy": [
+      "atomico"
+    ],
+    "why": "Teatime Games’ domain now redirects to an unrelated gambling site."
+  }
+}

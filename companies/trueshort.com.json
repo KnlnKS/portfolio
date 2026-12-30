@@ -3,7 +3,8 @@
   "description": "True short provides unique market data and data analytics in securities finance.",
   "describedBy": "khosla-ventures",
   "investors": [
-    "khosla-ventures"
+    "khosla-ventures",
+    "firstmark"
   ],
   "board": {
     "ats": "ashby",
@@ -11,7 +12,9 @@
   },
   "searched": "2026-12-08",
   "override": {
+    "name": "TrueShort",
     "fallback": "private",
-    "why": "Its site is live, and no sale or shutdown was found."
+    "description": "TrueShort makes original films and series with AI and streams them on its own platform.",
+    "why": "Its site is live, and no sale or shutdown was found. TrueShort’s careers page and Khosla’s writer posting identify the business as an entertainment studio. The finance description belongs to a different company."
   }
 }

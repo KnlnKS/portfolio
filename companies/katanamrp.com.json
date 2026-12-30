@@ -1,0 +1,14 @@
+{
+  "name": "Katana",
+  "status": "private",
+  "description": "Katana is cloud inventory management software for product businesses. Run stock, orders and production on one live system, set up around how you work",
+  "describedBy": "katanamrp.com",
+  "investors": [
+    "atomico"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "katana"
+  },
+  "searched": "2026-12-30"
+}

@@ -1,5 +1,6 @@
 {
   "name": "Sunrise Robotics",
+  "status": "private",
   "description": "Sunrise Robotics creates a virtual replica of the workstation and trains the robot’s integrated AI brain within this simulation.",
   "describedBy": "atomico",
   "investors": [

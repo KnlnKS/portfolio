@@ -3,7 +3,8 @@
   "description": "Providing the first autonomous threat hunting platform.",
   "describedBy": "bain-capital-ventures",
   "investors": [
-    "bain-capital-ventures"
+    "bain-capital-ventures",
+    "firstmark"
   ],
   "board": {
     "ats": "ashby",

@@ -3,7 +3,8 @@
   "description": "Aimlabs is the leading AI-powered aim trainer offering personalized tasks, real-time analytics, and game-specific tools to elevate your gameplay.",
   "describedBy": "aimlabs.com",
   "investors": [
-    "khosla-ventures"
+    "khosla-ventures",
+    "firstmark"
   ],
   "searched": "2026-12-24",
   "override": {

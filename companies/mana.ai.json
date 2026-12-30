@@ -1,0 +1,10 @@
+{
+  "name": "Mana",
+  "investors": [],
+  "override": {
+    "notBackedBy": [
+      "dragonfly"
+    ],
+    "why": "Dragonfly lists a time tracking product. This domain now offers investment research."
+  }
+}

@@ -3,7 +3,8 @@
   "description": "Y42's Turnkey Data Orchestration Platform gives you a unified space to build, monitor and maintain a robust flow of data to power your business",
   "describedBy": "y42.com",
   "investors": [
-    "insight-partners"
+    "insight-partners",
+    "atomico"
   ],
   "searched": "2026-12-20",
   "override": {

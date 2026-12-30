@@ -1,0 +1,14 @@
+{
+  "name": "Vacasa",
+  "status": "public",
+  "description": "Vacasa professionally manages vacation rentals from coast to coast. Every home meets the highest standards of comfort & cleanliness. Book confidently. Stay comfortably.",
+  "describedBy": "vacasa.com",
+  "investors": [
+    "firstmark"
+  ],
+  "override": {
+    "status": "acquired",
+    "board": null,
+    "why": "Casago bought Vacasa after its IPO. The board covers all of Casago."
+  }
+}

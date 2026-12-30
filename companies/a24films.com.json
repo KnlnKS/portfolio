@@ -3,7 +3,8 @@
   "description": "The official home of A24 — watch trailers, get tickets, and rent or buy films and television from the independent studio.",
   "describedBy": "a24films.com",
   "investors": [
-    "thrive-capital"
+    "thrive-capital",
+    "firstmark"
   ],
   "board": {
     "ats": "careers",

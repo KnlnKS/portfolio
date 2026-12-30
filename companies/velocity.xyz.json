@@ -4,7 +4,8 @@
   "description": "Velocity is a stablecoin payments infrastructure platform for enterprise treasury and cross-border payments.",
   "describedBy": "dragonfly",
   "investors": [
-    "dragonfly"
+    "dragonfly",
+    "firstmark"
   ],
   "board": {
     "ats": "ashby",

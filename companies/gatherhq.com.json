@@ -1,9 +1,10 @@
 {
   "name": "GatherHQ",
   "status": "private",
-  "description": "Applied AI for Enterprise GTM (3x founders, 3x exits)",
-  "describedBy": "y-combinator",
+  "description": "Gather is a continuous customer intelligence platform that runs AI-moderated research with real buyers and turns it into shippable strategies and campaigns.",
+  "describedBy": "menlo-ventures",
   "investors": [
+    "menlo-ventures",
     "y-combinator"
   ],
   "board": {

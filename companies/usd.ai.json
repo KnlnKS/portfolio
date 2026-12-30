@@ -8,6 +8,9 @@
   "searched": "2026-12-18",
   "override": {
     "fallback": "private",
-    "why": "Its site is live with 2026 loan announcements and careers, and it names no buyer."
+    "aliases": [
+      "permianlabs.xyz"
+    ],
+    "why": "Its site is live with 2026 loan announcements and careers, and it names no buyer. Permian Labs directs visitors to its USD.ai lending platform."
   }
 }

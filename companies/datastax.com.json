@@ -8,5 +8,11 @@
     "scale-venture-partners",
     "kleiner-perkins"
   ],
-  "searched": "2026-12-21"
+  "searched": "2026-12-21",
+  "override": {
+    "notBackedBy": [
+      "menlo-ventures"
+    ],
+    "why": "Menlo credits this investment to Matt Murphy’s time at Kleiner Perkins."
+  }
 }

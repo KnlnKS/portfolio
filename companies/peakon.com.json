@@ -1,0 +1,13 @@
+{
+  "name": "Peakon",
+  "description": "Deliver improved workplace satisfaction and better retention with our intelligent survey listening platform. Turn employee sentiment into insight. Learn more.",
+  "describedBy": "peakon.com",
+  "investors": [
+    "atomico"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "board": null,
+    "why": "Workday bought Peakon. Its careers link leads to the entire Workday board."
+  }
+}

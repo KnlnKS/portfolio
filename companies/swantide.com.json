@@ -1,0 +1,17 @@
+{
+  "name": "Swantide",
+  "description": "Swantide automates the configuration and management of a modern GTM tech stack.",
+  "describedBy": "menlo-ventures",
+  "investors": [
+    "menlo-ventures"
+  ],
+  "board": {
+    "ats": "careers",
+    "board": "https://swantide.com/careers"
+  },
+  "searched": "2026-12-30",
+  "override": {
+    "fallback": "private",
+    "why": "Swantide operates its own Salesforce automation service and careers page. Menlo lists a seed investment."
+  }
+}

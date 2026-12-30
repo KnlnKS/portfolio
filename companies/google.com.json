@@ -9,5 +9,11 @@
     "accel",
     "kleiner-perkins"
   ],
-  "searched": "2026-12-20"
+  "searched": "2026-12-20",
+  "override": {
+    "notBackedBy": [
+      "menlo-ventures"
+    ],
+    "why": "Menlo links Like.com to Google, which bought it."
+  }
 }

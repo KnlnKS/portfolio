@@ -3,7 +3,8 @@
   "description": "Adding dimension to DeFi",
   "describedBy": "sense.finance",
   "investors": [
-    "bain-capital-ventures"
+    "bain-capital-ventures",
+    "dragonfly"
   ],
   "override": {
     "fallback": "inactive",

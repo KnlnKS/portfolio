@@ -1,0 +1,13 @@
+{
+  "name": "Tubular",
+  "description": "Discover how Tubular helps you move faster with social video intelligence. Identify the right creators, make smarter content decisions, and stay ahead of trends.",
+  "describedBy": "tubularlabs.com",
+  "investors": [
+    "firstmark"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "board": null,
+    "why": "Chartbeat acquired Tubular and lists jobs on its own Greenhouse board."
+  }
+}

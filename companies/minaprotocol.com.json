@@ -1,0 +1,17 @@
+{
+  "name": "Mina",
+  "description": "Mina is building a privacy-preserving gateway between the real world and crypto — and the infrastructure for the secure, democratic future we all deserve.",
+  "describedBy": "dragonfly",
+  "investors": [
+    "dragonfly"
+  ],
+  "board": {
+    "ats": "workable",
+    "board": "mina-foundation"
+  },
+  "searched": "2026-12-30",
+  "override": {
+    "fallback": "private",
+    "why": "The Mina Foundation is a nonprofit and recruits through its own Workable board."
+  }
+}

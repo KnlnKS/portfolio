@@ -1,9 +1,11 @@
 {
   "name": "AngelList",
+  "status": "private",
   "description": "How GPs manage their funds, investors invest in startups, and capital moves between them.",
   "describedBy": "angellist.com",
   "investors": [
-    "gv"
+    "gv",
+    "threshold-ventures"
   ],
   "board": {
     "ats": "lever",

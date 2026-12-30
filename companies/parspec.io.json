@@ -1,0 +1,14 @@
+{
+  "name": "Parspec",
+  "status": "private",
+  "description": "Parspec is an AI-powered construction materials procurement platform.",
+  "describedBy": "threshold-ventures",
+  "investors": [
+    "threshold-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "parspec"
+  },
+  "searched": "2026-12-30"
+}

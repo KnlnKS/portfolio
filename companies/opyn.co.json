@@ -3,6 +3,7 @@
   "description": "The most powerful, capital efficient DeFi options protocol.",
   "describedBy": "paradigm",
   "investors": [
+    "dragonfly",
     "paradigm"
   ],
   "override": {

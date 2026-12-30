@@ -1,0 +1,17 @@
+{
+  "name": "Scality",
+  "description": "Scality is an industry leader in petabyte-scale storage.",
+  "describedBy": "menlo-ventures",
+  "investors": [
+    "menlo-ventures"
+  ],
+  "board": {
+    "ats": "lever",
+    "board": "scality"
+  },
+  "searched": "2026-12-30",
+  "override": {
+    "fallback": "private",
+    "why": "Scality describes itself as privately held and hires under its own name."
+  }
+}

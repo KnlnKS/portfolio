@@ -4,7 +4,8 @@
   "description": "Explore all Knewton Alta courses across mathematics, statistics, chemistry, biology, physics, psychology, and economics. Get evaluation access today.",
   "describedBy": "knewton.com",
   "investors": [
-    "bessemer"
+    "bessemer",
+    "atomico"
   ],
   "searched": "2026-12-27"
 }

@@ -1,9 +1,10 @@
 {
   "name": "Truework",
-  "description": "Truework is the unified VOIEA platform trusted by top mortgage lenders. Verify 97% of U.S. workers faster, more accurately, and at up to 50% lower cost.",
-  "describedBy": "truework.com",
+  "description": "Truework is a one-stop platform that helps banks, lenders, and others verify income, employment, and other identity data.",
+  "describedBy": "menlo-ventures",
   "investors": [
-    "sequoia"
+    "sequoia",
+    "menlo-ventures"
   ],
   "searched": "2026-12-22",
   "override": {

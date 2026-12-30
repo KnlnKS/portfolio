@@ -1,5 +1,6 @@
 {
   "name": "balena",
+  "status": "private",
   "description": "Deploy, update and manage fleets of Linux edge and IoT devices at scale. Balena gives you OTA updates, remote access and container-based deployment.",
   "describedBy": "balena.io",
   "investors": [

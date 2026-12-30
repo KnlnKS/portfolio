@@ -12,5 +12,11 @@
     "ats": "ashby",
     "board": "fours"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "aliases": [
+      "suger.io"
+    ],
+    "why": "Fours identifies itself as formerly Suger and suger.io redirects to fours.com."
+  }
 }

@@ -1,0 +1,10 @@
+{
+  "name": "FICO",
+  "investors": [],
+  "override": {
+    "notBackedBy": [
+      "menlo-ventures"
+    ],
+    "why": "Menlo links HNC Software to its buyer FICO."
+  }
+}

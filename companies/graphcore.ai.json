@@ -3,7 +3,8 @@
   "description": "Graphcore has built a new type of processor for machine intelligence to accelerate machine learning and AI applications for a world of intelligent machines",
   "describedBy": "graphcore.ai",
   "investors": [
-    "sequoia"
+    "sequoia",
+    "atomico"
   ],
   "board": {
     "ats": "greenhouse",

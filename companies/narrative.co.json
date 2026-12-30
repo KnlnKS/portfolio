@@ -1,0 +1,15 @@
+{
+  "name": "Narrative",
+  "slug": "narrative-co",
+  "status": "private",
+  "description": "Narrative is an AI platform for scaling expert judgment across risk and compliance.",
+  "describedBy": "threshold-ventures",
+  "investors": [
+    "threshold-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "narrative"
+  },
+  "searched": "2026-12-30"
+}

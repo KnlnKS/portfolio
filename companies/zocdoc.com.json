@@ -1,5 +1,6 @@
 {
   "name": "Zocdoc",
+  "status": "private",
   "description": "Online marketplace for finding doctors and booking medical appointments.",
   "describedBy": "craft-ventures",
   "investors": [

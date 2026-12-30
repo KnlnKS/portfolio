@@ -3,7 +3,8 @@
   "description": "Global caller ID and call blocking mobile application",
   "describedBy": "kleiner-perkins",
   "investors": [
-    "kleiner-perkins"
+    "kleiner-perkins",
+    "atomico"
   ],
   "board": {
     "ats": "greenhouse",

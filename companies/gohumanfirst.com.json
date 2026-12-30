@@ -1,9 +1,11 @@
 {
   "name": "HumanFirst",
+  "status": "acquired",
   "description": "HumanFirst is building the operational infrastructure to support decentralized trials and distributed care at home.",
   "describedBy": "lux-capital",
   "investors": [
-    "lux-capital"
+    "lux-capital",
+    "threshold-ventures"
   ],
   "searched": "2026-12-20",
   "override": {

@@ -1,9 +1,10 @@
 {
   "name": "Ibasis",
   "status": "public",
-  "description": "iBASIS is the independent force driving transformation in global communications.",
-  "describedBy": "crv",
+  "description": "iBasis is the leading communications solutions provider enabling operators and digital players worldwide to perform and transform.",
+  "describedBy": "menlo-ventures",
   "investors": [
+    "menlo-ventures",
     "crv"
   ],
   "board": {

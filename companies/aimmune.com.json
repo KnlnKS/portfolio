@@ -1,0 +1,14 @@
+{
+  "name": "Aimmune Therapeutics",
+  "status": "public",
+  "description": "Aimmune Therapeutics is a biopharmaceutical company developing and bringing new treatments to people with potentially life-threatening food allergies.",
+  "describedBy": "menlo-ventures",
+  "investors": [
+    "menlo-ventures"
+  ],
+  "searched": "2026-12-30",
+  "override": {
+    "status": "acquired",
+    "why": "Nestlé completed its acquisition of Aimmune after the IPO."
+  }
+}

@@ -1,8 +1,9 @@
 {
   "name": "Fleet AI",
-  "description": "Fleet - AI-powered workflows",
-  "describedBy": "fleetai.com",
+  "description": "Fleet creates simulated worlds and real-world challenges to better understand and shape the behavior of artificial intelligences.",
+  "describedBy": "menlo-ventures",
   "investors": [
+    "menlo-ventures",
     "bain-capital-ventures"
   ],
   "board": {

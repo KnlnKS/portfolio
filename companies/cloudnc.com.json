@@ -1,5 +1,6 @@
 {
   "name": "CloudNC",
+  "status": "private",
   "description": "CAM Assist integrates with your CAM software to generate machining strategies and toolpaths using AI. Estimate cycle times and program parts faster.",
   "describedBy": "cloudnc.com",
   "investors": [

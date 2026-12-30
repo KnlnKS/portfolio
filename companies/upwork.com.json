@@ -5,6 +5,7 @@
   "describedBy": "nea",
   "investors": [
     "nea",
+    "firstmark",
     "benchmark"
   ],
   "board": {
@@ -15,6 +16,9 @@
   "searched": "2026-12-16",
   "override": {
     "status": "public",
-    "why": "Upwork is still listed on Nasdaq and reported its third-quarter 2026 results, checked on 2026-12-16."
+    "notBackedBy": [
+      "menlo-ventures"
+    ],
+    "why": "Upwork is still listed on Nasdaq and reported its third-quarter 2026 results, checked on 2026-12-16. Menlo credits this investment to Venky Ganesan’s time at Globespan."
   }
 }

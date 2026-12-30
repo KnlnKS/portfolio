@@ -1,0 +1,14 @@
+{
+  "name": "Ascentis",
+  "status": "acquired",
+  "description": "Ascentis provides best-in-class human resources tools including HRIS, payroll, time and attendance, talent management, and recruiting software.",
+  "describedBy": "menlo-ventures",
+  "investors": [],
+  "searched": "2026-12-30",
+  "override": {
+    "notBackedBy": [
+      "menlo-ventures"
+    ],
+    "why": "Menlo credits this investment to JP Sanday’s time at Summit Partners."
+  }
+}

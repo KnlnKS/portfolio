@@ -1,9 +1,10 @@
 {
   "name": "Wisdom AI",
   "status": "private",
-  "description": "The AI data analyst for the enterprise",
-  "describedBy": "kleiner-perkins",
+  "description": "WisdomAI is a generative AI conversational assistant to get expert-level insights from your business data.",
+  "describedBy": "menlo-ventures",
   "investors": [
+    "menlo-ventures",
     "coatue",
     "nventures",
     "kleiner-perkins",

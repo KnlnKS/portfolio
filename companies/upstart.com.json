@@ -15,5 +15,11 @@
     "board": "upstart"
   },
   "guessed": true,
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "notBackedBy": [
+      "menlo-ventures"
+    ],
+    "why": "Menlo credits this investment to Matt Murphy’s time at Kleiner Perkins."
+  }
 }

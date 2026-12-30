@@ -1,5 +1,6 @@
 {
   "name": "Imagen",
+  "status": "private",
   "description": "AI-enabled subspecialist radiology for health systems. 99.5% service adherence, <1% addendum rate, 98% retention. Improve turnaround and diagnostic quality.",
   "describedBy": "imagen.ai",
   "investors": [

@@ -16,8 +16,9 @@
   "override": {
     "name": "EigenCloud",
     "aliases": [
-      "eigenlayer.xyz"
+      "eigenlayer.xyz",
+      "eigenlabs.org"
     ],
-    "why": "Renamed EigenLayer to EigenCloud; eigenlayer.xyz forwards to eigencloud.xyz."
+    "why": "Renamed EigenLayer to EigenCloud; eigenlayer.xyz forwards to eigencloud.xyz. Eigen Labs develops EigenCloud and both use the eigen-labs Ashby board."
   }
 }
