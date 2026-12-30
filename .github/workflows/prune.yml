@@ -1,0 +1,33 @@
+name: Prune board caches
+
+on:
+  workflow_run:
+    workflows: [Read every board and deploy, Discover companies and boards]
+    types: [completed]
+
+concurrency: prune-board-caches-${{ github.event.workflow_run.head_branch }}
+
+permissions:
+  actions: write
+
+jobs:
+  prune:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Keep the two newest caches for each key prefix
+        env:
+          CACHE_REF: refs/heads/${{ github.event.workflow_run.head_branch }}
+          GH_REPO: ${{ github.repository }}
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          gh api --paginate --method GET 'repos/{owner}/{repo}/actions/caches' \
+            -f ref="$CACHE_REF" -f sort=created_at -f direction=desc -f per_page=100 |
+            jq -rs '
+              [.[].actions_caches[]
+                | {id} + (.key | capture("^(?<prefix>sync|discover|icons|boards-[a-z]+)-[0-9]+(-[0-9]+)?$"))]
+              | group_by(.prefix)[]
+              | .[2:][].id
+            ' |
+            xargs -r -n1 gh cache delete
