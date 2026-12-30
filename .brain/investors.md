@@ -1,5 +1,7 @@
 # Investor sites
 
+The [December 2026 source audit](vc-source-audit.md) compares the firms’ public portfolios, CMS feeds and hiring boards, including [company-level differences](vc-source-deltas.csv).
+
 ## The record (`connector.ts`)
 
 - A company's domain is its identity, so one without a website is not indexed. An absent `status` means the site says nothing, not "private".
@@ -10,7 +12,7 @@
 
 ## Sites and job boards together
 
-A firm's hosted board (Getro or Consider) covers more companies and gives websites but says nothing of exits; its site says who exited but often gives names alone. `withBoard` reads both and lists a company once: kept apart, the two copies became 305 duplicate companies wherever their websites differed (alasco.de and alasco.com). A firm read from its board alone has no statuses, and an exited company silently leaves it.
+A firm’s hosted board can add companies and websites. Its own portfolio often supplies exit information missing from the board. Combining matching names in `withBoard` removed 305 duplicate companies whose websites differed across sources (for example, alasco.de and alasco.com). A board-only source leaves status unknown and may silently drop exited companies.
 
 ## Descriptions (`companies.ts`)
 
@@ -30,7 +32,7 @@ Only what a connector cannot show.
 
 - **a16z**: an exited company may still read "Active".
 - **Accel**: "Current status" is unset for some companies still running.
-- **Atomico**: atomico.com answers every script, robots.txt included, with Vercel's checkpoint (429); read from its Getro board.
+- **Atomico** publishes [partnerships](https://atomico.com/partners) with exit status. Each page contains the preceding pages. Both the list and profiles returned HTTP 429 to the sync client in December 2026.
 - **Bain Capital Ventures**: more companies load through a server action whose id changes every deploy. Its board is all of Bain Capital's; private equity holdings are tagged `bain-pe` and left out, and asking for `bain-ventures` alone returns one company.
 - **Battery**: websites appear only on company pages. The site answers about 40 pages a minute, then a Cloudflare 429; at 36 a minute all 100 were answered, so it is asked every 1.65 s. Its robots.txt asks a 600 s crawl delay (a day and a half a run), which is not kept.
 - **Bedrock**: companies are named only by logo alt text; Bitcoin is listed and is not a company. The site names five companies in all (December 2026).
@@ -41,10 +43,10 @@ Only what a connector cannot show.
 - **Coatue**, **Insight**, **Kleiner Perkins**: their only non-active status ("Exit", "Prior Investment", "Prior") covers IPOs and sales alike, so it is no status.
 - **Contrary**: Prismic holds 42 `portco` documents, and the `investments` list (48 rows) leaves out any company that has not agreed to be named (December 2026).
 - **CRV**: jobs.crv.com points at a Consider board that is gone.
-- **Dragonfly**: its Gem board holds only "Dragonfly Portfolio" postings, so dragonfly.com, once listed as a company, is the firm's own domain.
+- **Dragonfly** links to [Getro collection 1118](https://jobs.dragonfly.com/companies) as well as a separate Gem talent page. The firm itself uses dragonfly.com.
 - **Emergence**: a company's grid card is its logo alone, so its name and status come from its page, which links no website. Websites come from the Getro board, paired by name, or are checked by hand where the board spells a name otherwise or omits an exit. Bolt is StackBlitz (Bolt.new); the OpenAI Deployment Company is OpenAI's and has no site of its own, so it is not indexed.
 - **First Round**: its Consider board forwards to a sign-in, but the page still carries the session the search accepts without an account (December 2026). If that closes, the firm reads as down.
-- **FirstMark**: firstmark.com answers every script, robots.txt included, with a Cloudflare challenge (403); read from its Getro board.
+- **FirstMark** labels acquisitions and listings in its [portfolio](https://firstmark.com/portfolio/). The sync client received a Cloudflare challenge (403) in December 2026.
 - **Founders Fund**: WordPress holds 64 companies; the three without a website link are not indexed (December 2026).
 - **General Atlantic**: an exit year of 1970 means it still holds the company. A later year says General Atlantic left, not how, so it is no status, and a held company may be public (ATOSS, Alkami, Riskified); those with a job board were set by hand in December 2026. The REST API has no websites; the listing pages do. Some exits link to the buyer (Torex to Oracle, Patni to Capgemini).
 - **GV**: `acquiredBy` may name the company's own purchase ("NASDAQ: RVMD, Acquired EQRx 2023"), which `gvStatus` sets aside, or a buyer with no verb, which is no status.
@@ -65,7 +67,7 @@ Only what a connector cannot show.
 - **Scale**: System Initiative is left out: systeminit.com no longer resolves, and nothing public says Swamp is the same company.
 - **South Park Commons**: since 26 December 2026 the jobs page draws a few jobs and loads the rest from `/jobs-data.json`. Since 18 December 2026 the list gives a company's stage as a number, `stageRank`, where it gave a word. 8 is acquired: all 17 companies an archived page calls Acquired have it, as do Tezi, Lica and Convogo, bought in 2026, and Flowstate, whose sale nothing else reports. 9 is Meesho alone, which is public, and one case is too few to read. The rest are funding stages, and companies that shut down keep theirs (Rooted, Partyhat, Blackwing), so they are no status.
 - **Spark**: the "all companies" list names 46, and the sector lists below it repeat them (December 2026).
-- **Threshold**: threshold.vc answers scripts with a Cloudflare challenge (403); read from its Consider board.
+- **Threshold** shows more exits in its [full portfolio](https://threshold.vc/portfolio) than in the Exits tab. The sync client received a Cloudflare challenge (403) in December 2026.
 - **Thrive**: thrivecap.com names no company; read from its Getro board, which leaves some holdings out. Ethos went offline in April 2025, Thrive One needs a login, and 13F filings list only public holdings.
 - **Y Combinator**: Algolia answers at most 1,000 hits a query and 50 queries a request; the page's search key expires within two days. Its "Acquired" names no buyer, and in December 2026 six companies it so marks had no sale a search could find and were still shipping (Gem, Rutter, Courier, Doppler, Axoni, Coursedog); a private-equity stake may be what it counts. Its word still stands: it marks 763 recorded companies acquired, 625 on its word alone, and 12 were corrected by hand.
 - **Zeev**: Seal's website is DocuSign's post about buying it, Novee's the template `www.company.com`.
