@@ -62,7 +62,7 @@ const readOn = (
 
 describe("openBoards", () => {
   it.effect.prop(
-    "shows a board's last jobs until it is gone or has not answered for a week, whether or not its system keeps answers itself",
+    "shows a board's last jobs until it is gone or has not answered for a week, even after losing its HTTP cache",
     {
       ats: Schema.Literals(["gem", "lever"]),
       week: Schema.Array(Day),
@@ -72,6 +72,11 @@ describe("openBoards", () => {
       let day = TODAY;
       let last: { day: number; id: string } | undefined;
       for (const [at, { after, answers }] of week.entries()) {
+        for (const file of store.files.keys()) {
+          if (file.startsWith("answers/")) {
+            store.files.delete(file);
+          }
+        }
         day += after;
         const id = `${at}`;
         const site =
@@ -96,7 +101,9 @@ describe("openBoards", () => {
         const reading = yield* Effect.forkChild(
           readOn(day, [{ ats, board: "acme" }], site, store)
         );
-        yield* TestClock.adjust("95 seconds");
+        if (answers === "stuck") {
+          yield* TestClock.adjust("95 seconds");
+        }
         const { ids } = yield* Fiber.join(reading);
         expect(ids).toStrictEqual([
           last && day - last.day <= SHOWN_FOR_DAYS ? [last.id] : [],

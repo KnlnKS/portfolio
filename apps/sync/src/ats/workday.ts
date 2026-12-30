@@ -227,7 +227,6 @@ export const backfillWorkday = (board: string) => refresh(board, "backfill");
 
 export const workday: AtsConnector = {
   ats: "workday",
-  keepsLast: true,
   readWithin: "12 minutes",
   find: (html) => boardsIn(html).map(({ board }) => board),
   hiring: Effect.fnUntraced(function* hiring(board) {

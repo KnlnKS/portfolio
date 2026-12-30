@@ -102,7 +102,7 @@ const workplaceOf = ({ metadata }: Job) =>
 
 export const greenhouse: AtsConnector = {
   ats: "greenhouse",
-  keepsLast: true,
+  datesJobs: true,
   find: linked(
     `${HOSTED}/embed/job_(?:board|app)[^"'\\s<>]*?[?&]for=${BOARD_SLUG}`,
     `${HOSTED}/(?!embed\\b|v1\\b)${BOARD_SLUG}(?=[/?"'\\s<>#\\\\]|$)`,

@@ -9,10 +9,11 @@ import { Prepared, prepare } from "./normalize.ts";
 import { isOpening } from "./openings.ts";
 import { Records, addressed, effective } from "./records.ts";
 import { investors } from "./vc/registry.ts";
+import { workdayReader } from "./workday-client.ts";
 import { dateYCBoards } from "./yc-dates.ts";
 
 const FEEDS = ["one", "two", "three", "four", "five"] as const;
-export const READERS = [...FEEDS, "workday", "other"] as const;
+export const READERS = [...FEEDS, "workday", "wd5", "other"] as const;
 type Reader = (typeof READERS)[number];
 
 const readerFor = ({ ats, board }: BoardRef): Reader => {
@@ -24,7 +25,7 @@ const readerFor = ({ ats, board }: BoardRef): Reader => {
   ) {
     return FEEDS[hash32(board) % FEEDS.length] ?? FEEDS[0];
   }
-  return ats === "workday" ? ats : "other";
+  return ats === "workday" ? workdayReader(board) : "other";
 };
 
 const isListed = Schema.is(CompanyStatus);
@@ -105,7 +106,7 @@ export const readCompanies = Effect.fn("readCompanies")(function* readCompanies(
           : row
       );
     }),
-    { concurrency: 8 }
+    { concurrency: "unbounded" }
   );
   yield* boards.save;
   return {

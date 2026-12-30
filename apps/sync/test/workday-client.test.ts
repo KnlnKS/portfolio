@@ -26,6 +26,35 @@ const requests =
     );
 
 it.effect(
+  "reserves half of Workday’s 24 requests for its largest cluster",
+  () =>
+    Effect.gen(function* balanced() {
+      const site = web(() => new Response("ok"));
+      const delayed = HttpClient.transform(site.client, (answer) =>
+        Effect.delay(answer, "1 second")
+      );
+      const reads = yield* requests(
+        delayed,
+        yield* Store
+      )(
+        ...["wd1", "wd12", "wd5"].flatMap((region) =>
+          Array.from(
+            { length: 16 },
+            (_, i) => `https://tenant${i}.${region}.myworkdayjobs.com/jobs`
+          )
+        )
+      );
+      yield* TestClock.adjust("1 second");
+      expect(site.asked).toHaveLength(24);
+      expect(
+        site.asked.filter(({ url }) => url.includes(".wd5."))
+      ).toHaveLength(12);
+      yield* TestClock.adjust("2 seconds");
+      expect(yield* Fiber.join(reads)).toHaveLength(48);
+    }).pipe(Effect.provide(memory().layer))
+);
+
+it.effect(
   "starts healthy Workday requests together across hosts and clusters",
   () =>
     Effect.gen(function* paced() {

@@ -2,7 +2,7 @@ import { describe, expect, it } from "@effect/vitest";
 import { Schema } from "effect";
 
 import { decodeTable, encodeTable, strings } from "../src/table.ts";
-import { HIT, foldedRows, markWords } from "../src/text.ts";
+import { HIT, foldedRows, markWords, oneLine } from "../src/text.ts";
 import { oneTo, upTo } from "./support.ts";
 
 const column = (rows: readonly string[]) =>
@@ -26,6 +26,20 @@ const hitOf = (row: string, word: string) => {
   }
   return row.includes(word) ? HIT.inside : 0;
 };
+
+it.prop(
+  "folds mixed whitespace like splitting a line into words",
+  {
+    parts: upTo(
+      40,
+      Schema.Literals(["word", "é", " ", "\n", "\t", "\u00A0", "\u2028"])
+    ),
+  },
+  ({ parts }) => {
+    const line = parts.join("");
+    expect(oneLine(line)).toBe(line.split(/\s+/u).filter(Boolean).join(" "));
+  }
+);
 
 describe("markWords", () => {
   it.prop(

@@ -48,6 +48,7 @@ const MILLIS_APART: Readonly<Record<string, number>> = {
   "jobs.dover.com": 350,
   "recruiting.paylocity.com": 300,
   "www.battery.com": 1650,
+  "www.careers-page.com": 1000,
   "www.insightpartners.com": 1500,
 };
 

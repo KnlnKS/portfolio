@@ -20,9 +20,12 @@ const RECOVERY_WINDOW = 5 * 60_000;
 const BASE_PAUSE = 30_000;
 const HOST_CONCURRENCY = 4;
 const CLUSTER_CONCURRENCY = 12;
-const GLOBAL_CONCURRENCY = 24;
 const MAX_PAUSE = 15 * 60_000;
 const PACIFIC = DateTime.zoneMakeNamedUnsafe("America/Los_Angeles");
+
+const poolOf = (region: string) => (region === "wd5" ? "wd5" : "workday");
+export const workdayReader = (board: string) =>
+  poolOf(HOST.exec(`https://${board}`)?.[2]?.toLowerCase() ?? "");
 
 export const isMaintenance = (time: number) => {
   const { weekDay, hour } = DateTime.toParts(
@@ -103,7 +106,7 @@ const makeCluster = (file: string, store: Store["Service"]) => {
     gate.withPermits(1),
     Effect.uninterruptible
   );
-  return { read, record, requests: Semaphore.makeUnsafe(CLUSTER_CONCURRENCY) };
+  return { read, record };
 };
 
 export const workdayRequests = (
@@ -111,7 +114,10 @@ export const workdayRequests = (
   workday: HttpClient.HttpClient,
   store: Store["Service"]
 ) => {
-  const global = Semaphore.makeUnsafe(GLOBAL_CONCURRENCY);
+  const pools = {
+    wd5: Semaphore.makeUnsafe(CLUSTER_CONCURRENCY),
+    workday: Semaphore.makeUnsafe(CLUSTER_CONCURRENCY),
+  };
   const clusters = new Map<string, ReturnType<typeof makeCluster>>();
   const hosts = new Map<string, { gate: Semaphore.Semaphore; next: number }>();
   return HttpClient.transform(client, (response, request) => {
@@ -147,8 +153,7 @@ export const workdayRequests = (
       }
       return answer;
     }).pipe(
-      global.withPermits(1),
-      cluster.requests.withPermits(1),
+      pools[poolOf(key)].withPermits(1),
       Effect.repeat({
         while: (answer) => [500, 502, 504].includes(answer.status),
         times: 2,

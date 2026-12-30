@@ -48,7 +48,7 @@ const workplaceOf = (spot: Spot | undefined): Workplace | null => {
 
 export const breezy: AtsConnector = {
   ats: "breezy",
-  keepsLast: true,
+  datesJobs: true,
   find: companiesAt(String.raw`breezy\.hr`),
   postings: (board) =>
     fetchJsonCached(

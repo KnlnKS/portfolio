@@ -62,10 +62,10 @@ Discovery checks the first page of the public jobs search. Sync and local import
 
 Workday requires system `curl` 7.84 or newer. A 403 or 429 without `Retry-After` can trigger a second attempt using the optional native client. The connector loads that client on demand. An explicit `Retry-After` skips the second attempt.
 
-Up to four requests run at once per host, 12 per cluster and 24 across Workday. Reads pause from Friday 11 p.m. to Saturday 3 a.m. Pacific for weekly maintenance.
+Workday has two readers, one for wd5 and one for all other clusters. Each runs up to 12 requests at once, with a limit of four per host and 24 across Workday. Reads pause from Friday 11 p.m. to Saturday 3 a.m. Pacific for weekly maintenance.
 
-- A final 403 or 429 pauses the host for at least an hour. A 503 pauses the cluster. Throttles on other hosts leave an employer eligible.
-- During the first hour after a pause, each recovering host starts one request at a time, at least ten seconds apart. A further refusal during recovery doubles the host’s pause up to 24 hours.
+- A final 403 or 429 pauses the host for at least 30 seconds. A 503 pauses the cluster. Throttles on other hosts leave an employer eligible.
+- During the first five minutes after a pause, each recovering host starts one request at a time, at least a second apart. A further refusal during recovery doubles the host’s pause up to 15 minutes.
 - Longer `Retry-After` deadlines take precedence. The cache preserves deadlines across runs.
 
 ## Sources
@@ -91,9 +91,11 @@ pnpm run deploy                            # build and deploy
 
 In `.github/workflows/`, `discover.yml` runs discovery daily and commits the records. It fails when a firm’s page no longer reads as its connector expects. `ci.yml` runs the gate on every push to `main` and every pull request.
 
-`sync.yml` reads every recorded board hourly and on each push to `main`. Seven readers each produce one file. The publisher checks that every company with a board appears exactly once, resolves locations and competing claims across all results, and builds the snapshot. If most boards on a system fail, the run reports the outage after deploying the snapshot.
+`sync.yml` reads every recorded board hourly and on each push to `main`. Eight readers each produce one file. The publisher checks that every company with a board appears exactly once, resolves locations and competing claims across all results, and builds the snapshot. If most boards on a system fail, the run reports the outage after deploying the snapshot.
 
-To benchmark a pushed feature branch, run `gh workflow run sync.yml --ref <branch>`. Branch runs build and prerender the site. Only `main` checks Cloudflare credentials and deploys.
+To benchmark a pushed feature branch, run `gh workflow run sync.yml --ref <branch>`. Add `-f cold=true` to skip all Actions caches, including dependencies and HTTP responses. Branch runs build and prerender the site. Only `main` checks Cloudflare credentials and deploys.
+
+On a cache miss each reader restores its last public listings, first-seen dates and provider limits from the branch or `main`, then reads every board. The publisher recovers icons the same way. The two latest history artifacts per reader and branch expire after seven days. Anyone with repository read access can download them. Keep raw API responses, discovery data and secrets out of these files. A forced cold run needs a previous history for every reader.
 
 Set the repository secrets `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` for deployment. The Worker uses `SYNC_DISPATCH_TOKEN` to start the hourly workflow on GitHub.
 

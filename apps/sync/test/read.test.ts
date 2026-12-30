@@ -25,28 +25,36 @@ const owner = (name: string, board = "shared"): Company => ({
 });
 
 describe("board readers", () => {
-  it.effect(
-    "one system occupying every slot does not stall a second system",
-    () =>
-      Effect.gen(function* independent() {
-        const site = slow(() => Response.json([]));
-        const companies = Array.from({ length: 16 }, (_, i) =>
-          owner(String(i), String(i))
-        );
-        const reader = yield* readCompanies([
-          ...companies,
-          {
-            ...owner("other"),
-            board: { ats: "lever", board: "other" },
-          },
-        ]).pipe(
-          Effect.provide([site.layer, memory().layer, Reading.layer]),
-          Effect.forkChild
-        );
-        yield* TestClock.adjust("2 seconds");
-        yield* Fiber.join(reader);
-        expect(site.atOnce.most).toBe(17);
-      })
+  it.effect("each hiring system starts even when the others are busy", () =>
+    Effect.gen(function* independent() {
+      const site = slow(() => Response.json([]));
+      const companies = Array.from({ length: 16 }, (_, i) =>
+        owner(String(i), String(i))
+      );
+      const others = [
+        "lever",
+        "ashby",
+        "greenhouse",
+        "rippling",
+        "bamboohr",
+        "dover",
+        "zoho",
+        "breezy",
+      ] as const;
+      const reader = yield* readCompanies([
+        ...companies,
+        ...others.map((ats) => ({
+          ...owner(ats),
+          board: { ats, board: "acme" },
+        })),
+      ]).pipe(
+        Effect.provide([site.layer, memory().layer, Reading.layer]),
+        Effect.forkChild
+      );
+      yield* TestClock.adjust("2 seconds");
+      yield* Fiber.join(reader);
+      expect(site.atOnce.most).toBe(companies.length + others.length);
+    })
   );
 
   it.effect(

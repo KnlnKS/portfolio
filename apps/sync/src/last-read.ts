@@ -1,5 +1,4 @@
 import { Array as Arr, Clock, Effect, Schema } from "effect";
-import { HttpClient, HttpClientError } from "effect/http";
 
 import { Ats, SavedPostings, postingsFile } from "./ats/connector.ts";
 import type { BoardRef, Posting } from "./ats/connector.ts";
@@ -13,20 +12,6 @@ export const SHOWN_FOR_DAYS = 7;
 const GONE = 0;
 const FILE = "last-read.json";
 const Days = Schema.Record(Schema.String, Schema.Int);
-
-const answeringNothing = HttpClient.make((request) =>
-  Effect.fail(
-    new HttpClientError.HttpClientError({
-      reason: new HttpClientError.TransportError({ request }),
-    })
-  )
-);
-
-const keptBySystem = (ref: BoardRef) =>
-  readBoard(ref).pipe(
-    Effect.provideService(HttpClient.HttpClient, answeringNothing),
-    Effect.orElseSucceed(() => null)
-  );
 
 const datedOnceSeen = (
   open: readonly Posting[],
@@ -50,10 +35,10 @@ const readFresh = Effect.fnUntraced(function* readFresh(
   ref: BoardRef,
   hasAnswered: boolean
 ) {
-  if (connectors[ref.ats].keepsLast) {
+  if (ref.ats === "workday") {
     return yield* readBoard(ref);
   }
-  const last = yield* readKept(ref);
+  const last = connectors[ref.ats].datesJobs ? undefined : yield* readKept(ref);
   const now = yield* Clock.currentTimeMillis;
   const read = yield* readBoard(ref);
   const open = last
@@ -69,9 +54,7 @@ const orLast = (ref: BoardRef, hasAnswered: boolean) =>
     Effect.catchIf(
       (error) => hasAnswered && !isMissing(error),
       Effect.fnUntraced(function* unanswered(failure: SourceError) {
-        const last =
-          (connectors[ref.ats].keepsLast ? yield* keptBySystem(ref) : null) ??
-          (yield* readKept(ref));
+        const last = yield* readKept(ref);
         return last
           ? yield* usingLast(
               last,

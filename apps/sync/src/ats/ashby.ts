@@ -169,7 +169,7 @@ const onPage = incremental(
 
 export const ashby: AtsConnector = {
   ats: "ashby",
-  keepsLast: true,
+  datesJobs: true,
   find: (html) =>
     matches(
       html,

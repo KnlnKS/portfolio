@@ -4,12 +4,18 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+    inputs:
+      cold:
+        description: Skip Actions caches and recover public listings from the previous sync
+        type: boolean
+        default: false
 
 concurrency:
   group: deploy-${{ github.ref }}
   cancel-in-progress: false
 
 permissions:
+  actions: read
   contents: read
 
 env:
@@ -21,10 +27,12 @@ jobs:
     name: Read ${{ matrix.reader }}
     runs-on: ubuntu-latest
     timeout-minutes: 50
+    env:
+      STATE: boards-${{ matrix.reader }}
     strategy:
       fail-fast: false
       matrix:
-        reader: [one, two, three, four, five, workday, other]
+        reader: [one, two, three, four, five, workday, wd5, other]
     steps:
       - &checkout
         uses: actions/checkout@v7.0.1
@@ -37,28 +45,60 @@ jobs:
           package-manager-cache: false
       - uses: actions/cache@v6.1.0
         id: packages
+        if: ${{ !inputs.cold }}
         with:
-          path: &modules |
+          path: |
             node_modules
             apps/*/node_modules
             packages/*/node_modules
           key: reader-${{ runner.os }}-${{ runner.arch }}-${{ hashFiles('pnpm-lock.yaml', 'pnpm-workspace.yaml') }}
       - if: steps.packages.outputs.cache-hit != 'true'
-        uses: pnpm/action-setup@v6.1.1
-      - if: steps.packages.outputs.cache-hit != 'true'
-        run: pnpm --filter @portfolio/sync... install --prod --frozen-lockfile
-      - id: previous
+        run: corepack pnpm --filter @portfolio/sync... install --prod --frozen-lockfile
+      - &previous
+        id: previous
+        if: ${{ !inputs.cold }}
         uses: actions/cache/restore@v6.1.0
         with:
           path: apps/sync/.cache
-          key: boards-${{ matrix.reader }}-${{ github.run_id }}-${{ github.run_attempt }}
+          key: &key ${{ env.STATE }}-${{ github.run_id }}-${{ github.run_attempt }}
           restore-keys: |
-            boards-${{ matrix.reader }}-
-            sync-
+            ${{ env.STATE }}-
+            ${{ env.STATE == 'boards-wd5' && 'boards-workday-' || '' }}
+      - &recover
+        name: Recover public listings and icons on a cache miss
+        if: ${{ !startsWith(steps.previous.outputs.cache-matched-key, env.STATE) }}
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          COLD: ${{ inputs.cold }}
+        run: |
+          run=$(gh api "repos/$GITHUB_REPOSITORY/actions/artifacts?name=history-$STATE&per_page=100" |
+            jq -r --arg ref "$GITHUB_REF_NAME" '
+              [.artifacts[] | select(.expired == false) | .workflow_run |
+                select(.head_repository_id == .repository_id and (.head_branch == $ref or .head_branch == "main"))] |
+              max_by([.head_branch == $ref, .id]) | .id // empty')
+          if [[ -z "$run" ]]; then
+            if [[ "$COLD" == true ]]; then
+              echo "::error::No history for $STATE. First-seen dates would be lost. Fix: run once with caches enabled."
+              exit 1
+            fi
+            exit 0
+          fi
+          echo "Restoring $STATE from run $run"
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/$run" |
+            jq -e '.path == ".github/workflows/sync.yml" and (.event == "push" or .event == "workflow_dispatch")'
+          for attempt in 1 2; do
+            dest="$RUNNER_TEMP/history-$attempt"
+            gh run download "$run" -n "history-$STATE" -D "$dest" && break
+            sleep 1
+          done
+          mkdir -p apps/sync/.cache
+          tar --zstd -xf "$dest/listings.tar.zst" -C apps/sync/.cache
       - id: sync
         working-directory: apps/sync
         run: time node src/main.ts read ${{ matrix.reader }}
-      - uses: actions/upload-artifact@v7.0.2
+      - name: Upload boards
+        uses: actions/upload-artifact@v7.0.2
         with:
           name: boards-${{ matrix.reader }}
           path: apps/sync/boards-${{ matrix.reader }}.json
@@ -71,25 +111,44 @@ jobs:
         if: always() && steps.sync.outcome != 'skipped'
         with:
           path: apps/sync/.cache
-          key: ${{ steps.previous.outputs.cache-primary-key }}
+          key: *key
+      - &pack
+        name: Pack public listings and icons
+        id: pack
+        if: ${{ !cancelled() && (steps.sync.outcome == 'success' || (env.STATE == 'icons' && steps.sync.outcome == 'failure')) }}
+        working-directory: apps/sync/.cache
+        shell: bash
+        run: |
+          shopt -s nullglob
+          files=(last-read.json postings/*/*.json)
+          case "$STATE" in
+            icons) files=(remembered/favicons.json) ;;
+            boards-other) files+=(yc-links/*.json yc-*.json) ;;
+            boards-workday|boards-wd5) files+=(workday/wd*.json) ;;
+          esac
+          tar -cf - "${files[@]}" | zstd -1 -T2 -q -o "$RUNNER_TEMP/listings.tar.zst"
+      - &history
+        name: Save public listings and icons
+        if: ${{ !cancelled() && steps.pack.outcome == 'success' }}
+        uses: actions/upload-artifact@v7.0.2
+        with:
+          name: history-${{ env.STATE }}
+          path: ${{ runner.temp }}/listings.tar.zst
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 7
+          overwrite: true
 
   deploy:
     runs-on: ubuntu-latest
     timeout-minutes: 60
-    permissions:
-      actions: read
-      contents: read
+    env:
+      STATE: icons
     steps:
       - *checkout
       - *node
       - uses: pnpm/action-setup@v6.1.1
-      - uses: actions/cache@v6.1.0
-        id: packages
-        with:
-          path: *modules
-          key: publisher-${{ runner.os }}-${{ runner.arch }}-${{ hashFiles('pnpm-lock.yaml', 'pnpm-workspace.yaml') }}
-      - if: steps.packages.outputs.cache-hit != 'true'
-        run: pnpm --filter @portfolio/sync... --filter @portfolio/web... install --frozen-lockfile
+      - run: pnpm --filter @portfolio/sync... --filter @portfolio/web... install --frozen-lockfile
       - name: Check the Cloudflare credentials are set
         if: github.ref == 'refs/heads/main'
         env: &cloudflare
@@ -97,15 +156,9 @@ jobs:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           SYNC_DISPATCH_TOKEN: ${{ secrets.SYNC_DISPATCH_TOKEN }}
         run: pnpm --filter @portfolio/web exec alchemy provider check-env --no-input
-      - id: previous
-        uses: actions/cache/restore@v6.1.0
-        with:
-          path: apps/sync/.cache
-          key: icons-${{ github.run_id }}-${{ github.run_attempt }}
-          restore-keys: |
-            icons-
-            sync-
-      - name: Wait for all board readers
+      - *previous
+      - *recover
+      - name: Wait for all board uploads
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -113,7 +166,7 @@ jobs:
             readers=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/jobs" --jq '
               [.jobs[] | select(.name | startswith("Read "))] |
               if any(.conclusion != null and .conclusion != "success") then "failed"
-              elif length > 0 and all(.conclusion == "success") then "ready"
+              elif length > 0 and all(any(.steps[]?; .name == "Upload boards" and .conclusion == "success")) then "ready"
               else "waiting" end')
             case "$readers" in
               ready) break ;;
@@ -133,6 +186,8 @@ jobs:
         working-directory: apps/sync
         run: time node src/main.ts assemble
       - *save
+      - *pack
+      - *history
       - name: Build the snapshot on a branch
         if: ${{ !cancelled() && github.ref != 'refs/heads/main' && hashFiles('apps/web/public/data/*/overview.json') != '' }}
         run: pnpm --filter @portfolio/web build:deploy

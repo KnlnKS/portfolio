@@ -33,7 +33,8 @@ export const searchable = (value: string) =>
     .replaceAll(/[^\p{L}\p{N}]+/gu, " ")
     .trim();
 
-export const oneLine = (value: string) => value.replaceAll(/\s+/gu, " ").trim();
+export const oneLine = (value: string) =>
+  value.replaceAll(/\s{2,}|[^\S ]/gu, " ").trim();
 
 const folded = (value: string) =>
   value

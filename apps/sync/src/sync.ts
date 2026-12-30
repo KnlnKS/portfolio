@@ -53,16 +53,16 @@ export const sync = Effect.fn("sync")(function* sync(options: {
   readonly assemble?: boolean;
 }) {
   const millis = yield* Clock.currentTimeMillis;
-  const { companies, selected } = yield* selection(options.only, options.limit);
-  const { batches, locate } = yield* Effect.all(
+  const { locate, source, uploaded } = yield* Effect.all(
     {
-      batches: options.assemble
-        ? loadBatches
-        : Effect.map(readCompanies(companies), (batch) => [batch]),
       locate: Effect.map(geography, locator),
+      source: selection(options.only, options.limit),
+      uploaded: options.assemble ? loadBatches : Effect.succeed(undefined),
     },
     { concurrency: "unbounded" }
   );
+  const { companies, selected } = source;
+  const batches = uploaded ?? [yield* readCompanies(companies)];
   const read = yield* combine(companies, batches);
   const asked = batches.flatMap((batch) => batch.asked);
   const answered = asked.filter((board) => board.answered).length;
