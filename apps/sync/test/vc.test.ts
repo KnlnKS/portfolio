@@ -17,6 +17,7 @@ import { initializedStatus } from "../src/vc/initialized.ts";
 import { formOf, m12Status } from "../src/vc/m12.ts";
 import { madronaCompanies } from "../src/vc/madrona.ts";
 import { matrix } from "../src/vc/matrix.ts";
+import { menlo } from "../src/vc/menlo.ts";
 import { neaStatus } from "../src/vc/nea.ts";
 import { nextList } from "../src/vc/next.ts";
 import { paradigmCompanies } from "../src/vc/paradigm.ts";
@@ -234,6 +235,37 @@ it.effect(
       });
       expect(rows).toMatchObject([
         { name: "One", status: "acquired", website: "https://one.co" },
+      ]);
+    })
+);
+
+it.effect(
+  "keeps Menlo’s cards and looks up only the extra WordPress companies",
+  () =>
+    Effect.gen(function* profiles() {
+      const api = "https://menlovc.com/wp-json";
+      const link = "https://menlovc.com/portfolio/other/";
+      const rows = yield* portfolioFrom(menlo, {
+        [`${api}/menlovc/v1/portfolio`]: JSON.stringify({
+          data: '<div data-module="card-company"><h3 class="h5">One</h3><a class="portfolio-details-link" href="https://one.co"></a></div>',
+        }),
+        [`${api}/wp/v2/portfolios?per_page=100&page=1&_fields=link,title`]:
+          JSON.stringify([
+            {
+              title: { rendered: "One Inc." },
+              link: "https://menlovc.com/portfolio/one/",
+            },
+            { title: { rendered: "Two &amp; Co" }, link },
+          ]),
+        [link]:
+          '<a class="portfolio-details-text" href="https://two.co"></a><h2>Milestones</h2><ul><li>IPO</li></ul><aside>Acquired</aside>',
+        "https://api.getro.com/api/v2/collections/767/search/companies":
+          getroPage(["Three"]),
+      });
+      expect(rows).toMatchObject([
+        { name: "One", website: "https://one.co" },
+        { name: "Two & Co", website: "https://two.co", status: "public" },
+        { name: "Three" },
       ]);
     })
 );

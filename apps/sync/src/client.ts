@@ -64,6 +64,7 @@ const MILLIS_APART: Readonly<Record<string, Interval>> = {
   "careers.cisco.com": 150,
   "jobs.ashbyhq.com": 20,
   "jobs.dover.com": 350,
+  "menlovc.com": 1200,
   "recruiting.paylocity.com": 300,
   "www.battery.com": 1650,
   "www.careers-page.com": 1000,
