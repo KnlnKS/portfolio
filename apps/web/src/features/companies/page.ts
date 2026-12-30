@@ -20,6 +20,7 @@ import {
   CompaniesRoute,
   goToPage,
   setFilter,
+  sorting,
 } from "../../routes.ts";
 import { Logo, Pager, SortMenu } from "../../ui/controls.ts";
 import { companyCount, counted, titled } from "../../ui/format.ts";
@@ -33,6 +34,7 @@ const TITLES = { inv: "Investor", status: "Status" } as const;
 const SORT_NAMES = {
   jobs: "Most roles first",
   name: "Name, A to Z",
+  relevance: "Name matches first",
   newest: "Newest jobs first",
 } as const;
 
@@ -98,6 +100,7 @@ const CompaniesPageNoDeps = Html.component({
       ),
       status: named(STATUSES, counts?.status),
     };
+    const { fallback, orders } = sorting(COMPANY_SORTS, search);
     const menu = menusFor(h, search, set, live);
     return h.main(
       FilterBand(h, {
@@ -107,7 +110,7 @@ const CompaniesPageNoDeps = Html.component({
           chips: chipsFor(search, choices),
           hint: "Search companies",
           route,
-          title: "Search companies",
+          title: "Search company names and descriptions",
         },
         slots: {
           menus: [
@@ -151,8 +154,8 @@ const CompaniesPageNoDeps = Html.component({
           SortMenu(
             h,
             SORT_NAMES,
-            COMPANY_SORTS,
-            ALL_COMPANIES.sort,
+            orders,
+            fallback,
             search.sort,
             live,
             set("sort")

@@ -40,6 +40,7 @@ export const listing = (
     fn: {},
     investors: {},
     level: {},
+    only: { saved: 0, hidden: 0 },
     pay: {},
     places: {},
     status: {},

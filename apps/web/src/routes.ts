@@ -52,6 +52,16 @@ export const list = (value: string | undefined) =>
 export const among = <A extends string>(values: readonly A[], value?: string) =>
   values.filter((known) => list(value).includes(known));
 
+export const sorting = <A extends string>(
+  choices: readonly ["relevance", A, ...A[]],
+  { q, sort }: ListRoute["search"]
+) => {
+  const words = q?.trim();
+  const orders = words ? choices : choices.slice(1);
+  const fallback = words ? choices[0] : choices[1];
+  return { fallback, orders, sort: among(orders, sort)[0] ?? fallback };
+};
+
 export const toggled = (keys: readonly string[], key: string) =>
   keys.includes(key) ? keys.filter((value) => value !== key) : [...keys, key];
 

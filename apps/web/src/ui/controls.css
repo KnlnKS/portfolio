@@ -80,7 +80,7 @@
   gap: clamp(20px, 2.2vw, var(--space-5));
   align-items: center;
   height: calc(1.8em + 2 * var(--outline-room));
-  margin: calc(var(--space-4) - var(--outline-room))
+  margin: calc(var(--space-3) - var(--outline-room))
     calc(-1 * var(--outline-room)) 0;
   padding: var(--outline-room);
   overflow-x: auto;
@@ -208,6 +208,9 @@
 }
 
 .settings .icon-button {
+  gap: var(--space-1);
+  align-items: center;
+  white-space: nowrap;
   padding: var(--pad);
   border-radius: 999px;
   transition:
@@ -217,6 +220,35 @@
     transform 160ms var(--ease-out);
 }
 
+.settings .icon-button span {
+  font-size: var(--text-s);
+  font-variant-numeric: tabular-nums;
+}
+
+@container (width < 44rem) {
+  .settings > .icon-button span {
+    display: none;
+  }
+}
+
+@container (width < 34rem) {
+  .settings .menu:not(:only-child) .icon-button span {
+    display: none;
+  }
+}
+
+@container (width < 21rem) {
+  .settings .icon-button span {
+    display: none;
+  }
+}
+
+@container (width >= 44rem) {
+  .settings .icon-button[aria-label]::after {
+    display: none;
+  }
+}
+
 .settings .on > .icon-button,
 .settings .icon-button[aria-pressed="true"] {
   background: var(--blue);
@@ -224,7 +256,7 @@
 }
 
 .settings [aria-disabled="true"] {
-  opacity: 0.4;
+  opacity: 0.65;
   cursor: default;
 }
 

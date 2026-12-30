@@ -61,7 +61,7 @@ export const encodeDirectory = (
   );
   return encodeTable({ investors } satisfies typeof DirectoryMeta.Type, {
     ...investorColumns(investors, rows),
-    description: rows.map((row) => rowText(row.description)),
+    description: rows.map((row) => foldable(row.description)),
     domain: rows.map((row) => row.domain),
     jobs: Uint32Array.from(rows, (row) => row.jobs),
     logo: Uint32Array.from(rows, (row) => Number(row.logo)),
@@ -75,6 +75,7 @@ export const encodeDirectory = (
 export const decodeDirectory = (buffer: ArrayBuffer) => {
   const table = decodeTable(buffer, DirectoryMeta);
   const name = strings(table, "name");
+  const description = strings(table, "description");
   const newestHour = numbers(table, "newestHour");
   const inOrder = (compare: (a: number, b: number) => number) =>
     lazy(() =>
@@ -83,7 +84,8 @@ export const decodeDirectory = (buffer: ArrayBuffer) => {
   return {
     backers: listsFrom(table, "investors"),
     count: name.count,
-    description: strings(table, "description"),
+    description,
+    descriptionFolded: foldedRows(description),
     domain: strings(table, "domain"),
     jobs: numbers(table, "jobs"),
     logo: numbers(table, "logo"),
@@ -104,7 +106,7 @@ export const decodeDirectory = (buffer: ArrayBuffer) => {
 type Directory = ReturnType<typeof decodeDirectory>;
 
 const rowAt = (directory: Directory, at: number): CompanyRow => ({
-  description: stringAt(directory.description, at),
+  description: rowText(stringAt(directory.description, at)),
   domain: stringAt(directory.domain, at),
   investors: investorsOf(directory.meta.investors, directory.backers, at),
   jobs: directory.jobs[at] ?? 0,
@@ -118,7 +120,12 @@ export const searchCompanies = (
   directory: Directory,
   query: CompanyQuery
 ): CompanyList => {
-  const words = markWords(query.q, { names: directory.nameFolded() });
+  const words = query.q
+    ? markWords(query.q, {
+        names: directory.nameFolded(),
+        descriptions: directory.descriptionFolded(),
+      })
+    : [];
   const { backers, count, meta, orders } = directory;
   const facets = {
     investors: backedBy(
@@ -130,27 +137,37 @@ export const searchCompanies = (
     status: oneOf(directory.status, STATUSES, query.status),
   };
   const found = new Uint8Array(count);
-  let total = 0;
   sift(
     count,
-    (at) => words.every(({ names }) => names[at] !== 0),
+    (at) =>
+      words.every(
+        ({ names, descriptions }) => names[at] !== 0 || descriptions[at] !== 0
+      ),
     Object.values(facets),
     (at) => {
       found[at] = 1;
-      total += 1;
       tally(facets.investors, at);
       tally(facets.status, at);
     }
   );
+  const order = orders[query.sort === "relevance" ? "jobs" : query.sort]();
+  const matches: number[] = [];
+  const secondary: number[] = [];
+  for (const at of order) {
+    if (found[at]) {
+      const byDescription =
+        query.sort === "relevance" &&
+        words.some(({ names }) => names[at] === 0);
+      (byDescription ? secondary : matches).push(at);
+    }
+  }
+  const ordered = secondary.length > 0 ? [...matches, ...secondary] : matches;
   const first = Math.max(0, query.page - 1) * PAGE_SIZE;
   return {
     counts: countsIn(facets),
-    rows: Array.from(
-      orders[query.sort]()
-        .filter((at) => found[at] === 1)
-        .subarray(first, first + PAGE_SIZE),
-      (at) => rowAt(directory, at)
-    ),
-    total,
+    rows: ordered
+      .slice(first, first + PAGE_SIZE)
+      .map((at) => rowAt(directory, at)),
+    total: ordered.length,
   };
 };

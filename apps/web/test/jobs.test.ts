@@ -105,7 +105,7 @@ describe("JobsPage", () => {
     () =>
       Effect.gen(function* starred() {
         const scene = yield* opened(false);
-        const none = HtmlLocator.role("button", { name: "No saved jobs yet" });
+        const none = HtmlLocator.role("button", { name: "Saved (0)" });
         scene
           .expect(none)
           .toBeDisabled(false)
@@ -114,9 +114,16 @@ describe("JobsPage", () => {
           .props((props) => ({
             ...props,
             live: true,
-            prefs: { hidden: [], saved: [KEY] },
+            prefs: { hidden: ["gone-hidden"], saved: [KEY, "gone-saved"] },
           }))
-          .click(HtmlLocator.role("button", { name: "Toggle saved jobs" }))
+          .loaded("jobs", {
+            ...found,
+            counts: { ...found.counts, only: { saved: 1, hidden: 0 } },
+            without: [],
+          })
+          .click(HtmlLocator.role("button", { name: "Hidden (0)" }))
+          .expectIgnored()
+          .click(HtmlLocator.role("button", { name: "Saved (1)" }))
           .resolve(Router.PatchSearch, "navigated");
       })
   );
@@ -149,12 +156,12 @@ describe("JobsPage", () => {
               : PageEvent.ToggledHidden({ key: KEY })
           )
           .props((props) => ({ ...props, prefs: browsing.prefs }));
-        expect(asked()).toMatchObject({ only: [KEY] });
+        expect(asked()).toMatchObject({ only, held: [KEY], [only]: [] });
         scene
           .expect(HtmlLocator.role("button", { name: saved ? "Save" : "Hide" }))
           .toExist();
         scene.props((props) => ({ ...props, visit: 1 })).keepPending("jobs");
-        expect(asked()).toMatchObject({ only: [] });
+        expect(asked()).toMatchObject({ only, held: [] });
       })
   );
 
@@ -176,9 +183,9 @@ describe("JobsPage", () => {
             prefs: { hidden: [KEY], saved: [] },
           }));
         scene.expect(HtmlLocator.role("button", { name: "Undo" })).toExist();
-        expect(hidden()).toMatchObject([{ hide: [] }]);
+        expect(hidden()).toMatchObject([{ held: [KEY], hidden: [KEY] }]);
         scene.props((props) => ({ ...props, visit: 1 })).keepPending("jobs");
-        expect(hidden()).toMatchObject([{ hide: [KEY] }]);
+        expect(hidden()).toMatchObject([{ held: [], hidden: [KEY] }]);
       })
   );
 });

@@ -192,10 +192,14 @@ export const decodePlaces = (
 
 type Places = ReturnType<typeof decodePlaces>;
 
-export const labelsOf = (places: Places, set: number) =>
-  Array.from(membersOf(places.sets, set), (place) =>
-    stringAt(places.label, place)
-  );
+export const labelsOf = (places: Places, set: number, picked?: Uint8Array) => {
+  const members = membersOf(places.sets, set);
+  const ordered =
+    picked && members.length > 1
+      ? members.toSorted((a, b) => (picked[b] ?? 0) - (picked[a] ?? 0))
+      : members;
+  return Array.from(ordered, (place) => stringAt(places.label, place));
+};
 
 export const locationOf = (labels: readonly string[]) => {
   const more = labels.length - SHOWN_PLACES;
@@ -205,7 +209,7 @@ export const locationOf = (labels: readonly string[]) => {
   ].join(" · ");
 };
 
-const setsIn = (places: Places, slugs: readonly string[]) => {
+const pickedPlaces = (places: Places, slugs: readonly string[]) => {
   const wanted = new Set(slugs);
   const picked = Uint8Array.from(places.menuRows(), (row) =>
     Number(wanted.has(places.menu[row]?.slug ?? ""))
@@ -216,17 +220,22 @@ const setsIn = (places: Places, slugs: readonly string[]) => {
       picked[at] = 1;
     }
   }
-  return holding(places.sets, markDescendants(places.parent, picked));
+  return markDescendants(places.parent, picked);
 };
 
 export const placedIn = (
   location: Numbers,
   places: Places,
   slugs: readonly string[]
-) =>
-  inLists(
-    location,
-    places.reached(),
-    places.menu,
-    slugs.length > 0 ? setsIn(places, slugs) : undefined
-  );
+) => {
+  const picked = slugs.length > 0 ? pickedPlaces(places, slugs) : undefined;
+  return {
+    ...inLists(
+      location,
+      places.reached(),
+      places.menu,
+      picked && holding(places.sets, picked)
+    ),
+    picked,
+  };
+};

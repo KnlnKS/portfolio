@@ -30,7 +30,12 @@ import {
 
 const Company = Schema.Struct({
   backers: upTo(3, InvestorSlug),
-  description: Schema.Literals(["", "Spend management", "Issue tracking"]),
+  description: Schema.Literals([
+    "",
+    "Spend management",
+    "Data tracking",
+    "Ramp analytics",
+  ]),
   jobs: Schema.Literals([1, 1, 3, 12, 40]),
   logo: Schema.Boolean,
   newestHour: Schema.Literals([0, 0, 7, 9]),
@@ -44,8 +49,6 @@ const Company = Schema.Struct({
 const Filters = Schema.Struct({
   investors: oneTo(2, InvestorSlug),
   page: between(1, 3),
-  q: Schema.Literals(["ramp", "LABS ai", "data  linear", "zzz"]),
-  sort: CompanySort,
   status: oneTo(2, CompanyStatus),
 });
 
@@ -66,20 +69,38 @@ const matches = (company: CompanyRow, query: CompanyQuery) => {
     (query.status.length === 0 || query.status.includes(company.status)) &&
     (known.length === 0 ||
       known.some((slug) => company.investors.includes(slug))) &&
-    wordsOf(query.q).every((word) => startsAWord(company.name, word))
+    wordsOf(query.q).every(
+      (word) =>
+        startsAWord(company.name, word) ||
+        startsAWord(company.description, word)
+    )
   );
 };
 
 describe("searchCompanies", () => {
   it.prop(
-    "answers any query as a plain filter would, most-hiring, newest-hiring or alphabetical first, counting what each menu choice would leave",
+    "matches words across names and descriptions, ranking names first unless sorted explicitly and counting each filter",
     {
       companies: upTo(130, Company),
       filters: Filters,
+      q: Schema.Literals([
+        "",
+        "ramp",
+        "LABS ai",
+        "data  linear",
+        "spend",
+        "zzz",
+      ]),
+      sort: CompanySort,
       used: upTo(3, Schema.Literals(Struct.keys(Filters.fields))),
     },
-    ({ companies, filters, used }) => {
-      const query = { ...ALL_COMPANIES, ...Struct.pick(filters, used) };
+    ({ companies, filters, q, sort, used }) => {
+      const query = {
+        ...ALL_COMPANIES,
+        q,
+        sort,
+        ...Struct.pick(filters, used),
+      };
       const rows = companies.map(listed);
       const directory = decodeDirectory(
         encodeDirectory(investors, rows).buffer
@@ -87,7 +108,12 @@ describe("searchCompanies", () => {
       const byJobs = rows.toSorted(
         (a, b) => b.jobs - a.jobs || byName(a.name, b.name)
       );
+      const inName = (company: CompanyRow) =>
+        wordsOf(query.q).every((word) => startsAWord(company.name, word));
       const ordered = {
+        relevance: byJobs.toSorted(
+          (a, b) => Number(inName(b)) - Number(inName(a))
+        ),
         jobs: byJobs,
         name: byJobs.toSorted((a, b) => byName(a.name, b.name)),
         newest: byJobs.toSorted((a, b) => b.newestHour - a.newestHour),
@@ -115,7 +141,7 @@ describe("searchCompanies", () => {
     },
     { arbitrary: { runs: 300, size: 130 } }
   );
-  it("lists a long description up to its last whole word within 200 characters, which is more than a row shows", () => {
+  it("finds a word beyond the 200-character excerpt shown in the list", () => {
     const row = listed(
       {
         backers: [],
@@ -130,11 +156,12 @@ describe("searchCompanies", () => {
     );
     const directory = decodeDirectory(
       encodeDirectory(investors, [
-        { ...row, description: "Ramps ".repeat(40).trim() },
+        { ...row, description: `${"Ramps ".repeat(40)}Aerospace` },
       ]).buffer
     );
-    expect(searchCompanies(directory, ALL_COMPANIES).rows[0]?.description).toBe(
-      "Ramps ".repeat(33).trim()
-    );
+    expect(
+      searchCompanies(directory, { ...ALL_COMPANIES, q: "aerospace" }).rows[0]
+        ?.description
+    ).toBe("Ramps ".repeat(33).trim());
   });
 });

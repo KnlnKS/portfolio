@@ -21,10 +21,19 @@ import {
   Workplace,
 } from "./domain.ts";
 import type { CompanyRef, JobGroups, JobRow } from "./domain.ts";
-import { atLeast, countsIn, oneOf, sift, tally, through } from "./facet.ts";
+import {
+  atLeast,
+  countsIn,
+  oneOf,
+  passes,
+  sift,
+  tally,
+  through,
+} from "./facet.ts";
+import type { Facet } from "./facet.ts";
 import { hash32, jobKey, companyOfKey } from "./ids.ts";
 import { backedBy, investorColumns, investorsOf } from "./investors.ts";
-import { listsFrom } from "./lists.ts";
+import { listsFrom, startsOf } from "./lists.ts";
 import {
   decodePlaces,
   encodePlaces,
@@ -58,15 +67,19 @@ import {
 } from "./text.ts";
 import { Choice } from "./tree.ts";
 
+export const PREF_LISTS = ["saved", "hidden"] as const;
+
 export const JobQuery = Schema.Struct({
   company: Schema.String,
   days: Schema.Literals([0, ...POSTED_DAYS]),
   fn: Schema.Array(JobFunction),
-  hide: Schema.Array(Schema.String),
+  held: Schema.Array(Schema.String),
+  hidden: Schema.Array(Schema.String),
   investors: Schema.Array(Schema.String),
   level: Schema.Array(Level),
   minSalary: Schema.Literals([0, ...PAY_FLOORS]),
-  only: Schema.NullOr(Schema.Array(Schema.String)),
+  only: Schema.NullOr(Schema.Literals(PREF_LISTS)),
+  saved: Schema.Array(Schema.String),
   page: Schema.Int,
   places: Schema.Array(Schema.String),
   q: Schema.String,
@@ -81,11 +94,13 @@ export const ALL_JOBS: JobQuery = {
   company: "",
   days: 0,
   fn: [],
-  hide: [],
+  held: [],
+  hidden: [],
   investors: [],
   level: [],
   minSalary: 0,
   only: null,
+  saved: [],
   page: 1,
   places: [],
   q: "",
@@ -189,16 +204,16 @@ export const encodeJobIndex = (input: {
 const byCompany = (companyJobs: Numbers, postedGap: Numbers) => {
   const company = new Uint32Array(postedGap.length);
   const posted = Uint32Array.from(postedGap);
-  let first = 0;
+  const start = startsOf(companyJobs);
   for (const [owner, jobs] of companyJobs.entries()) {
+    const first = start[owner] ?? 0;
     const end = first + jobs;
     company.fill(owner, first, end);
     for (let at = first + 1; at < end; at += 1) {
       posted[at] = (posted[at - 1] ?? 0) - (posted[at] ?? 0);
     }
-    first = end;
   }
-  return { company, posted };
+  return { company, posted, start };
 };
 
 const postedWithin = (posted: Uint32Array, hour: number) => {
@@ -223,7 +238,7 @@ export const decodeJobIndex = (buffer: ArrayBuffer) => {
   const minima = numbers(table, "salaryMinimum");
   const minimum = (at: number) => minima[salary[at] ?? 0] ?? 0;
 
-  const { company, posted } = byCompany(
+  const { company, posted, start } = byCompany(
     numbers(table, "companyJobs"),
     numbers(table, "postedGap")
   );
@@ -231,6 +246,8 @@ export const decodeJobIndex = (buffer: ArrayBuffer) => {
   return {
     company,
     companyDomain: strings(table, "companyDomain"),
+    start,
+    rowsByKey: new Map<string, Map<string, number[]>>(),
     companyIndex: lazy(
       () =>
         new Map(
@@ -285,14 +302,24 @@ const companyAt = (index: JobIndex, at: number): CompanyRef => ({
   slug: stringAt(index.companySlug, at),
 });
 
-const namedAt = (index: JobIndex, at: number, companySlug: string) => {
+const namedAt = (
+  index: JobIndex,
+  at: number,
+  companySlug: string,
+  picked?: Uint8Array
+) => {
   const title = stringAt(index.title, at);
-  const places = labelsOf(index.places, index.location[at] ?? 0);
+  const places = labelsOf(index.places, index.location[at] ?? 0, picked);
   return { key: keyOf(companySlug, title, places), places, title };
 };
 
-const rowAt = (index: JobIndex, at: number, companySlug: string): JobRow => {
-  const { key, places, title } = namedAt(index, at, companySlug);
+const rowAt = (
+  index: JobIndex,
+  at: number,
+  companySlug: string,
+  picked?: Uint8Array
+): JobRow => {
+  const { key, places, title } = namedAt(index, at, companySlug, picked);
   return {
     key,
     location: locationOf(places),
@@ -329,15 +356,29 @@ const facetsOf = (index: JobIndex, query: JobQuery, hour: number) => ({
   },
 });
 
-const keyedIn = (index: JobIndex, keys: readonly string[]): Check => {
-  const wanted = new Set(keys);
-  const slugs = new Map(
-    keys.map(companyOfKey).map((slug) => [index.companyIndex().get(slug), slug])
-  );
-  return (at, owner) => {
-    const slug = slugs.get(owner);
-    return slug !== undefined && wanted.has(namedAt(index, at, slug).key);
-  };
+const rowsFor = (index: JobIndex, keys: readonly string[]) => {
+  const rows = new Set<number>();
+  for (const key of keys) {
+    const slug = companyOfKey(key);
+    const owner = index.companyIndex().get(slug);
+    if (owner === undefined) {
+      continue;
+    }
+    let lookup = index.rowsByKey.get(slug);
+    if (!lookup) {
+      const start = index.start[owner] ?? 0;
+      const length = (index.start[owner + 1] ?? start) - start;
+      lookup = Map.groupBy(
+        Array.from({ length }, (_, offset) => start + offset),
+        (at) => namedAt(index, at, slug).key
+      );
+      index.rowsByKey.set(slug, lookup);
+    }
+    for (const at of lookup.get(key) ?? []) {
+      rows.add(at);
+    }
+  }
+  return rows;
 };
 
 const wordsIn = (index: JobIndex, query: JobQuery) =>
@@ -357,13 +398,6 @@ const checksFor = (index: JobIndex, query: JobQuery, words: Words): Check[] => {
   if (query.company) {
     const company = index.companyIndex().get(query.company);
     checks.push((_, owner) => owner === company);
-  }
-  if (query.only) {
-    checks.push(keyedIn(index, query.only));
-  }
-  if (query.hide.length > 0) {
-    const hidden = keyedIn(index, query.hide);
-    checks.push((at, owner) => !hidden(at, owner));
   }
   return checks;
 };
@@ -397,8 +431,41 @@ const scoreFor = (
   };
 };
 
+const filterLists = (
+  index: JobIndex,
+  query: JobQuery,
+  checks: readonly Check[],
+  facets: readonly Facet[]
+) => {
+  const matches = (at: number) =>
+    checks.every((check) => check(at, index.company[at] ?? 0));
+  const saved = rowsFor(index, query.saved);
+  const hidden = rowsFor(index, query.hidden);
+  const held = rowsFor(index, query.held);
+  const selected = query.only ? { saved, hidden }[query.only] : undefined;
+  const included = (at: number) =>
+    held.has(at) || (selected ? selected.has(at) : !hidden.has(at));
+  const count = (rows: Set<number>) => {
+    let total = 0;
+    for (const at of rows) {
+      if (matches(at) && facets.every((facet) => passes(facet, at))) {
+        total += 1;
+      }
+    }
+    return total;
+  };
+  return {
+    keeps:
+      selected || hidden.size > 0
+        ? (at: number) => matches(at) && included(at)
+        : matches,
+    only: { saved: count(saved), hidden: count(hidden) },
+  };
+};
+
 const matched = (
   index: JobIndex,
+  query: JobQuery,
   checks: readonly Check[],
   { ofCompanies, ofJobs }: ReturnType<typeof facetsOf>
 ) => {
@@ -408,31 +475,34 @@ const matched = (
   const hits = new Uint32Array(index.count);
   const newest = new Uint32Array(index.companySlug.count);
   const totals = new Uint32Array(index.companySlug.count);
+  const facets = [...perJob, ...perCompany];
+  const { keeps, only } = filterLists(index, query, checks, facets);
   let found = 0;
-  sift(
-    index.count,
-    (at) => checks.every((check) => check(at, index.company[at] ?? 0)),
-    [...perJob, ...perCompany],
-    (at) => {
-      const owner = index.company[at] ?? 0;
-      hits[found] = at;
-      found += 1;
-      if (totals[owner] === 0) {
-        hiring.push(owner);
-        newest[owner] = at;
-      }
-      totals[owner] = (totals[owner] ?? 0) + 1;
-      for (const facet of perJob) {
-        tally(facet, at);
-      }
+  sift(index.count, keeps, facets, (at) => {
+    const owner = index.company[at] ?? 0;
+    hits[found] = at;
+    found += 1;
+    if (totals[owner] === 0) {
+      hiring.push(owner);
+      newest[owner] = at;
     }
-  );
+    totals[owner] = (totals[owner] ?? 0) + 1;
+    for (const facet of perJob) {
+      tally(facet, at);
+    }
+  });
   for (const { counts } of perCompany) {
     for (const [owner, total] of totals.entries()) {
       counts[owner] = (counts[owner] ?? 0) + total;
     }
   }
-  return { hiring, hits: hits.subarray(0, found), newest, totals };
+  return {
+    hiring,
+    hits: hits.subarray(0, found),
+    newest,
+    totals,
+    only,
+  };
 };
 
 const newestFirst =
@@ -468,14 +538,15 @@ const grouped = (
   index: JobIndex,
   slug: string,
   matches: readonly number[],
-  limit: number
+  limit: number,
+  picked?: Uint8Array
 ) => {
   const titles = Map.groupBy(matches, (at) => stringAt(index.title, at));
   return {
     rows: [...titles.values()]
       .filter(Arr.isArrayNonEmpty)
       .slice(0, limit)
-      .map(Arr.map((at) => rowAt(index, at, slug))),
+      .map(Arr.map((at) => rowAt(index, at, slug, picked))),
     total: titles.size,
   };
 };
@@ -500,8 +571,9 @@ export const searchJobs = (
 ): JobGroups => {
   const words = wordsIn(index, query);
   const facets = facetsOf(index, query, hour);
-  const { hiring, hits, newest, totals } = matched(
+  const { hiring, hits, newest, totals, only } = matched(
     index,
+    query,
     checksFor(index, query, words),
     facets
   );
@@ -526,7 +598,7 @@ export const searchJobs = (
 
   return {
     companies: hiring.length,
-    counts: countsIn({ ...facets.ofCompanies, ...facets.ofJobs }),
+    counts: { ...countsIn({ ...facets.ofCompanies, ...facets.ofJobs }), only },
     groups: page.map((owner, place) => {
       const company = companyAt(index, owner);
       const { slug } = company;
@@ -535,7 +607,13 @@ export const searchJobs = (
         shown.get(slug) ?? (slug === query.company ? PAGE_SIZE : GROUP_ROWS);
       return {
         company,
-        ...grouped(index, slug, order ? own.toSorted(order.rows) : own, limit),
+        ...grouped(
+          index,
+          slug,
+          order ? own.toSorted(order.rows) : own,
+          limit,
+          facets.ofJobs.places.picked
+        ),
       };
     }),
     jobs: hits.length,

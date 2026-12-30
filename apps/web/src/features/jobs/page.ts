@@ -6,12 +6,13 @@ import {
   PAGE_SIZE,
   PAY_FLOORS,
   POSTED_DAYS,
+  SORTS,
   STATUSES,
   WORKPLACES,
   linked,
 } from "@portfolio/core/domain";
 import type { JobGroups } from "@portfolio/core/domain";
-import { ALL_JOBS } from "@portfolio/core/jobs";
+import { ALL_JOBS, PREF_LISTS } from "@portfolio/core/jobs";
 import type { Overview } from "@portfolio/core/jobs";
 import { JOB_INDEX } from "@portfolio/core/snapshot";
 import { Layer, Option, Schema, Struct } from "effect";
@@ -32,6 +33,7 @@ import {
   goToPage,
   list,
   setFilter,
+  sorting,
 } from "../../routes.ts";
 import {
   IconToggle,
@@ -41,8 +43,7 @@ import {
   TextButton,
   focus,
 } from "../../ui/controls.ts";
-import type { IconName } from "../../ui/controls.ts";
-import { companyCount, count, counted } from "../../ui/format.ts";
+import { companyCount, count, counted, titled } from "../../ui/format.ts";
 import { CompanyGroup, JobRows, JobTitle, JobUndo } from "../../ui/lists.ts";
 import {
   chipsFor,
@@ -53,7 +54,7 @@ import {
   pickedIn,
 } from "../../ui/menu.ts";
 import { FilterBand, Results } from "../../ui/page.ts";
-import { PREF_LISTS, SearchJobs, sorting, toJobQuery } from "./query.ts";
+import { SearchJobs, toJobQuery } from "./query.ts";
 
 const PAY = [
   { name: "Any salary", slug: "" },
@@ -271,10 +272,8 @@ const JobsPageNoDeps = Html.component({
       h.queries.overview,
       (loaded) => loaded.investors
     );
-    const choices = choicesOf(
-      h.queries.overview,
-      AsyncResult.isSuccess(jobs) ? jobs.value.counts : undefined
-    );
+    const counts = AsyncResult.isSuccess(jobs) ? jobs.value.counts : undefined;
+    const choices = choicesOf(h.queries.overview, counts);
     const linkOf = (slug: string) => (key: string) =>
       Option.match(h.queries.links.get({ slug }), {
         onNone: () => null,
@@ -285,17 +284,24 @@ const JobsPageNoDeps = Html.component({
               AppRoute.Company.href({ params: { slug } })),
       });
     const menu = menusFor(h, search, set, live);
-    const { fallback, orders } = sorting(search);
-    const only = (pick: keyof Prefs, icon: IconName, ...kinds: string[]) => {
+    const { fallback, orders } = sorting(SORTS, search);
+    const only = (pick: keyof Prefs) => {
       const on = search.only === pick;
-      const none = prefs[pick].length === 0 && !on;
+      const total = counts?.only[pick];
+      const none =
+        !on && (prefs[pick].length === 0 || (!jobs.waiting && total === 0));
+      const icons = { saved: "star", hidden: on ? "hide" : "eye" } as const;
+      const label =
+        total === undefined
+          ? titled(pick)
+          : `${titled(pick)} (${count(total)})`;
       return IconToggle(
         h,
-        none ? `No ${pick} jobs yet` : `Toggle ${pick} jobs`,
-        on && pick === "hidden" ? "hide" : icon,
+        label,
+        icons[pick],
         on,
         none ? undefined : set("only")({ value: on ? "" : pick }),
-        ...kinds
+        true
       ).attr("aria-disabled", `${none}`);
     };
 
@@ -404,8 +410,7 @@ const JobsPageNoDeps = Html.component({
           ),
         ],
         settings: [
-          only("saved", "star", "save"),
-          only("hidden", "eye"),
+          ...PREF_LISTS.map(only),
           SortMenu(
             h,
             SORT_NAMES,

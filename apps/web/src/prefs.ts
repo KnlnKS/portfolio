@@ -1,12 +1,10 @@
-import { Effect, Schema } from "effect";
+import { JobQuery, PREF_LISTS } from "@portfolio/core/jobs";
+import { Effect, Schema, Struct } from "effect";
 import { Command } from "effect/ui";
 
 const KEY = "portfolio:prefs";
 
-export const Prefs = Schema.Struct({
-  hidden: Schema.Array(Schema.String),
-  saved: Schema.Array(Schema.String),
-});
+export const Prefs = Schema.Struct(Struct.pick(JobQuery.fields, PREF_LISTS));
 export type Prefs = typeof Prefs.Type;
 
 export const NO_PREFS: Prefs = { hidden: [], saved: [] };

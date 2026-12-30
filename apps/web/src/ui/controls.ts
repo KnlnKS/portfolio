@@ -44,7 +44,7 @@ const ICONS = {
   x: X,
 } satisfies Record<string, IconNode>;
 
-export type IconName = keyof typeof ICONS;
+type IconName = keyof typeof ICONS;
 
 export const IconSprite = <M>(h: Html.H<M>) =>
   h.svg
@@ -70,17 +70,17 @@ export const IconToggle = <M>(
   icon: IconName,
   pressed: boolean,
   message: M | undefined,
-  ...kinds: readonly string[]
+  showLabel = false
 ) =>
   h.button
-    .class("icon-button", ...kinds)
+    .class("icon-button", icon === "star" && "save")
     .attrs({
       "aria-label": label,
       "aria-pressed": `${pressed}`,
       type: "button",
     })
     .on("click", () => message)
-    .children(Icon(h, icon));
+    .children(Icon(h, icon), showLabel && h.span(label));
 
 export const Logo = <M>(
   h: Html.H<M>,
@@ -134,7 +134,7 @@ export const TextButton = <M>(
     .children(text);
 
 export const SaveButton = <M>(h: Html.H<M>, saved: boolean, message: M) =>
-  IconToggle(h, saved ? "Unsave" : "Save", "star", saved, message, "save");
+  IconToggle(h, saved ? "Unsave" : "Save", "star", saved, message);
 
 type Button<M> = ReturnType<Html.H<M>["button"]["class"]>;
 
@@ -236,7 +236,7 @@ export const SortMenu = <M, A extends string>(
       h.button
         .class("icon-button")
         .attr("aria-label", `Sort: ${picked}`)
-        .children(Icon(h, "sort"))
+        .children(Icon(h, "sort"), h.span(picked))
   );
 
 export const Pager = <M>(

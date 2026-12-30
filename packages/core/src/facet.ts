@@ -5,7 +5,7 @@ import { membersOf } from "./lists.ts";
 import type { Lists } from "./lists.ts";
 import type { Numbers } from "./table.ts";
 
-interface Facet {
+export interface Facet {
   readonly codes: ArrayLike<number>;
   readonly counts: Uint32Array;
   readonly named: (counts: Uint32Array) => Counts;
@@ -109,6 +109,9 @@ export const countsIn = <Name extends string>(
   facets: Readonly<Record<Name, Facet>>
 ) => Record.map(facets, ({ counts, named }) => named(counts));
 
+export const passes = ({ passing, codes }: Facet, at: number) =>
+  passing === undefined || passing[codes[at] ?? 0] === 1;
+
 export const sift = (
   count: number,
   keeps: (at: number) => boolean,
@@ -121,7 +124,7 @@ export const sift = (
       let missed: Facet | undefined;
       let misses = 0;
       for (const facet of narrowing) {
-        if (facet.passing?.[facet.codes[at] ?? 0] !== 1) {
+        if (!passes(facet, at)) {
           missed = facet;
           misses += 1;
         }

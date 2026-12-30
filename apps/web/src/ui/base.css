@@ -164,7 +164,7 @@ input {
   gap: var(--space-1) var(--space-5);
   align-items: baseline;
   margin-bottom: calc(-1 * var(--seam));
-  padding-block: clamp(var(--space-3), 2.3vw, var(--space-5)) var(--seam);
+  padding-block: clamp(var(--space-2), 2vw, var(--space-4)) var(--seam);
 }
 
 .brand {
@@ -200,7 +200,12 @@ main {
 
 .band {
   view-transition-name: band;
-  padding-block: var(--space-7) clamp(var(--space-4), 3vw, var(--space-6));
+  padding-block: clamp(var(--space-5), 4vw, var(--space-6)) var(--space-4);
+}
+
+.band[role="search"] {
+  padding-block: clamp(var(--space-3), 2.5vw, var(--space-5))
+    clamp(var(--space-2), 1.75vw, var(--space-4));
 }
 
 .band[aria-busy="true"] {
@@ -254,6 +259,7 @@ main {
 }
 
 .summary {
+  container-type: inline-size;
   display: flex;
   gap: var(--space-1);
   align-items: center;

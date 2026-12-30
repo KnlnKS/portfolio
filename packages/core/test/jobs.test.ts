@@ -127,11 +127,13 @@ const Filters = Schema.Struct({
   company: Schema.Literals(["ramp", "linear", "acme-co", "nobody"]),
   days: Schema.Literals(POSTED_DAYS),
   fn: oneTo(2, JobFunction),
-  hide: oneTo(40, between(0, 129)),
+  held: oneTo(4, between(0, 129)),
+  hidden: oneTo(40, between(0, 129)),
   investors: oneTo(2, InvestorSlug),
   level: oneTo(2, Level),
   minSalary: Schema.Literals(PAY_FLOORS),
-  only: upTo(40, between(0, 129)),
+  only: Schema.Literals(["saved", "hidden"]),
+  saved: upTo(40, between(0, 129)),
   page: between(1, 3),
   places: oneTo(
     2,
@@ -193,12 +195,8 @@ const NAMED_DEPTHS = [0, 1, 3];
 
 const slugOf = (label = "") => label.toLowerCase().replaceAll(/[^a-z]+/gu, "-");
 
-const located = (
-  { places }: Listed,
-  picked: readonly string[],
-  menu: readonly string[]
-) =>
-  places.some((path) => {
+const located =
+  (picked: readonly string[], menu: readonly string[]) => (path: Place) => {
     const more = `${slugOf(path[1])}.more`;
     return (
       NAMED_DEPTHS.some((depth) => picked.includes(slugOf(path[depth]))) ||
@@ -207,7 +205,7 @@ const located = (
         menu.includes(more) &&
         !menu.includes(slugOf(path[3])))
     );
-  });
+  };
 
 const postedWithin = (
   { postedAtMillis }: Listed,
@@ -239,30 +237,37 @@ const matches = (
       known.some((slug) => company.investors.includes(slug)),
     among(query.status, company.status),
     reaches(job, query.minSalary),
-    query.places.length === 0 || located(job, query.places, menu),
-    query.only === null || query.only.includes(key),
-    !query.hide.includes(key),
+    query.places.length === 0 || job.places.some(located(query.places, menu)),
+    query.held.includes(key) ||
+      (query.only
+        ? query[query.only].includes(key)
+        : !query.hidden.includes(key)),
     wordsOf(query.q).every((word) =>
       [job.title, company.name].some((text) => startsAWord(text, word))
     ),
   ].every(Boolean);
 };
 
-const locationOf = ({ places }: Listed) =>
+const locationOf = (places: readonly Place[]) =>
   [
     ...places.slice(0, 3).map((path) => path.at(-1)),
     ...(places.length > 3 ? [`+${places.length - 3}`] : []),
   ].join(" · ");
 
-const rowOf = (job: Listed): JobRow => ({
-  key: keyed(job),
-  location: locationOf(job),
-  posted: job.postedAtMillis === null ? null : epochHour(job.postedAtMillis),
-  salary: formatSalary(job.salary),
-  title: job.title,
-  url: null,
-  workplace: job.workplace,
-});
+const rowOf =
+  (matchesPlace: (path: Place) => boolean) =>
+  (job: Listed): JobRow => ({
+    key: keyed(job),
+    location: locationOf([
+      ...job.places.filter(matchesPlace),
+      ...job.places.filter((place) => !matchesPlace(place)),
+    ]),
+    posted: job.postedAtMillis === null ? null : epochHour(job.postedAtMillis),
+    salary: formatSalary(job.salary),
+    title: job.title,
+    url: null,
+    workplace: job.workplace,
+  });
 
 const closeness = (job: Listed, query: JobQuery) => {
   const words = wordsOf(query.q);
@@ -302,11 +307,16 @@ const groupedBy = (
   const matching = (asked: JobQuery) =>
     listed.filter((job) => matches(job, asked, today, menu));
   const expected = bestFirst(matching(query), query);
+  const row = rowOf(located(query.places, menu));
   const hiring = [...new Set(expected.map(companyOf))];
   const first = (query.page - 1) * GROUPS_PER_PAGE;
   return {
     companies: hiring.length,
     counts: {
+      only: {
+        saved: matching({ ...query, held: [], only: "saved" }).length,
+        hidden: matching({ ...query, held: [], only: "hidden" }).length,
+      },
       days: tallied(
         ["", ...POSTED_DAYS],
         matching({ ...query, days: 0 }),
@@ -333,7 +343,7 @@ const groupedBy = (
         (job, floor) => reaches(job, Number(floor))
       ),
       places: tallied(menu, matching({ ...query, places: [] }), (job, slug) =>
-        located(job, [slug], menu)
+        job.places.some(located([slug], menu))
       ),
       status: tallied(
         STATUSES,
@@ -357,7 +367,7 @@ const groupedBy = (
         company: Struct.omit(company, ["status"]),
         rows: titles
           .slice(0, shown)
-          .map((title) => own.filter((job) => job.title === title).map(rowOf)),
+          .map((title) => own.filter((job) => job.title === title).map(row)),
         total: titles.length,
       };
     }),
@@ -402,7 +412,7 @@ describe("searchJobs", () => {
       filters: Filters,
       jobs: upTo(130, Job),
       today: between(0, 45 * HOURS_PER_DAY),
-      used: oneTo(3, Schema.Literals(Struct.keys(Filters.fields))),
+      used: oneTo(5, Schema.Literals(Struct.keys(Filters.fields))),
     },
     ({ filters, jobs, today, used }) => {
       const listed = jobs.map(titled);
@@ -413,8 +423,9 @@ describe("searchJobs", () => {
         });
       const asked = {
         ...filters,
-        hide: keysAt(filters.hide),
-        only: keysAt(filters.only),
+        held: keysAt(filters.held),
+        hidden: keysAt(filters.hidden),
+        saved: keysAt(filters.saved),
       };
       expectSearched(
         listed,

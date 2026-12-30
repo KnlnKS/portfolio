@@ -46,10 +46,10 @@ export const PAY_FLOORS = [100, 150, 200, 250, 300, 400] as const;
 
 export const POSTED_DAYS = [30, 7, 3, 1] as const;
 
-export const SORTS = ["newest", "relevance", "salary"] as const;
+export const SORTS = ["relevance", "newest", "salary"] as const;
 export const Sort = Schema.Literals(SORTS);
 
-export const COMPANY_SORTS = ["jobs", "newest", "name"] as const;
+export const COMPANY_SORTS = ["relevance", "jobs", "newest", "name"] as const;
 export const CompanySort = Schema.Literals(COMPANY_SORTS);
 
 export const Investor = Schema.Struct({
@@ -122,6 +122,7 @@ export const JobGroups = Schema.Struct({
     fn: Counts,
     investors: Counts,
     level: Counts,
+    only: Schema.Struct({ saved: Schema.Int, hidden: Schema.Int }),
     pay: Counts,
     places: Counts,
     status: Counts,

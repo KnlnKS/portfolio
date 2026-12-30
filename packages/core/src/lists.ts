@@ -6,7 +6,7 @@ export interface Lists {
   readonly start: Uint32Array;
 }
 
-const startsOf = (sizes: Numbers) => {
+export const startsOf = (sizes: Numbers) => {
   const starts = new Uint32Array(sizes.length + 1);
   for (const [at, size] of sizes.entries()) {
     starts[at + 1] = (starts[at] ?? 0) + size;

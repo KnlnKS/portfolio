@@ -35,11 +35,13 @@ describe("toJobQuery", () => {
       company: "ramp",
       days: 0,
       fn: ["engineering", "design"],
-      hide: ["ramp-1"],
+      held: [],
+      hidden: ["ramp-1"],
       investors: ["sequoia", "gv"],
       level: [],
       minSalary: 150,
-      only: ["ramp-2"],
+      only: "saved",
+      saved: ["ramp-2"],
       page: 3,
       places: ["new-york-ny", "london-uk"],
       q: "staff",
@@ -48,15 +50,6 @@ describe("toJobQuery", () => {
       status: ["public"],
       workplace: ["remote"],
     });
-  });
-
-  it("lists only the hidden jobs, none hidden from it, when asked for them", () => {
-    expect(
-      toJobQuery(
-        { only: "hidden", page: 1 },
-        { hidden: ["ramp-1"], saved: ["ramp-2"] }
-      )
-    ).toMatchObject({ hide: [], only: ["ramp-1"] });
   });
 
   it("puts the closest titles first only while there are words to be close to", () => {
@@ -75,6 +68,13 @@ describe("toJobQuery", () => {
 describe("toCompanyQuery", () => {
   it("reads an address without filters as every company", () => {
     expect(toCompanyQuery({ page: 1 })).toStrictEqual(ALL_COMPANIES);
+  });
+
+  it("ranks name matches first until the visitor chooses a sort order", () => {
+    const search = { page: 1, q: "aerospace" };
+    expect(toCompanyQuery(search).sort).toBe("relevance");
+    expect(toCompanyQuery({ ...search, sort: "jobs" }).sort).toBe("jobs");
+    expect(toCompanyQuery({ page: 1, sort: "relevance" }).sort).toBe("jobs");
   });
 
   it("reads the investors, statuses and order picked", () => {
