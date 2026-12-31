@@ -137,6 +137,27 @@ describe("mergeCompanies", () => {
     }
   });
 
+  it("keeps investors listed under an acquired company’s other domain", () => {
+    const merged = mergeCompanies(
+      [
+        portfolio("first", [{ name: "Acme", website: "acme.com" }]),
+        portfolio("second", [
+          { name: "Nova", website: "nova.ai", status: "acquired" },
+          { name: "Unrelated", website: "nova.ai", status: "acquired" },
+        ]),
+      ],
+      new Map([["nova.ai", "acme.com"]])
+    );
+    expect(merged).toMatchObject([
+      {
+        domain: "acme.com",
+        investors: ["first", "second"],
+        names: ["Acme", "Nova"],
+        status: "acquired",
+      },
+    ]);
+  });
+
   it("reads a bracket after a listed name as a note: a former name is one more name, an exit word the status, a buyer nothing", () => {
     const merged = mergeCompanies(
       [

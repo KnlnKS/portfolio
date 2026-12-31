@@ -10,5 +10,11 @@
     "ats": "yc",
     "board": "gosats"
   },
-  "searched": "2026-12-25"
+  "searched": "2026-12-25",
+  "override": {
+    "backedBy": [
+      "accel"
+    ],
+    "why": "The investor lists GoSats in its portfolio, checked 2026-12-31 at https://atoms.accel.com/startups/gosats"
+  }
 }

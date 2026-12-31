@@ -14,5 +14,16 @@
     "ats": "greenhouse",
     "board": "intercom"
   },
-  "searched": "2026-12-20"
+  "searched": "2026-12-20",
+  "override": {
+    "name": "Fin (formerly Intercom)",
+    "description": "Fin builds AI agents for customer service and is part of Salesforce.",
+    "aliases": [
+      "fin.ai"
+    ],
+    "backedBy": [
+      "iconiq"
+    ],
+    "why": "ICONIQ lists Fin at fin.ai on https://www.iconiq.com/growth/companies. Fin still posts on the Intercom board. Salesforce confirms both names at https://www.salesforce.com/news/press-releases/2026/09/10/salesforce-completes-acquisition-of-fin/"
+  }
 }
