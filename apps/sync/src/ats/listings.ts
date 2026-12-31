@@ -265,6 +265,7 @@ const openings = ({ html, url }: Page, layout: Layout): Posting[] => {
       return [
         {
           id: [target, title, place].join("\t"),
+          requisition: target === url ? undefined : target,
           title,
           locations: place ? place.split(" / ").map(unaddressed) : [],
           department: "",
