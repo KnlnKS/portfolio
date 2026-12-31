@@ -50,6 +50,7 @@ const boardsIn = (html: string) => {
 const Detail = Schema.Struct({
   jobPostingInfo: Schema.Struct({
     jobDescription: Schema.String,
+    jobReqId: maybe(Schema.NonEmptyString),
     country: maybe(Schema.Struct({ alpha2Code: maybe(Schema.String) })),
     location: maybe(Schema.String),
     additionalLocations: maybe(Schema.Array(Schema.String)),
@@ -57,6 +58,17 @@ const Detail = Schema.Struct({
     remoteType: maybe(Schema.String),
   }),
 });
+
+const listedRequisition = ({
+  externalPath,
+  bulletFields,
+}: typeof Listed.Type) => {
+  const path = externalPath.replace(/-\d+$/u, "");
+  return bulletFields?.find(
+    (id) => id && (externalPath.endsWith(`_${id}`) || path.endsWith(`_${id}`))
+  );
+};
+
 const Saved = Schema.Struct({
   published: Schema.Array(Posting),
   excluded: Schema.optionalKey(Schema.Array(Posting)),
@@ -93,6 +105,7 @@ const open = Effect.fn("workday.open")(function* open(address: string) {
       ],
       pay: [],
       postedAt: job.startDate,
+      ...(job.jobReqId && { requisition: job.jobReqId }),
       title,
       url,
       workplace: classifyWorkplace(job.remoteType ?? ""),
@@ -130,13 +143,19 @@ const refresh = Effect.fn("workday.refresh")(function* refresh(
   const publish = Effect.fnUntraced(function* publish(jobs: typeof queue) {
     const openJobs: Posting[] = [];
     const blank: Posting[] = [];
-    for (const { externalPath } of jobs) {
-      const job = lookup(externalPath);
+    for (const listed of jobs) {
+      const { externalPath } = listed;
+      let job = lookup(externalPath);
       if (!job) {
         return yield* broken(
           board,
           `Missing Workday detail for ${externalPath}`
         );
+      }
+      const requisition = !job.requisition && listedRequisition(listed);
+      if (requisition) {
+        job = { ...job, requisition };
+        pending.set(externalPath, job);
       }
       (job.description.trim() ? openJobs : blank).push(job);
     }

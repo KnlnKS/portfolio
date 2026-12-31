@@ -17,10 +17,11 @@ const job = (i: number) => ({
   externalPath: `/job/New-York/Engineer_R${i}`,
   title: "Engineer",
 });
-const detail = () =>
+const detail = (jobReqId?: string) =>
   Response.json({
     jobPostingInfo: {
       jobDescription: "<p>Build tools</p>",
+      jobReqId,
       startDate: "2026-11-12",
       remoteType: "Hybrid",
       country: { alpha2Code: "US" },
@@ -34,7 +35,7 @@ const nowhere = () =>
   });
 const boardWith = (
   count: number,
-  answer: (path: string) => Response = detail
+  answer: (path: string) => Response = () => detail()
 ) =>
   web(({ url, body }) => {
     if (url === `${API}/jobs`) {
@@ -58,7 +59,7 @@ describe("Workday", () => {
       const client = web(({ method }) =>
         method === "POST"
           ? Response.json({ total: 1, jobPostings: [job(1)] })
-          : detail()
+          : detail("JR1234")
       );
       const board = `${host}/Chegg`;
       const jobs = yield* backfillWorkday(board).pipe(
@@ -68,6 +69,7 @@ describe("Workday", () => {
         `https://${host}/wday/cxs/osv_chegg/Chegg/jobs`
       );
       expect(jobs[0]?.url).toBe(`https://${board}${job(1).externalPath}`);
+      expect(jobs[0]?.requisition).toBe("JR1234");
     })
   );
   it("keeps tenant, shard and site across locales and ignores application infrastructure", () => {
@@ -87,21 +89,31 @@ describe("Workday", () => {
       const store = memory();
       const board = "wd5.myworkdaysite.com/recruiting/acme/External";
       const api = "https://wd5.myworkdaysite.com/wday/cxs/acme/External";
+      const listed = {
+        ...job(0),
+        externalPath: "/job/New-York/Engineer_R3406-26-1",
+      };
+      let bulletFields: string[] = [];
       const site = web(({ method }) =>
         method === "POST"
-          ? Response.json({ total: 1, jobPostings: [job(0)] })
+          ? Response.json({
+              total: 1,
+              jobPostings: [{ ...listed, bulletFields }],
+            })
           : detail()
       );
       const jobs = yield* backfillWorkday(
         "https://wd5.myworkdaysite.com/en-US/recruiting/acme/External/"
       ).pipe(Effect.provide([site.layer, store.layer]));
-      expect(jobs[0]?.url).toBe(`https://${board}${job(0).externalPath}`);
-      yield* workday
+      expect(jobs[0]?.url).toBe(`https://${board}${listed.externalPath}`);
+      bulletFields = ["Full Time", "R3406-26"];
+      const cached = yield* workday
         .postings(board)
         .pipe(Effect.provide([site.layer, store.layer]));
+      expect(cached[0]?.requisition).toBe("R3406-26");
       expect(site.asked.map(({ url }) => url)).toStrictEqual([
         `${api}/jobs`,
-        api + job(0).externalPath,
+        api + listed.externalPath,
         `${api}/jobs`,
       ]);
     })
