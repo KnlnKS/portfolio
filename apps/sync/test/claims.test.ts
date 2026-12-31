@@ -93,3 +93,39 @@ describe("settleClaims", () => {
     ).toStrictEqual([["openai.com", "c", 1]]);
   });
 });
+
+const site = (name: string, board: string, ...ids: string[]) => ({
+  ...claim(name, `${name}.com`, [], board),
+  ref: { ats: "workday" as const, board },
+  jobs: ids.map((id) => ({
+    url: `https://${board}/job/Paris/Engineer_${id}`,
+  })),
+});
+
+it("keeps shared Workday requisitions on the branded board within the same tenant", () => {
+  const parent = site("owner", "owner.wd1/External", "JR1234", "JR1235");
+  const brand = site("brand", "owner.wd1/Brand_Careers", "JR1234-2");
+  const other = site("other", "other.wd1/External", "JR1234");
+  const shared = site(
+    "parent",
+    "wd1.myworkdaysite.com/recruiting/parent/Main",
+    "JR1234"
+  );
+  const subsidiary = site(
+    "brand",
+    "wd1.myworkdaysite.com/recruiting/parent/Brand",
+    "JR1234"
+  );
+  const unrelated = site(
+    "other",
+    "wd1.myworkdaysite.com/recruiting/other/Main",
+    "JR1234"
+  );
+  expect(settleClaims([shared, subsidiary, unrelated])).toStrictEqual([
+    subsidiary,
+    unrelated,
+  ]);
+  expect(
+    settleClaims([parent, brand, other]).map(({ jobs }) => jobs)
+  ).toStrictEqual([parent.jobs.slice(1), brand.jobs, other.jobs]);
+});
