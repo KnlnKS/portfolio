@@ -6,9 +6,18 @@ const PAGE_SIZE = 20;
 const SEARCH_LIMIT = 2000;
 const FILTER_VALUES = 40;
 const TRUNCATED_VALUES = 55;
-const SINGLE_VALUE = new Set(["jobFamilyGroup", "timeType", "primaryLocation"]);
+const COUNTED_FACETS = new Set([
+  "jobFamilyGroup",
+  "timeType",
+  "primaryLocation",
+]);
 
-const FILTERS = new Set([...SINGLE_VALUE, "locationCountry", "locations"]);
+const FILTERS = new Set([
+  ...COUNTED_FACETS,
+  "workerSubType",
+  "locationCountry",
+  "locations",
+]);
 
 export const Listed = Schema.Struct({
   externalPath: Schema.String.check(
@@ -69,28 +78,42 @@ const split = (first: Page, { filters, count: expected }: Query) => {
       return [{ name, items: values, total, largest }];
     }
   );
+  const capped = first.total === SEARCH_LIMIT && expected === undefined;
+  const totalOf = (key: string) =>
+    choices.find(
+      ({ name, items }) => name === key && items.length !== TRUNCATED_VALUES
+    )?.total;
+  const time = totalOf("timeType");
+  const confirmed =
+    capped && time && time > SEARCH_LIMIT && totalOf("workerSubType") === time
+      ? time
+      : undefined;
   const size =
     expected ??
-    (first.total === SEARCH_LIMIT
+    confirmed ??
+    (capped
       ? Math.max(
           first.total,
           ...choices
-            .filter(({ name }) => SINGLE_VALUE.has(name))
+            .filter(({ name }) => COUNTED_FACETS.has(name))
             .map(({ total }) => total)
         )
       : first.total);
   const [best] = choices
     .filter(
-      ({ name, items, total }) =>
+      ({ name, items, total, largest }) =>
         items.length > 1 &&
-        total === size &&
-        (expected !== undefined ||
-          first.total > SEARCH_LIMIT ||
-          (SINGLE_VALUE.has(name) && items.length !== TRUNCATED_VALUES))
+        (!capped ||
+          (COUNTED_FACETS.has(name) && items.length !== TRUNCATED_VALUES)) &&
+        (total === size ||
+          (confirmed &&
+            name === "jobFamilyGroup" &&
+            total > size &&
+            largest < SEARCH_LIMIT))
     )
     .toSorted((a, b) => a.largest - b.largest);
   if (!best) {
-    return [];
+    return null;
   }
   const batches: { ids: string[]; count: number }[] = [];
   for (const { id, count } of best.items) {
@@ -106,10 +129,13 @@ const split = (first: Page, { filters, count: expected }: Query) => {
       batches.push({ ids: [id], count });
     }
   }
-  return batches.map(({ ids, count }) => ({
-    count,
-    filters: { ...filters, [best.name]: ids },
-  }));
+  return {
+    union: best.total > size ? size : undefined,
+    parts: batches.map(({ ids, count }) => ({
+      count,
+      filters: { ...filters, [best.name]: ids },
+    })),
+  };
 };
 
 const pageOffsets = (start: number, total: number) =>
@@ -123,10 +149,49 @@ export const workdaySearch = (url: string) => {
     fetchJson(url, Page, {
       body: { appliedFacets, limit: PAGE_SIZE, offset, searchText: "" },
     });
+  const collect = Effect.fnUntraced(function* collect(
+    start: Page,
+    filters: Filters,
+    jobs: Map<string, typeof Listed.Type>,
+    overlapping: boolean
+  ) {
+    const { total } = start;
+    const batch = overlapping ? new Set<string>() : undefined;
+    const before = jobs.size;
+    let unpublished = 0;
+    let offset = 0;
+    let pages: readonly Page[] = [start];
+    while (pages.length > 0) {
+      for (const { jobPostings } of pages) {
+        offset += PAGE_SIZE;
+        for (const job of jobPostings) {
+          if (job.externalPath) {
+            batch?.add(job.externalPath);
+            jobs.set(job.externalPath, job);
+          } else {
+            unpublished += 1;
+          }
+        }
+        if (
+          (batch?.size ?? jobs.size - before) + unpublished !==
+          Math.min(offset, total)
+        ) {
+          return yield* broken(url, "Workday results changed while paging");
+        }
+      }
+      pages = yield* Effect.forEach(
+        pageOffsets(offset, total),
+        (at) => page(at, filters),
+        { concurrency: 8 }
+      );
+    }
+    return yield* Effect.void;
+  });
   const first = page(0, {});
   const list = Effect.gen(function* list() {
     const jobs = new Map<string, typeof Listed.Type>();
     const queue: Query[] = [{ filters: {} }];
+    let union: number | undefined;
     const samples = new Set<string>();
     for (let query = queue.shift(); query; query = queue.shift()) {
       const { filters, count } = query;
@@ -135,13 +200,16 @@ export const workdaySearch = (url: string) => {
       if (
         count !== undefined &&
         total !== count &&
+        !(union && total < count) &&
         !(total === SEARCH_LIMIT && count > total)
       ) {
         return yield* broken(url, "Workday filter count changed");
       }
       if (total >= SEARCH_LIMIT) {
-        const parts = split(start, query);
-        if (parts.length) {
+        const plan = split(start, query);
+        if (plan) {
+          const { parts, union: expected } = plan;
+          union = expected;
           for (const job of start.jobPostings) {
             if (job.externalPath) {
               samples.add(job.externalPath);
@@ -163,30 +231,13 @@ export const workdaySearch = (url: string) => {
           );
         }
       }
-      const before = jobs.size;
-      let unpublished = 0;
-      let offset = 0;
-      let pages: readonly Page[] = [start];
-      while (pages.length > 0) {
-        for (const { jobPostings } of pages) {
-          offset += PAGE_SIZE;
-          for (const job of jobPostings) {
-            if (job.externalPath) {
-              jobs.set(job.externalPath, job);
-            } else {
-              unpublished += 1;
-            }
-          }
-          if (jobs.size - before + unpublished !== Math.min(offset, total)) {
-            return yield* broken(url, "Workday results changed while paging");
-          }
-        }
-        pages = yield* Effect.forEach(
-          pageOffsets(offset, total),
-          (at) => page(at, filters),
-          { concurrency: 8 }
-        );
-      }
+      yield* collect(start, filters, jobs, union !== undefined);
+    }
+    if (union && jobs.size !== union) {
+      return yield* broken(
+        url,
+        "Workday job families did not cover the confirmed total"
+      );
     }
     if ([...samples].some((path) => !jobs.has(path))) {
       return yield* broken(url, "Workday filters missed listed jobs");
