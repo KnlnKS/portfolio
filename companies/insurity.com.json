@@ -9,5 +9,9 @@
     "ats": "greenhouse",
     "board": "insurityllc"
   },
-  "searched": "2026-12-30"
+  "searched": "2026-12-30",
+  "override": {
+    "fallback": "private",
+    "why": "Operating independently with private backing and no reported listing or sale at the December 2026 review. https://insurity.com/press-release/insurity-appoints-jatin-atre-as-chief-executive-officer"
+  }
 }

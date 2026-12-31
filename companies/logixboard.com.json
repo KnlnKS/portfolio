@@ -10,5 +10,9 @@
     "ats": "gem",
     "board": "logixboard"
   },
-  "searched": "2026-12-25"
+  "searched": "2026-12-25",
+  "override": {
+    "fallback": "private",
+    "why": "Operating independently with private backing and no reported listing or sale at the December 2026 review. https://www.logixboard.com/about"
+  }
 }

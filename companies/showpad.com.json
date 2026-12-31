@@ -10,5 +10,9 @@
     "board": "showpad"
   },
   "guessed": true,
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "status": "acquired",
+    "why": "Vector Capital completed its purchase of Showpad and combined it with Bigtincan. https://www.showpad.com/press/showpad-and-bigtincan-merger-closed"
+  }
 }
