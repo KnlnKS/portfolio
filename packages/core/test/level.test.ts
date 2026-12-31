@@ -254,6 +254,26 @@ describe("classifyLevels", () => {
     ).toBe("mid");
   });
 
+  it.each([
+    [
+      "Flight Test Engineer",
+      "This is an entry-level role intended for an engineer.",
+      "junior",
+    ],
+    [
+      "Assembly Technician",
+      "This position is an entry level role. 2 years of experience preferred.",
+      "junior",
+    ],
+    [
+      "Global Quality Assurance Executive Leader",
+      "You will lead a team of directors across sites.",
+      "executive",
+    ],
+  ])("uses the stated scope of a %s", (title, description, level) => {
+    expect(classifyLevel(title, description)).toBe(level);
+  });
+
   it.prop(
     "places a title with no level word by the first years of experience its description asks for",
     { asked: oneTo(4, between(0, 30)) },
