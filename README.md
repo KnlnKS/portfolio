@@ -1,6 +1,6 @@
 # Portfolio
 
-A job board for venture-backed companies. It reads the portfolios of 66 venture firms, finds each company's own job board, and indexes every open role into one fast, searchable list.
+A job board for venture-backed companies. It reads the portfolios of 63 venture firms, finds each company's own job board, and indexes every open role into one fast, searchable list.
 
 ## How it works
 
@@ -70,7 +70,7 @@ Workday has two readers, one for wd5 and one for all other clusters. Each runs u
 
 ## Sources
 
-- **Investors**: `apps/sync/src/vc`, one connector per firm. Two firms name no company on their sites (Benchmark, Tiger Global), so theirs are lists checked by hand. Each returns the firm's companies with a website and, where the firm runs a job board, links that hint at each company's applicant tracking system.
+- **Investors** have one connector per firm in `apps/sync/src/vc`. Each returns company websites and, where available, hiring links that help identify the applicant tracking system. Tiger Global publishes no portfolio and FirstMark blocks automated requests, so their investment lists are checked by hand. FirstMark’s job board still updates automatically.
 - **Job boards**: `apps/sync/src/ats`, for Greenhouse, Lever, Ashby, Rippling, Gem, BambooHR, Dover, Comeet, Workable, Workday, Breezy, SmartRecruiters, Deel, HiBob, JazzHR, Jobvite, Leapsome, Recruitee, Teamtailor, ADP, inHire, Keka, Manatal, Oracle, Paycor, Paylocity, Personio, Pinpoint, Polymer, UKG, Zoho Recruit and Work at a Startup, and for eight small systems that one file reads alike (`hosted.ts`: CareerPlug, Freshteam, Gupy, HERP, JobScore, Kula, Trakstar and TriNet). `detect.ts` finds a company's board from those hints, then its website, then by guessing a board id and checking who owns it. A company with none of these is read from its own careers page (`careers.ts`), when the pages it links are jobs. A board that stops answering, or is not read within 90 seconds (5 minutes where each job is a page of its own to find, 12 for Oracle, Paylocity, Workday and Zoho), keeps its last jobs for a week.
 - **Places**: [GeoNames](https://www.geonames.org/) (CC BY 4.0). `apps/sync/src/places.ts` reads each job's free-text location against it, so every spelling of a city is one place, filed under its state, country and region.
 

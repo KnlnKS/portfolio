@@ -4,10 +4,7 @@ import { amplify } from "./amplify.ts";
 import { atomico } from "./atomico.ts";
 import { bainCapitalVentures } from "./bain-capital-ventures.ts";
 import { battery } from "./battery.ts";
-import { bedrock } from "./bedrock.ts";
-import { benchmark } from "./benchmark.ts";
 import { bessemer } from "./bessemer.ts";
-import { bond } from "./bond.ts";
 import { capitalg } from "./capitalg.ts";
 import { ciscoInvestments } from "./cisco-investments.ts";
 import { coatue } from "./coatue.ts";
@@ -88,7 +85,6 @@ export const investors: readonly VcConnector[] = [
   obvious,
   craft,
   eightVc,
-  bedrock,
   coatue,
   accel,
   conviction,
@@ -99,7 +95,6 @@ export const investors: readonly VcConnector[] = [
   felicis,
   iconiq,
   zeev,
-  bond,
   radical,
   scale,
   kleinerPerkins,
@@ -131,6 +126,5 @@ export const investors: readonly VcConnector[] = [
   ciscoInvestments,
   qualcommVentures,
   matrix,
-  benchmark,
   tigerGlobal,
 ];

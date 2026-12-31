@@ -1,4 +1,6 @@
-import { checkedByHand, investor } from "./connector.ts";
+import { Effect } from "effect";
+
+import { investor } from "./connector.ts";
 import type { VcConnector } from "./connector.ts";
 
 const WEBSITES = {
@@ -181,5 +183,7 @@ const WEBSITES = {
 
 export const tigerGlobal: VcConnector = {
   investor: investor("Tiger Global", "https://www.tigerglobal.com"),
-  portfolio: checkedByHand(WEBSITES),
+  portfolio: Effect.succeed(
+    Object.entries(WEBSITES).map(([name, website]) => ({ name, website }))
+  ),
 };

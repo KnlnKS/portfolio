@@ -68,11 +68,6 @@ export const investor = (name: string, url: string): Firm => {
   return { domain, name, slug: slugify(name) };
 };
 
-export const checkedByHand = (websites: Readonly<Record<string, string>>) =>
-  Effect.succeed(
-    Object.entries(websites).map(([name, website]) => ({ name, website }))
-  );
-
 const FITS = { least: 40, most: 160 };
 const CUT = /(?:…|\.\.\.)$/u;
 

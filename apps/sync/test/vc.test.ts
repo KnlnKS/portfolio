@@ -4,7 +4,6 @@ import { Effect, Schema } from "effect";
 import { DESCRIBED_BEST_BY, OWN_SITE } from "../src/companies.ts";
 import { companyDomain } from "../src/url.ts";
 import { atomico } from "../src/vc/atomico.ts";
-import { benchmark } from "../src/vc/benchmark.ts";
 import { capitalgCompanies } from "../src/vc/capitalg.ts";
 import { ciscoCompanies } from "../src/vc/cisco-investments.ts";
 import { text } from "../src/vc/connector.ts";
@@ -465,19 +464,15 @@ describe("matrix", () => {
   );
 });
 
-describe("the firms whose companies are checked by hand", () => {
-  it.effect("give each company once, by a domain that can identify it", () =>
-    Effect.gen(function* domains() {
-      for (const firm of [benchmark, tigerGlobal]) {
-        const websites = (yield* portfolioFrom(firm, {})).map(
-          ({ website }) => website
-        );
-        expect(websites.map(companyDomain)).toStrictEqual(websites);
-        expect(new Set(websites).size).toBe(websites.length);
-      }
-    })
-  );
-});
+it.effect("lists each Tiger Global company once by its canonical domain", () =>
+  Effect.gen(function* domains() {
+    const websites = (yield* portfolioFrom(tigerGlobal, {})).map(
+      ({ website }) => website
+    );
+    expect(websites.map(companyDomain)).toStrictEqual(websites);
+    expect(new Set(websites).size).toBe(websites.length);
+  })
+);
 
 const madronaCard = (name: string, journey: string) => `
   <li class="post_item" id="${name}">

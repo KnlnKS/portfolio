@@ -40,7 +40,6 @@ export const DESCRIBED_BEST_BY = [
   "sapphire-ventures",
   "greylock",
   "south-park-commons",
-  "bedrock",
   "kleiner-perkins",
   "khosla-ventures",
   "obvious-ventures",
