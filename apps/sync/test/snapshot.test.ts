@@ -15,6 +15,7 @@ import {
 } from "@portfolio/core/snapshot";
 import { Effect, FileSystem, Schema } from "effect";
 
+import { newestOfEach } from "../src/normalize.ts";
 import type { NormalizedJob } from "../src/normalize.ts";
 import { writeSnapshot } from "../src/snapshot.ts";
 
@@ -27,6 +28,7 @@ const job = (title: string): NormalizedJob => ({
   level: null,
   places: [],
   postedAtMillis: 0,
+  requisition: title,
   role: title,
   salary: null,
   title,
@@ -58,7 +60,13 @@ describe("writeSnapshot", () => {
         const grouped = hiring(PAGE_SIZE + 1, "various-locations");
         const newest = job("Engineer");
         grouped.jobs.push(
-          { ...newest, postedAtMillis: 1 },
+          { ...newest, postedAtMillis: 2 },
+          {
+            ...newest,
+            requisition: "second",
+            url: addressOf("second"),
+            postedAtMillis: 1,
+          },
           {
             ...newest,
             places: [["Europe", "France"]],
@@ -69,7 +77,10 @@ describe("writeSnapshot", () => {
           hour: 0,
           investors: [],
           logos: new Map(),
-          results: [grouped, ...counts.map((count) => hiring(count))],
+          results: [
+            { ...grouped, jobs: newestOfEach(grouped.jobs) },
+            ...counts.map((count) => hiring(count)),
+          ],
         });
         const data = `${root}/${SNAPSHOT_DIRECTORY}`;
         for (const folder of ["companies", "links"]) {
@@ -82,6 +93,7 @@ describe("writeSnapshot", () => {
         )(yield* fs.readFileString(`${data}/${FIRST_JOBS.path}`));
         expect(first.groups[0]?.rows[0]?.map(({ url }) => url)).toStrictEqual([
           newest.url,
+          addressOf("second"),
           addressOf("Paris"),
         ]);
         const record = Effect.fnUntraced(function* record<A>(

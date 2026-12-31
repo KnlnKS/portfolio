@@ -22,6 +22,7 @@ const Board = Schema.Struct({
       departments: maybe(Schema.Array(Schema.Struct({ name: Schema.String }))),
       first_published: maybe(Schema.String),
       id: Schema.Number,
+      internal_job_id: maybe(Schema.Int),
       location: maybe(Schema.Struct({ name: maybe(Schema.String) })),
       metadata: maybe(
         Schema.Array(
@@ -157,6 +158,7 @@ export const greenhouse: AtsConnector = {
           locations: locationsOf(job),
           pay: payOf(job),
           postedAt: job.first_published,
+          requisition: job.internal_job_id?.toString(),
           title: job.title,
           url: job.absolute_url,
           workplace: workplaceOf(job),

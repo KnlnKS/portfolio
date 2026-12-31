@@ -117,6 +117,7 @@ const Job = Schema.Struct({
       min: Schema.Literals(PAY),
     })
   ),
+  variant: Schema.Literals([0, 1, 2, 4_000_000_000]),
   words: upTo(
     3,
     Schema.Literals(["Staff", "Data", "Engineer", "Designer", "Ramp"])

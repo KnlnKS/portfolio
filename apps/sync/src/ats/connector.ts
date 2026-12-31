@@ -96,6 +96,7 @@ export const Posting = Schema.Struct({
   locations: Schema.Array(Location),
   pay: Schema.Array(Pay),
   postedAt: Schema.optional(Schema.Union([Schema.String, Schema.Number])),
+  requisition: Schema.optional(Schema.String),
   row: Schema.optional(Schema.Int),
   team: Schema.optional(Schema.String),
   title: Schema.String,

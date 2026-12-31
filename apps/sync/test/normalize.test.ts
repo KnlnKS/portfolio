@@ -386,35 +386,32 @@ describe("normalize", () => {
 
 describe("newestOfEach", () => {
   it.prop(
-    "keeps one row for each title and set of places, the newest posted",
+    "keeps the newest equivalent ad per requisition regardless of place order",
     {
       rows: Schema.Array(
         Schema.Struct({
           backwards: Schema.Boolean,
           both: Schema.Boolean,
+          requisition: Schema.Literals(["1", "2", "3"]),
           postedAt: Schema.NullOr(Schema.Literals([1, 2, 3])),
           title: Schema.Literals(["Engineer", "engineer", "Designer"]),
+          workplace: Schema.Literals(["remote", "hybrid"]),
         })
       ),
     },
     ({ rows }) => {
-      const jobs = rows.map(({ backwards, both, postedAt, title }, id) => {
+      const jobs = rows.flatMap(({ backwards, both, postedAt, ...row }, id) => {
         const two = backwards ? [PERTH, PORTLAND] : [PORTLAND, PERTH];
-        const [job] = prepare([posted({ title, url: String(id) })], 0).map(
-          (one) =>
-            placed(
-              () => ({
-                countrywide: false,
-                currencies: [],
-                places: both ? two : [PERTH],
-              }),
-              one
-            )
+        const job = normalized(
+          { ...row, id: String(id), url: String(id) },
+          both ? two : [PERTH]
         );
         return job ? [{ ...job, postedAtMillis: postedAt }] : [];
       });
       const same = (a: number, b: number) =>
         rows[a]?.title.toLowerCase() === rows[b]?.title.toLowerCase() &&
+        rows[a]?.requisition === rows[b]?.requisition &&
+        rows[a]?.workplace === rows[b]?.workplace &&
         rows[a]?.both === rows[b]?.both;
       const when = (id: number) => rows[id]?.postedAt ?? 0;
       const newest = rows.flatMap((_, id) =>
@@ -426,9 +423,9 @@ describe("newestOfEach", () => {
           ? []
           : [String(id)]
       );
-      expect(
-        new Set(newestOfEach(jobs.flat()).map(({ url }) => url))
-      ).toStrictEqual(new Set(newest));
+      expect(new Set(newestOfEach(jobs).map(({ url }) => url))).toStrictEqual(
+        new Set(newest)
+      );
     },
     { arbitrary: { size: 12 } }
   );
