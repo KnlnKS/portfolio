@@ -1,4 +1,3 @@
-import { WORKPLACES } from "./domain.ts";
 import type { Workplace } from "./domain.ts";
 
 const ROLE = String.raw`(?:role|position|job|opportunity)`;
@@ -57,12 +56,18 @@ const SAID: Phrases = [
       String.raw`\b${ROLE} is based in [^.\n]{2,55} with hybrid flexibility\b`,
     ],
   ],
-  ...WORKPLACES.map(
-    (workplace) => [workplace, [String.raw`#li[-_ ]?${workplace}\b`]] as const
-  ),
+  ["remote", [String.raw`#li[-_ ]?remote\b`]],
+  [
+    "hybrid",
+    [
+      String.raw`#li[-_ ]?hybrid\b`,
+      String.raw`${SOME_DAYS}${A_WEEK} in (?:the |our )?office and ${WEEKDAY} (?:working )?from home\b`,
+    ],
+  ],
   [
     "onsite",
     [
+      String.raw`#li[-_ ]?onsite\b`,
       String.raw`\b${SITE} ${ROLE}\b`,
       String.raw`\b(?:five|5|full[- ]time) days (?:a|per|each) week\b`,
       String.raw`\b5 days ?/ ?week\b`,
@@ -155,6 +160,12 @@ export const settledWorkplace = (
   stated: Workplace | null,
   description: string
 ) => {
+  if (
+    stated === "remote" &&
+    /\bthis is not a remote (?:position|role|job)\b/iu.test(description)
+  ) {
+    return saidWorkplace(description) === "hybrid" ? "hybrid" : "onsite";
+  }
   if (stated === "onsite") {
     const said = saidWorkplace(description);
     return said === "hybrid" ||

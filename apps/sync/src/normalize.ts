@@ -30,6 +30,9 @@ const REPORTING_LOCATION =
 const JOB_LOCATION =
   /^Job Location: (\p{Lu}[\p{L} .'-]{1,45}?)(?= About the role:|$)/mu;
 
+const ONSITE_AT =
+  /\bwork location:\s*on[- ]?site at ([\p{L} .'-]{2,48}, [A-Z]{2})\b/iu;
+
 const REQUIRED_OFFICE =
   /\b(?:position|role|job) requires (?:5|five) days on[- ]?site in (?:our |the )?([\p{L} .'-]{2,48}, [A-Z]{2}) (?:headquarters|office)\b/iu;
 
@@ -119,7 +122,7 @@ const HYBRID_OR_REMOTE =
   /^(\p{Lu}[\p{L} .'-]{1,45}) \([Hh]ybrid\) or (\p{Lu}[\p{L} .'-]{1,45}) \([Rr]emote\)(?= [·|–—-]|$)/mu;
 
 const HIRING_PAUSED =
-  /\bwe(?: are|['’]re) (?:not currently|currently not) hiring(?:,? but (?:we are|we['’]re) (?:keeping|leaving) this (?:page|posting)| additional [\w -]{2,40}\s*\.\s*if you are interested in joining)/iu;
+  /\bhiring for this (?:position|role|job) is (?:currently )?(?:paused|on hold)\b|\bwe(?: are|['’]re) (?:not currently|currently not) hiring(?:(?: for this (?:position|role|job))?\s*(?:[.!]|$)|,? but we(?: are|['’]re) (?:keeping|leaving) this (?:page|posting)| additional [\w -]{2,40}\s*\.\s*if you are interested in joining)/iu;
 
 const readPosting = (posting: Posting) => {
   const description = plainText(posting.description);
@@ -151,7 +154,14 @@ export const prepare = (
     read,
     classifyLevels(read),
     ({ description, posting, title }, level) => {
-      const office = REQUIRED_OFFICE.exec(description)?.[1];
+      const required = REQUIRED_OFFICE.exec(description)?.[1];
+      const office = required ?? ONSITE_AT.exec(description)?.[1];
+      const stated =
+        posting.workplace ??
+        namedWorkplace(
+          title,
+          posting.locations.map(({ name }) => name).join(" ")
+        );
       const department = oneLine(posting.department);
       return {
         department,
@@ -168,14 +178,10 @@ export const prepare = (
         otherwiseIn: alternativeLocations(description, place),
         pay: postingPay(posting, title, description),
         seat: office ? bare(office) : seatIn(title, description),
-        workplace: office
+        workplace: required
           ? "onsite"
           : settledWorkplace(
-              posting.workplace ??
-                namedWorkplace(
-                  title,
-                  posting.locations.map(({ name }) => name).join(" ")
-                ),
+              office && stated !== "hybrid" ? "onsite" : stated,
               description
             ),
       };

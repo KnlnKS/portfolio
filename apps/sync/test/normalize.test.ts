@@ -438,6 +438,8 @@ it("omits interest forms when hiring is paused but keeps regional exclusions", (
   const descriptions = [
     "NOTE: We are not currently hiring, but we are leaving this page up for the future.",
     "WE ARE NOT CURRENTLY HIRING ADDITIONAL NPs . IF YOU ARE INTERESTED IN JOINING, APPLY BELOW.",
+    "We are not currently hiring for this position.",
+    "Hiring for this role is currently paused.",
     "We are not currently hiring in Alaska.",
   ];
   expect(
@@ -446,4 +448,26 @@ it("omits interest forms when hiring is paused but keeps regional exclusions", (
       0
     )
   ).toHaveLength(1);
+});
+
+it("uses the required work site inside a broad remote region", () => {
+  const [job] = prepare(
+    [
+      posted({
+        locations: [unaddressed("Remote-US")],
+        description:
+          "Work Location: Onsite at Scott AFB, IL (This is not a remote position)",
+      }),
+    ],
+    0
+  );
+  expect(
+    normalized({
+      title: "Engineer - Hybrid - Fort Meade",
+      locations: [unaddressed("Remote-US")],
+      description: "Work Location: Onsite at Fort Meade, MD",
+    })?.workplace
+  ).toBe("hybrid");
+  expect(job?.seat).toStrictEqual([unaddressed("Scott AFB, IL")]);
+  expect(job?.workplace).toBe("onsite");
 });
