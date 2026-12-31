@@ -1,8 +1,8 @@
 {
   "name": "Xealth",
   "status": "private",
-  "description": "Connect your digital health vendors so doctors can order, deliver and monitor care from a single digital health integration platform.",
-  "describedBy": "xealth.com",
+  "description": "Xealth provides a platform for digital health, enabling clinicians to prescribe and monitor digital tools from within the EHR workflow.",
+  "describedBy": "threshold-ventures",
   "investors": [
     "threshold-ventures"
   ],

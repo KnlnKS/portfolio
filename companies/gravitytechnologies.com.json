@@ -6,7 +6,11 @@
   "investors": [
     "gv"
   ],
-  "searched": "2026-12-17",
+  "board": {
+    "ats": "zoho",
+    "board": "gravitytechnologies.zohorecruit.com/jobs/Careers"
+  },
+  "searched": "2026-12-31",
   "override": {
     "fallback": "private",
     "aliases": [

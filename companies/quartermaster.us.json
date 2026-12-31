@@ -1,0 +1,14 @@
+{
+  "name": "Quartermaster",
+  "status": "private",
+  "description": "Quartermaster is the maritime data and awareness company building a distributed network of working and commercial vessels to deliver real-time data and visibility into maritime activity worldwide.",
+  "describedBy": "insight-partners",
+  "investors": [
+    "insight-partners"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "quartermaster"
+  },
+  "searched": "2026-12-31"
+}

@@ -1,7 +1,7 @@
 {
   "name": "Dimely",
   "status": "private",
-  "description": "Financial operations platform, starting with contract-to-cash",
+  "description": "AI that does the accounting work between your contracts and your ERP",
   "describedBy": "y-combinator",
   "investors": [
     "y-combinator"

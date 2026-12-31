@@ -1,8 +1,9 @@
 {
-  "name": "Polygon",
+  "name": "Polygon Labs",
+  "slug": "polygon",
   "status": "public",
-  "description": "Polygon Labs is a global blockchain payments company building and operating infrastructure to move money instantly, reliably, and at internet scale, with the mission to move all money onchain. \n\nWe are building the Polygon Open Money Stack, an open and integrated stack of services and technologies to instantly and reliably move money anywhere, and put it to work. \n\nOur infrastructure has facilitated trillions of dollars in onchain value transfer and supported millions of transactions daily for some of the globe's largest banks, fintechs, enterprises, and consumer applications.",
-  "describedBy": "lightspeed",
+  "description": "Polygon is supporting developers to build and connect Ethereum-compatible Web3 applications.",
+  "describedBy": "softbank-vision-fund",
   "investors": [
     "lightspeed",
     "union-square-ventures",

@@ -1,8 +1,8 @@
 {
   "name": "Checkmarx",
   "status": "private",
-  "description": "Checkmarx is the Enterprise Application Security provider, offering the industry leading cloud-native platform, that builds DevSecTrust – Checkmarx OneTM.",
-  "describedBy": "insight-partners",
+  "description": "Checkmarx agentic application security software platform Combines Hybrid scanning, AI-powered agents, and unified risk intelligence across every attack surface",
+  "describedBy": "checkmarx.com",
   "investors": [
     "insight-partners",
     "salesforce-ventures"

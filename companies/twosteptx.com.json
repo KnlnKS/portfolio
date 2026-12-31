@@ -1,0 +1,13 @@
+{
+  "name": "Two Step Therapeutics",
+  "description": "TwoStep Therapeutics is a clinical-stage biotechnology company developing multi-specific targeted therapies for solid tumors. The company’s pipeline is built around its unique tumor-targeting peptide, PIP, which selectively binds several tumor-associated integrins. This multi-targeting feature enables PIP’s broad applicability to a wide range of tumor types and patient populations. TwoStep leverages this technology to develop targeted cancer therapies, including peptide-drug conjugates and radioligand therapies.",
+  "describedBy": "insight-partners",
+  "investors": [
+    "insight-partners"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "twosteptx"
+  },
+  "searched": "2026-12-31"
+}

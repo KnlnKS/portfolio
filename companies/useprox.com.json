@@ -1,7 +1,7 @@
 {
   "name": "Prox",
   "status": "private",
-  "description": "Robotics deployment for critical industries.",
+  "description": "We're building US-made actuators for robots.",
   "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
@@ -10,5 +10,5 @@
     "ats": "careers",
     "board": "https://useprox.com/join"
   },
-  "searched": "2026-12-26"
+  "searched": "2026-12-31"
 }

@@ -1,8 +1,8 @@
 {
   "name": "Spellbook",
   "status": "private",
-  "description": "Legal AI contract review & drafting",
-  "describedBy": "khosla-ventures",
+  "description": "Spellbook is AI-powered contract intelligence for legal teams.",
+  "describedBy": "threshold-ventures",
   "investors": [
     "khosla-ventures",
     "threshold-ventures"

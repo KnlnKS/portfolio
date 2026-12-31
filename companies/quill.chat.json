@@ -5,7 +5,7 @@
   "investors": [
     "index-ventures"
   ],
-  "searched": "2026-12-20",
+  "searched": "2026-12-31",
   "override": {
     "fallback": "acquired",
     "why": "Twitter acquired the Quill team in 2018, and quill.chat no longer resolves."

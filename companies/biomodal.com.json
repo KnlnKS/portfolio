@@ -6,11 +6,7 @@
     "sequoia",
     "gv"
   ],
-  "board": {
-    "ats": "greenhouse",
-    "board": "biomodal"
-  },
-  "searched": "2026-12-08",
+  "searched": "2026-12-31",
   "override": {
     "fallback": "private",
     "why": "Its site is live and it still sells its duet multiomics products, with no sale or shutdown reported."

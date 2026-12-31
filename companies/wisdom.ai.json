@@ -1,5 +1,6 @@
 {
-  "name": "Wisdom AI",
+  "name": "WisdomAI",
+  "slug": "wisdom-ai",
   "status": "private",
   "description": "WisdomAI is a generative AI conversational assistant to get expert-level insights from your business data.",
   "describedBy": "menlo-ventures",

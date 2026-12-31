@@ -1,8 +1,8 @@
 {
   "name": "Topos Bio",
   "status": "private",
-  "description": "Modeling proteins to develop therapeutics for neurodegenerative diseases.",
-  "describedBy": "neo",
+  "description": "Topos Bio provides AI-powered drug discovery targeting intrinsically disordered proteins",
+  "describedBy": "threshold-ventures",
   "investors": [
     "threshold-ventures",
     "neo"

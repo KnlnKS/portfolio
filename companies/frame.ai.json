@@ -1,6 +1,8 @@
 {
   "name": "Frame.ai",
   "status": "acquired",
+  "description": "HubSpot's Agent Hub is the home for every AI agent your business runs — across marketing, sales, and customer service, built on your CRM data.",
+  "describedBy": "frame.ai",
   "investors": [
     "firstmark"
   ],

@@ -5,12 +5,7 @@
   "investors": [
     "sequoia"
   ],
-  "board": {
-    "ats": "greenhouse",
-    "board": "pocketgems"
-  },
-  "guessed": true,
-  "searched": "2026-12-19",
+  "searched": "2026-12-31",
   "override": {
     "fallback": "private",
     "why": "Its site is live with current games and no sale or shutdown is reported."

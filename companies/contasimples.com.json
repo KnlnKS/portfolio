@@ -7,8 +7,8 @@
     "y-combinator"
   ],
   "board": {
-    "ats": "yc",
-    "board": "conta-simples"
+    "ats": "hosted",
+    "board": "contasimples.gupy.io"
   },
-  "searched": "2026-12-17"
+  "searched": "2026-12-31"
 }

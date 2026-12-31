@@ -1,8 +1,8 @@
 {
   "name": "SugarCRM",
   "status": "acquired",
-  "description": "Commercial open-source customer relationship management (CRM) software",
-  "describedBy": "nea",
+  "description": "SugarCRM is an open-source CRM solution.",
+  "describedBy": "threshold-ventures",
   "investors": [
     "threshold-ventures",
     "nea"

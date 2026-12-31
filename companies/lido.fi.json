@@ -1,8 +1,8 @@
 {
   "name": "Lido",
   "status": "private",
-  "description": "Lido is a provider of liquid staking solutions for staked assets and Ethereum. The platform lets users stake their assets for daily staking rewards. Users can stake any amount of tokens - no minimum. It issues synthetic native tokens for every Ethereum staked via its protocol, thereby enabling users to stake Ethereum and receive an asset of equalvalue which can be used in various DeFi applications to earn yield.",
-  "describedBy": "a16z",
+  "description": "Empowering and securing Ethereum since 2020",
+  "describedBy": "lido.fi",
   "investors": [
     "a16z",
     "paradigm"

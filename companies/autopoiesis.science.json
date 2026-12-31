@@ -1,8 +1,8 @@
 {
   "name": "Autopoiesis Sciences",
   "status": "private",
-  "description": "Autonomous scientific discovery. Building the architectures, training methods, and reasoning systems that give AI judgment.",
-  "describedBy": "autopoiesis.science",
+  "description": "Autopoiesis is building AI capable of autonomously performing scientific discovery.",
+  "describedBy": "threshold-ventures",
   "investors": [
     "threshold-ventures"
   ],

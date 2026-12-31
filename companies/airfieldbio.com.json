@@ -1,10 +1,11 @@
 {
-  "name": "Airfield",
+  "name": "Airfield Bio",
+  "slug": "airfield",
   "status": "private",
   "description": "Developing a bispecific antibody for the treatment of COPD.",
   "describedBy": "norwest",
   "investors": [
     "norwest"
   ],
-  "searched": "2026-12-17"
+  "searched": "2026-12-31"
 }

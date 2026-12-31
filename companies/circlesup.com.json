@@ -6,5 +6,9 @@
   "investors": [
     "zeev-ventures"
   ],
-  "searched": "2026-12-17"
+  "board": {
+    "ats": "careers",
+    "board": "https://circlesup.com/careers/"
+  },
+  "searched": "2026-12-31"
 }

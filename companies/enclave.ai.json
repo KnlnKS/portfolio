@@ -1,8 +1,8 @@
 {
   "name": "Enclave",
   "status": "private",
-  "description": "Enclave's AI security agents hunt for vulnerabilities in your code, pentest your apps, review PRs, and prove which findings are exploitable in your cloud.",
-  "describedBy": "enclave.ai",
+  "description": "AI-powered code security that triages the noise and catches the vulnerabilities that matter, allowing teams to ship secure code at AI speed.",
+  "describedBy": "threshold-ventures",
   "investors": [
     "8vc",
     "threshold-ventures"

@@ -8,8 +8,9 @@
     "y-combinator"
   ],
   "board": {
-    "ats": "yc",
+    "ats": "ashby",
     "board": "vela"
   },
-  "searched": "2026-12-17"
+  "guessed": true,
+  "searched": "2026-12-31"
 }

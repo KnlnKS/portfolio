@@ -2,9 +2,7 @@
   "name": "Comulate",
   "description": "Transforming insurance with AI",
   "describedBy": "neo",
-  "investors": [
-    "neo"
-  ],
+  "investors": [],
   "searched": "2026-12-21",
   "override": {
     "fallback": "private",

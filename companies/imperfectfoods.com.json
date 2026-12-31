@@ -1,11 +1,9 @@
 {
-  "name": "Misfits Market",
-  "slug": "imperfect-foods",
+  "name": "Imperfect Foods",
   "status": "acquired",
   "description": "Imperfect Foods - Get sustainable, affordable groceries delivered weekly to your door",
   "describedBy": "imperfectfoods.com",
   "investors": [
-    "insight-partners",
     "norwest",
     "firstmark"
   ],

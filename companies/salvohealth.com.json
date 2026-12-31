@@ -1,8 +1,8 @@
 {
   "name": "Salvo Health",
   "status": "private",
-  "description": "Salvo Health enables providers treating chronic GI and metabolic liver conditions to enable their practices and hospital departments to move from episodic appointments to offering continuous “wraparound care.”",
-  "describedBy": "salvohealth.com",
+  "description": "Salvo Health is a virtual health clinic focusing on specialty care for chronic GI conditions.",
+  "describedBy": "threshold-ventures",
   "investors": [
     "threshold-ventures",
     "felicis"

@@ -1,8 +1,9 @@
 {
-  "name": "Moonlake AI",
+  "name": "Moonlake",
+  "slug": "moonlake-ai",
   "status": "private",
-  "description": "Moonlake is a frontier AI lab building physics world models and simulation infrastructure to accelerate robot eval and deployment.",
-  "describedBy": "moonlakeai.com",
+  "description": "Moonlake is an applied AI research lab that lets anyone vibe code interactive worlds in minutes.",
+  "describedBy": "threshold-ventures",
   "investors": [
     "nventures",
     "threshold-ventures"

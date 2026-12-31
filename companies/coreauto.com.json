@@ -1,8 +1,8 @@
 {
   "name": "Core Automation",
   "status": "private",
-  "description": "If we're right, small teams with powerful AI systems will take on work that once required entire organizations. Much of the current conversation around AI assumes it will mostly help existing institutions operate more efficiently. We're excited by the larger shift: a world where far more people can pursue ambitious work without first building an organization or raising capital. A corner store with the logistical capabilities of a multinational corporation. A small workshop with demand from around the world. A project that starts in a group chat and grows far beyond its origins. We're building the research, systems, and operating model to make this possible for more people.",
-  "describedBy": "khosla-ventures",
+  "description": "Core Automation is building the world's most automated AI Lab by building systems that optimize and automate work, starting with research.",
+  "describedBy": "threshold-ventures",
   "investors": [
     "khosla-ventures",
     "nventures",

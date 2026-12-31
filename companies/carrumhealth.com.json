@@ -6,11 +6,10 @@
     "tiger-global"
   ],
   "board": {
-    "ats": "ashby",
-    "board": "carrum-health"
+    "ats": "hosted",
+    "board": "careers.kula.ai/carrum-health"
   },
-  "guessed": true,
-  "searched": "2026-12-25",
+  "searched": "2026-12-31",
   "override": {
     "fallback": "private",
     "why": "Included Health chose it as a partner in August 2026, and no sale is reported."

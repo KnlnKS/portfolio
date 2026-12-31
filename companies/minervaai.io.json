@@ -1,5 +1,7 @@
 {
   "name": "MinervaAI",
+  "description": "Minerva helps compliance teams automate AML screening and ongoing monitoring across sanctions, PEPs and adverse media while reducing false positives.",
+  "describedBy": "minervaai.io",
   "investors": [
     "firstmark"
   ],

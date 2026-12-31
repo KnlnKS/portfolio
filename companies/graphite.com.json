@@ -9,5 +9,9 @@
     "accel",
     "neo"
   ],
-  "searched": "2026-12-20"
+  "board": {
+    "ats": "ashby",
+    "board": "graphite"
+  },
+  "searched": "2026-12-31"
 }

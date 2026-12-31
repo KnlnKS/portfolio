@@ -1,10 +1,10 @@
 {
-  "name": "Wix.com",
+  "name": "Wix",
+  "slug": "wix-com",
   "status": "public",
   "description": "Build the business you have in mind on a platform trusted by millions. Hosting, business tools, domains and marketing built in. Try it for free.",
   "describedBy": "wix.com",
   "investors": [
-    "insight-partners",
     "bessemer"
   ],
   "searched": "2026-12-25"

@@ -1,0 +1,14 @@
+{
+  "name": "Dragonfly",
+  "slug": "dragonfly-com",
+  "description": "Dragonfly is a global investment firm. We back researchers and builders reinventing money and markets.",
+  "describedBy": "dragonfly.com",
+  "investors": [
+    "union-square-ventures"
+  ],
+  "board": {
+    "ats": "gem",
+    "board": "dragonfly-careers"
+  },
+  "searched": "2026-12-31"
+}

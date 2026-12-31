@@ -2,8 +2,10 @@
   "name": "Vela",
   "description": "Exegy is a provider of unified solutions across the capital markets ecosystem. Learn more about our award-winning products.",
   "describedBy": "tradevela.com",
-  "investors": [],
-  "searched": "2026-12-20",
+  "investors": [
+    "insight-partners"
+  ],
+  "searched": "2026-12-31",
   "override": {
     "fallback": "acquired",
     "why": "Vela (trading technology) was acquired by SS&C, and tradevela.com no longer loads over a secure connection; this is from memory and not verified live."

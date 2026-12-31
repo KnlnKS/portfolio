@@ -12,9 +12,9 @@
   "searched": "2026-12-13",
   "override": {
     "fallback": "private",
-    "why": "Leland operates a coaching marketplace. Its Coaches department recruits contract coaches for the marketplace. Staff jobs and internships are listed separately.",
     "departments": [
       "-Coaches"
-    ]
+    ],
+    "why": "Leland operates a coaching marketplace. Its Coaches department recruits contract coaches for the marketplace. Staff jobs and internships are listed separately."
   }
 }

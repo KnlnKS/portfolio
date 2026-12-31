@@ -1,8 +1,8 @@
 {
   "name": "ChangeEngine",
   "status": "private",
-  "description": "AI employee communication software for HR and internal comms teams. Send across email, Slack/Teams and SMS, automate journeys off your HRIS, and build an AI-native intranet.",
-  "describedBy": "changeengine.com",
+  "description": "ChangeEngine uses AI to automate and personalize internal communications to elevate employee experience.",
+  "describedBy": "threshold-ventures",
   "investors": [
     "threshold-ventures"
   ],

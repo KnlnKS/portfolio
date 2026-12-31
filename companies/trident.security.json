@@ -1,8 +1,8 @@
 {
   "name": "Trident",
   "status": "private",
-  "description": "Autonomous offensive security agents. The best defense is offense",
-  "describedBy": "y-combinator",
+  "description": "Trident Security is an AI-powered platform for continuous web and API penetration testing and cloud attack-path analysis across AWS, Azure, and GCP.",
+  "describedBy": "trident.security",
   "investors": [
     "y-combinator"
   ],

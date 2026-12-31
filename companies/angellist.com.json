@@ -1,8 +1,8 @@
 {
   "name": "AngelList",
   "status": "private",
-  "description": "How GPs manage their funds, investors invest in startups, and capital moves between them.",
-  "describedBy": "angellist.com",
+  "description": "AngelList is a network for startups, angel investors, and job-seekers looking to work at startups.",
+  "describedBy": "threshold-ventures",
   "investors": [
     "gv",
     "threshold-ventures"

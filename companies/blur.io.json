@@ -1,5 +1,7 @@
 {
   "name": "Blur",
+  "description": "The blur.io website has closed. Withdraw ETH from your Blur Pool balance and close out open Blend loans.",
+  "describedBy": "blur.io",
   "investors": [
     "paradigm"
   ],

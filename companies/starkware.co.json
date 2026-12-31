@@ -1,8 +1,8 @@
 {
   "name": "StarkWare",
   "status": "private",
-  "description": "StarkWare brings scalability and privacy to blockchains with zero-knowledge STARK proofs. It is a permissionless, decentralized ZK-Rollup operating as an L2 network over Ethereum. And it achieves scale while preserving the security of L1 Ethereum by producing STARK proofs off-chain and verifying those proofs on-chain.",
-  "describedBy": "sequoia",
+  "description": "StarkWare develops zero-knowledge technology and contributes to Starknet. Founded by co-inventors of STARKs, we work on scale, privacy and quantum security.",
+  "describedBy": "starkware.co",
   "investors": [
     "sequoia",
     "coatue",

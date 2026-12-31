@@ -1,5 +1,6 @@
 {
   "name": "Ambral",
+  "slug": "measuredintelligence-ai",
   "status": "private",
   "description": "Evaluate, fine-tune, and serve AI models on your workloads.",
   "describedBy": "y-combinator",
@@ -10,5 +11,5 @@
     "ats": "ashby",
     "board": "ambral"
   },
-  "searched": "2026-12-30"
+  "searched": "2026-12-31"
 }

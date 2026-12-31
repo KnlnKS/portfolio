@@ -6,5 +6,9 @@
   "investors": [
     "lightspeed"
   ],
-  "searched": "2026-12-17"
+  "board": {
+    "ats": "smartrecruiters",
+    "board": "vegrow"
+  },
+  "searched": "2026-12-31"
 }

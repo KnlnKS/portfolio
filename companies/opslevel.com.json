@@ -1,8 +1,8 @@
 {
   "name": "OpsLevel",
   "status": "private",
-  "description": "OpsLevel is the engine that runs your software factory, with catalog context, agentic workflows, and guardrails that bring in people when it matters.",
-  "describedBy": "opslevel.com",
+  "description": "OpsLevel is the internal developer portal for teams to own, operate, and understand their production infrastructure.",
+  "describedBy": "threshold-ventures",
   "investors": [
     "threshold-ventures"
   ],

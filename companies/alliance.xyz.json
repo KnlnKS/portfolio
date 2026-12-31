@@ -1,7 +1,8 @@
 {
-  "name": "Alliance",
-  "description": "We help frontier tech startups reach product-market fit. $600k funding. Demo Day in NYC. Interview invites sent within 1 week. Apply in under 20 minutes.",
-  "describedBy": "alliance.xyz",
+  "name": "Alliance DAO",
+  "slug": "alliance",
+  "description": "Alliance DAO is an accelerator for crypto founders to start and grow their companies.",
+  "describedBy": "initialized",
   "investors": [
     "initialized"
   ],

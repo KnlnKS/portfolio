@@ -3,8 +3,10 @@
   "status": "private",
   "description": "Discover how agentic AI in IT operations helps teams reduce response times & improve incident management. Start your transformation now!",
   "describedBy": "velocity.tech",
-  "investors": [],
-  "searched": "2026-12-20",
+  "investors": [
+    "insight-partners"
+  ],
+  "searched": "2026-12-31",
   "override": {
     "status": "acquired",
     "why": "BigPanda acquired Velocity in November 2025, and velocity.tech forwards to bigpanda.io."

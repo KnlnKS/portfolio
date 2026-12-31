@@ -1,8 +1,8 @@
 {
   "name": "Parasail",
   "status": "private",
-  "description": "Parasail is the inference cloud for AI-native startups. Run any open model with production reliability, flexible scaling, and per-token pricing.",
-  "describedBy": "parasail.io",
+  "description": "Parasail is the first AI Deployment Network built for the new era of open and scalable AI.",
+  "describedBy": "threshold-ventures",
   "investors": [
     "threshold-ventures"
   ],
