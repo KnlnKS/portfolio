@@ -1,0 +1,542 @@
+Investor,Comparison,Alternative name,Alternative host,Firm label,Current name,Current host,Host check,Evidence
+a16z,Different host,Aleo,aleo.org,,Aleo,provable.com,Present,https://jobs.a16z.com/companies
+a16z,Different host,Amca,amca.co,,Amca,amca.com,Absent,https://jobs.a16z.com/companies
+a16z,Different host,Aradigm,rxcure.com,,Aradigm,aradigmhealth.com,Absent,https://jobs.a16z.com/companies
+a16z,Different host,Armadin,linkedin.com,,Armadin,armadin.com,Absent,https://jobs.a16z.com/companies
+a16z,Different host,ASI,airspace-intelligence.com,,ASI,asi.com,Present,https://jobs.a16z.com/companies
+a16z,Different host,Bastion,bastion.com,,Bastion,bastion.io,Present,https://jobs.a16z.com/companies
+a16z,Different host,Begun,askethos.com,,Begun,app.begun.com,Absent,https://jobs.a16z.com/companies
+a16z,Different host,Belisar,pryzm.io,,Belisar,belisar.com,Absent,https://jobs.a16z.com/companies
+a16z,Different host,Black Forest Labs,blackforestlabs.ai,,Black Forest Labs,bfl.ai,Absent,https://jobs.a16z.com/companies
+a16z,Different host,Boltz,boltz.bio,,Boltz,boltz.com,Absent,https://jobs.a16z.com/companies
+a16z,Different host,Bounce,usebounce.com,,Bounce,bounce.com,Absent,https://jobs.a16z.com/companies
+a16z,Different host,CFO.ai,runway.cfo.ai,,CFO.ai,cfo.ai,Absent,https://jobs.a16z.com/companies
+a16z,Different host,Chestnut,chestnutfi.com,,Chestnut,chestnutai.com,Absent,https://jobs.a16z.com/companies
+a16z,Different host,Cognition,cognition-labs.com,,Cognition,cognition.com,Absent,https://jobs.a16z.com/companies
+a16z,Different host,Command Zero,cmdzero.io,,Command Zero,commandzero.ai,Absent,https://jobs.a16z.com/companies
+a16z,Different host,Concourse,concourse.co,,Concourse,concourse.ai,Absent,https://jobs.a16z.com/companies
+a16z,Different host,ConductorAI,conductorai.co,,ConductorAI,conductorai.com,Absent,https://jobs.a16z.com/companies
+a16z,Different host,Crux,cruxclimate.com,,Crux,crux.com,Absent,https://jobs.a16z.com/companies
+a16z,Different host,Daze,daze.nyc,,Daze,daze.chat,Absent,https://jobs.a16z.com/companies
+a16z,Different host,Deel,letsdeel.com,,Deel,deel.com,Absent,https://jobs.a16z.com/companies
+a16z,Different host,Equals,equals.app,,Equals,equals.com,Absent,https://jobs.a16z.com/companies
+a16z,Different host,Faraway,faraway.gg,,Faraway,faraway.com,Absent,https://jobs.a16z.com/companies
+a16z,Different host,Fenris Games,eveonline.com,,Fenris Games,fenris.com,Absent,https://jobs.a16z.com/companies
+a16z,Different host,Formal,joinformal.com,,Formal,formal.ai,Absent,https://jobs.a16z.com/companies
+a16z,Different host,Glorify,glorify-app.com,,Glorify,glorify.global,Absent,https://jobs.a16z.com/companies
+a16z,Different host,Greenlight,greenlightcard.com,,Greenlight,greenlight.com,Absent,https://jobs.a16z.com/companies
+a16z,Different host,Gym Class VR,gymclassvr.com,,Gym Class VR,gymclass.com,Absent,https://jobs.a16z.com/companies
+a16z,Different host,IFTTT,ifttt.com,,IFTTT,ifttt.ai,Absent,https://jobs.a16z.com/companies
+a16z,Different host,Inventa,inventa.shop,,Inventa,inventa.com.br,Present,https://jobs.a16z.com/companies
+a16z,Different host,Kaon,echo.bio,,Kaon,kaon.bio,Absent,https://jobs.a16z.com/companies
+a16z,Different host,Lightfield,lightfield.app,,Lightfield,lightfield.com,Absent,https://jobs.a16z.com/companies
+a16z,Different host,Linq,buy.linqapp.com,,Linq,linqapp.com,Absent,https://jobs.a16z.com/companies
+a16z,Different host,Longitude Labs,meridian.ai,,Longitude Labs,longitudelabs.com,Absent,https://jobs.a16z.com/companies
+a16z,Different host,Lumi Interactive,lumiinteractive.com,,Lumi Interactive,playkinderworld.com,Absent,https://jobs.a16z.com/companies
+a16z,Different host,Lumos,lumosidentity.com,,Lumos,lumos.com,Absent,https://jobs.a16z.com/companies
+a16z,Different host,Manifest,manifestapp.xyz,,Manifest,manifest.sh,Absent,https://jobs.a16z.com/companies
+a16z,Different host,Matik,matik.io,,Matik,matik.ai,Absent,https://jobs.a16z.com/companies
+a16z,Different host,Mayvenn,mayvenn.com,,Mayvenn,shop.mayvenn.com,Absent,https://jobs.a16z.com/companies
+a16z,Different host,Mem,mem.ai,,Mem,get.mem.ai,Absent,https://jobs.a16z.com/companies
+a16z,Different host,Moment,withmoment.com,,Moment,moment.com,Absent,https://jobs.a16z.com/companies
+a16z,Different host,NX,nx.app,,NX,nx.dev,Absent,https://jobs.a16z.com/companies
+a16z,Different host,Ornn,ornnai.com,,Ornn,ornn.com,Absent,https://jobs.a16z.com/companies
+a16z,Different host,Palmstreet,palmstreet.app,,Palmstreet,palmstreet.com,Absent,https://jobs.a16z.com/companies
+a16z,Different host,PartyDAO,party.app,,PartyDAO,partybid.app,Absent,https://jobs.a16z.com/companies
+a16z,Different host,Periodic Labs,periodiclabs.ai,,Periodic Labs,periodic.com,Absent,https://jobs.a16z.com/companies
+a16z,Different host,Petual,petual.ai,,Petual,petual.com,Absent,https://jobs.a16z.com/companies
+a16z,Different host,Phantom,phantom.app,,Phantom,phantom.com,Absent,https://jobs.a16z.com/companies
+a16z,Different host,PilotGPT,mora.com,,PilotGPT,pilotgpt.com,Absent,https://jobs.a16z.com/companies
+a16z,Different host,problems,beeps.dev,,problems,problems.dev,Absent,https://jobs.a16z.com/companies
+a16z,Different host,Promise,promisestudios.com,,Promise,promise.ai,Absent,https://jobs.a16z.com/companies
+a16z,Different host,Roebling,roebling.co,,Roebling,roebling.com,Absent,https://jobs.a16z.com/companies
+a16z,Different host,Rutter,rutterapi.com,,Rutter,rutter.com,Absent,https://jobs.a16z.com/companies
+a16z,Different host,Rye,rye.com,,Rye,rye.store,Present,https://jobs.a16z.com/companies
+a16z,Different host,Salt AI,getsalt.ai,,Salt AI,salt.ai,Absent,https://jobs.a16z.com/companies
+a16z,Different host,Segura,sejasegura.ai,,Segura,segura.ai,Absent,https://jobs.a16z.com/companies
+a16z,Different host,Stacker,stackerhq.com,,Stacker,stacker.ai,Present,https://jobs.a16z.com/companies
+a16z,Different host,Stoik,stoik.io,,Stoik,stoik.com,Absent,https://jobs.a16z.com/companies
+a16z,Different host,Stuut,stuut.co,,Stuut,stuut.ai,Absent,https://jobs.a16z.com/companies
+a16z,Different host,SuperApp,instabase.com,,SuperApp,superapp.chat,Present,https://jobs.a16z.com/companies
+a16z,Different host,Tako,usetako.com,,Tako,tako.ai,Absent,https://jobs.a16z.com/companies
+a16z,Different host,Titan,titanvest.com,,Titan,titan.com,Absent,https://jobs.a16z.com/companies
+a16z,Different host,Tlon,tlon.io,,Tlon,urbit.org,Absent,https://jobs.a16z.com/companies
+a16z,Different host,Tomorrow Health,tomorrowhealth.com,,Tomorrow Health,home.tomorrowhealth.com,Absent,https://jobs.a16z.com/companies
+a16z,Different host,Vesta,usevesta.com,,Vesta,vesta.com,Absent,https://jobs.a16z.com/companies
+a16z,Different host,XMTP Labs,xmtp.org,,XMTP Labs,xmtp.com,Present,https://jobs.a16z.com/companies
+a16z,Different host,Zipline,flyzipline.com,,Zipline,zipline.com,Absent,https://jobs.a16z.com/companies
+a16z,Host only,XMTP,xmtp.com,,XMTP Labs,xmtp.com,Absent,https://jobs.a16z.com/companies
+a16z,Investor,Andreessen Horowitz,a16z.com,,,,Absent,https://jobs.a16z.com/companies
+a16z,Unmatched,Battlebound,battlebound.io,,,,Absent,https://jobs.a16z.com/companies
+a16z,Unmatched,Calder,calder.ai,,,,Absent,https://jobs.a16z.com/companies
+a16z,Unmatched,CCP,ccpgames.com,,,,Absent,https://jobs.a16z.com/companies
+a16z,Unmatched,Covenant,covenant.com,,,,Present,https://jobs.a16z.com/companies
+a16z,Unmatched,Fei,,,,,,https://jobs.a16z.com/companies
+a16z,Unmatched,KIKI World,kiki.world,,,,Absent,https://jobs.a16z.com/companies
+a16z,Unmatched,Miden,miden.xyz,,,,Absent,https://jobs.a16z.com/companies
+a16z,Unmatched,PLAI Labs,plailabs.com,,,,Absent,https://jobs.a16z.com/companies
+a16z,Unmatched,PROOF,docs.proof.xyz,,,,Absent,https://jobs.a16z.com/companies
+a16z,Unmatched,RLY Network Association,rly.network,,,,Absent,https://jobs.a16z.com/companies
+a16z,Unmatched,The Better Money Company,bettermoney.com,,,,Absent,https://jobs.a16z.com/companies
+a16z,Unmatched,Towns,towns.com,,,,Present,https://jobs.a16z.com/companies
+a16z,Unmatched,World,world.org,,,,Present,https://jobs.a16z.com/companies
+a16z,Unmatched,Zcash Open Development Lab,zodl.com,,,,Present,https://jobs.a16z.com/companies
+atomico,Different host,Attentive,attentivemobile.com,Current,Attentive,attentive.com,Absent,https://atomico.com/partners/attentive
+atomico,Different host,CADDi,us.caddi.com,Current,CADDi,caddi.com,Absent,https://atomico.com/partners/caddi
+atomico,Different host,Healx,healx.io,Current,Healx,healx.ai,Absent,https://atomico.com/partners/healx
+atomico,Host only,Ankar,ankar.ai,Current,Ankar AI,ankar.ai,Present,https://atomico.com/partners/ankar
+atomico,Host only,Job&Talent,jobandtalent.com,Current,Jobandtalent,jobandtalent.com,Present,https://atomico.com/partners/jobandtalent
+atomico,Host only,Pactum,pactum.com,Current,Pactum Ai,pactum.com,Present,https://atomico.com/partners/pactum
+atomico,Host only,Pelago,pelagohealth.com,Current,Pelago Health,pelagohealth.com,Present,https://atomico.com/partners/pelago
+atomico,Host only,Perk,travelperk.com,Current,TravelPerk,travelperk.com,Absent,https://atomico.com/partners/perk
+atomico,Host only,StarkWare Industries,starkware.co,Current,StarkWare,starkware.co,Present,https://atomico.com/partners/starkware-industries
+atomico,Unmatched,6wunderkinder,,Exited,,,,https://atomico.com/partners/6wunderkinder
+atomico,Unmatched,Abacum,abacum.io,Current,,,Redirect to abacum.ai,https://atomico.com/partners/abacum
+atomico,Unmatched,Aplo,sheeldmarket.com,Exited,,,Absent,https://atomico.com/partners/aplo
+atomico,Unmatched,arculus,arculus.de,Exited,,,Absent,https://atomico.com/partners/arculus
+atomico,Unmatched,Automation Hero,automationhero.ai,Exited,,,Absent,https://atomico.com/partners/automation-hero
+atomico,Unmatched,Bird,messagebird.com,Current,,,Redirect to bird.com,https://atomico.com/partners/bird
+atomico,Unmatched,Bossa Studios,bossastudios.com,Current,,,200 on same host,https://atomico.com/partners/bossa-studios
+atomico,Unmatched,Chemist Direct,chemistdirect.co.uk,Exited,,,Absent,https://atomico.com/partners/chemist-direct
+atomico,Unmatched,ClaimSorted,claimsorted.com,Current,,,Present,https://atomico.com/partners/claimsorted
+atomico,Unmatched,Clutter,clutter.com,Exited,,,Present,https://atomico.com/partners/clutter
+atomico,Unmatched,Commsor,commsor.com,Exited,,,Present,https://atomico.com/partners/commsor
+atomico,Unmatched,Compass,compass.com,Exited,,,Present,https://atomico.com/partners/compass
+atomico,Unmatched,Connect Parts,connectparts.com.br,Current,,,Unavailable,https://atomico.com/partners/connect-parts
+atomico,Unmatched,DRIVETRIBE,drivetribe.com,Current,,,200 on same host,https://atomico.com/partners/drivetribe
+atomico,Unmatched,EVRYTHNG,evrythng.com,Current,,,Present,https://atomico.com/partners/evrythng
+atomico,Unmatched,FabricNano,fabricnano.com,Current,,,200 on same host,https://atomico.com/partners/fabricnano
+atomico,Unmatched,FarmDrop,farmdrop.com,Exited,,,Absent,https://atomico.com/partners/farmdrop
+atomico,Unmatched,Fat Llama,fatllama.com,Exited,,,Present,https://atomico.com/partners/fat-llama
+atomico,Unmatched,fon,fon.com,Exited,,,Absent,https://atomico.com/partners/fon
+atomico,Unmatched,Gengo,gengo.com,Exited,,,Absent,https://atomico.com/partners/gengo
+atomico,Unmatched,Graphcore,graphcore.ai,Exited,,,Present,https://atomico.com/partners/graphcore
+atomico,Unmatched,Hailo,free-now.com,Exited,,,Absent,https://atomico.com/partners/hailo
+atomico,Unmatched,iBoxChain,iboxchain.my,Current,,,Unavailable,https://atomico.com/partners/iboxchain
+atomico,Unmatched,Infarm,infarm.com,Exited,,,Absent,https://atomico.com/partners/infarm
+atomico,Unmatched,Jawbone,jawbone.com,Exited,,,Absent,https://atomico.com/partners/jawbone
+atomico,Unmatched,Katana,katanamrp.com,Current,,,200 on same host,https://atomico.com/partners/katana
+atomico,Unmatched,Kheiron Medical,kheironmed.com,Exited,,,Absent,https://atomico.com/partners/kheiron-medical
+atomico,Unmatched,Knewton,knewton.com,Exited,,,Present,https://atomico.com/partners/knewton
+atomico,Unmatched,Koru Kids,korukids.co.uk,Current,,,200 on same host,https://atomico.com/partners/koru-kids
+atomico,Unmatched,Last.fm,last.fm,Exited,,,Absent,https://atomico.com/partners/lastfm
+atomico,Unmatched,Lilium,lilium.com,Exited,,,Absent,https://atomico.com/partners/lilium
+atomico,Unmatched,Mapillary,mapillary.com,Exited,,,Absent,https://atomico.com/partners/mapillary
+atomico,Unmatched,Miramis Technologies,miramis.co,Current,,,200 on same host,https://atomico.com/partners/miramis-technologies
+atomico,Unmatched,NFTPort,nftport.xyz,Current,,,Unavailable,https://atomico.com/partners/nftport
+atomico,Unmatched,OneTwoTrip,onetwotrip.com,Current,,,200 on same host,https://atomico.com/partners/onetwotrip
+atomico,Unmatched,Onna,onna.com,Exited,,,Absent,https://atomico.com/partners/onna
+atomico,Unmatched,Ontruck,ontruck.com,Current,,,200 on same host,https://atomico.com/partners/ontruck
+atomico,Unmatched,Opna,opna.earth,Current,,,Unavailable,https://atomico.com/partners/opna
+atomico,Unmatched,Peakon,peakon.com,Exited,,,Absent,https://atomico.com/partners/peakon
+atomico,Unmatched,Pedidos Ya,pedidosya.com,Exited,,,Absent,https://atomico.com/partners/pedidos-ya
+atomico,Unmatched,Pipedrive,pipedrive.com,Exited,,,Present,https://atomico.com/partners/pipedrive
+atomico,Unmatched,Qatalog,qatalog.com,Exited,,,Absent,https://atomico.com/partners/qatalog
+atomico,Unmatched,Quid,netbasequid.com,Exited,,,Absent,https://atomico.com/partners/quid
+atomico,Unmatched,Quipper,quipper.com,Exited,,,Absent,https://atomico.com/partners/quipper
+atomico,Unmatched,Rdio,,Exited,,,,https://atomico.com/partners/rdio
+atomico,Unmatched,REKKI,rekki.com,Current,,,200 on same host,https://atomico.com/partners/rekki
+atomico,Unmatched,Rovio,rovio.com,Exited,,,Present,https://atomico.com/partners/rovio
+atomico,Unmatched,Skype,skype.com,Exited,,,Present,https://atomico.com/partners/skype
+atomico,Unmatched,SmartNews,smartnews.com,Current,,,200 on same host,https://atomico.com/partners/smartnews
+atomico,Unmatched,Spacemaker,spacemakerai.com,Exited,,,Absent,https://atomico.com/partners/spacemaker
+atomico,Unmatched,Streetbees,streetbees.com,Exited,,,Absent,https://atomico.com/partners/streetbees
+atomico,Unmatched,Supercell,supercell.com,Exited,,,Present,https://atomico.com/partners/supercell
+atomico,Unmatched,Teatime Games,teatime.games,Exited,,,Absent,https://atomico.com/partners/teatime-games
+atomico,Unmatched,Teralytics,teralytics.net,Current,,,200 on same host,https://atomico.com/partners/teralytics
+atomico,Unmatched,TestGorilla,testgorilla.com,Current,,,200 on same host,https://atomico.com/partners/testgorilla
+atomico,Unmatched,The Climate Corporation,,Exited,,,,https://atomico.com/partners/the-climate-corporation
+atomico,Unmatched,Truecaller,truecaller.com,Exited,,,Present,https://atomico.com/partners/truecaller
+atomico,Unmatched,Vaayu,vaayu.tech,Current,,,200 on same host,https://atomico.com/partners/vaayu
+atomico,Unmatched,Viagogo,viagogo.com,Exited,,,Present,https://atomico.com/partners/viagogo
+atomico,Unmatched,Wolt,wolt.com,Exited,,,Present,https://atomico.com/partners/wolt
+atomico,Unmatched,Xobni,,Exited,,,,https://atomico.com/partners/xobni
+atomico,Unmatched,Y42,y42.com,Exited,,,Present,https://atomico.com/partners/y42
+conviction,Unmatched,Collate,,,,,,https://www.conviction.com/jobs
+conviction,Unmatched,Latent Health,,,,,,https://www.conviction.com/jobs
+conviction,Unmatched,Nova,,,,,,https://www.conviction.com/jobs
+conviction,Unmatched,Worktrace,,,,,,https://www.conviction.com/jobs
+dragonfly,Different host,Afriex,afriexapp.com,,Afriex,afriex.com,Absent,https://jobs.dragonfly.com/companies
+dragonfly,Different host,Artemis,artemisanalytics.com,,Artemis,artemis.ai,Absent,https://jobs.dragonfly.com/companies
+dragonfly,Different host,Compound Labs,compound.finance,,Compound Labs,compound.xyz,Absent,https://jobs.dragonfly.com/companies
+dragonfly,Different host,Crusoe,crusoeenergy.com,,Crusoe,crusoe.ai,Absent,https://jobs.dragonfly.com/companies
+dragonfly,Different host,Flashbots,flashbots.net,,Flashbots,docs.flashbots.net,Present,https://jobs.dragonfly.com/companies
+dragonfly,Different host,Gelato,gelato.network,,Gelato,gelato.cloud,Absent,https://jobs.dragonfly.com/companies
+dragonfly,Different host,Matter Labs,matter-labs.io,,Matter Labs,matterlabs.com,Absent,https://jobs.dragonfly.com/companies
+dragonfly,Different host,MegaETH,megaeth.systems,,MegaEth,megaeth.com,Absent,https://jobs.dragonfly.com/companies
+dragonfly,Different host,MyPrize,myprize.us,,MyPrize,myprize.com,Present,https://jobs.dragonfly.com/companies
+dragonfly,Different host,Parcl,parcl.co,,Parcl,parcllabs.com,Absent,https://jobs.dragonfly.com/companies
+dragonfly,Different host,Rain,raincards.xyz,,Rain,rain.xyz,Absent,https://jobs.dragonfly.com/companies
+dragonfly,Different host,Utorg,utorg.pro,,Utorg,utorg.com,Absent,https://jobs.dragonfly.com/companies
+dragonfly,Host only,1Inch,1inch.com,,1inch Network,1inch.com,Present,https://jobs.dragonfly.com/companies
+dragonfly,Host only,Apex,apex.exchange,,ApeX Protocol,apex.exchange,Present,https://jobs.dragonfly.com/companies
+dragonfly,Host only,Aptos Labs,aptoslabs.com,,Aptos,aptoslabs.com,Present,https://jobs.dragonfly.com/companies
+dragonfly,Host only,August (Prev. Fractal),augustdigital.io,,August,augustdigital.io,Present,https://jobs.dragonfly.com/companies
+dragonfly,Host only,Celo Foundation,celo.org,,Celo,celo.org,Present,https://jobs.dragonfly.com/companies
+dragonfly,Host only,Dune,dune.com,,Dune Analytics,dune.com,Present,https://jobs.dragonfly.com/companies
+dragonfly,Host only,Ethena Labs,ethena.fi,,Ethena,ethena.fi,Present,https://jobs.dragonfly.com/companies
+dragonfly,Host only,Exo Labs,exolabs.net,,Exo,exolabs.net,Present,https://jobs.dragonfly.com/companies
+dragonfly,Host only,Hopscotch Research,hopscotch.trade,,Hopscotch,hopscotch.trade,Present,https://jobs.dragonfly.com/companies
+dragonfly,Host only,LI.FI,li.fi,,Li.Finance,li.fi,Present,https://jobs.dragonfly.com/companies
+dragonfly,Host only,Optimism Foundation,optimism.io,,Optimism,optimism.io,Present,https://jobs.dragonfly.com/companies
+dragonfly,Host only,Orderly Network,orderly.network,,Orderly,orderly.network,Present,https://jobs.dragonfly.com/companies
+dragonfly,Host only,Polygon Labs,polygon.technology,,Polygon,polygon.technology,Present,https://jobs.dragonfly.com/companies
+dragonfly,Host only,Saffron Finance,saffron.finance,,Saffron,saffron.finance,Present,https://jobs.dragonfly.com/companies
+dragonfly,Host only,Typesafe AI,typesafe.ai,,Typesafe,typesafe.ai,Present,https://jobs.dragonfly.com/companies
+dragonfly,Host only,UMA,uma.xyz,,UMA Protocol,uma.xyz,Present,https://jobs.dragonfly.com/companies
+dragonfly,Missing host in connector,Coin Metrics,coinmetrics.io,,Coin Metrics,,Absent,https://jobs.dragonfly.com/companies
+dragonfly,Unmatched,Agora Space,agora.space,,,,Absent,https://jobs.dragonfly.com/companies
+dragonfly,Unmatched,Aurigami,aurigami.finance,,,,Absent,https://jobs.dragonfly.com/companies
+dragonfly,Unmatched,Ava Labs,avalabs.org,,,,Present,https://jobs.dragonfly.com/companies
+dragonfly,Unmatched,BloXroute Labs,bloxroute.com,,,,Present,https://jobs.dragonfly.com/companies
+dragonfly,Unmatched,Category Labs,category.xyz,,,,Present,https://jobs.dragonfly.com/companies
+dragonfly,Unmatched,Cega,cega.fi,,,,Absent,https://jobs.dragonfly.com/companies
+dragonfly,Unmatched,Cosmos,cosmos.network,,,,Present,https://jobs.dragonfly.com/companies
+dragonfly,Unmatched,DerivaDEX,derivadex.com,,,,Absent,https://jobs.dragonfly.com/companies
+dragonfly,Unmatched,Eigen Labs,eigenlabs.org,,,,Absent,https://jobs.dragonfly.com/companies
+dragonfly,Unmatched,Ejara,ejara.io,,,,Absent,https://jobs.dragonfly.com/companies
+dragonfly,Unmatched,Element,element.market,,,,Absent,https://jobs.dragonfly.com/companies
+dragonfly,Unmatched,Elwood Technologies,elwood.io,,,,Absent,https://jobs.dragonfly.com/companies
+dragonfly,Unmatched,Encode Club,encode.club,,,,Absent,https://jobs.dragonfly.com/companies
+dragonfly,Unmatched,Entropy,entropy.xyz,,,,Present,https://jobs.dragonfly.com/companies
+dragonfly,Unmatched,Fantasy Top,fantasy.top,,,,Absent,https://jobs.dragonfly.com/companies
+dragonfly,Unmatched,Florida Street,floridastreet.xyz,,,,Absent,https://jobs.dragonfly.com/companies
+dragonfly,Unmatched,GrowYourBase,growyourbase.co,,,,Absent,https://jobs.dragonfly.com/companies
+dragonfly,Unmatched,IRISnet,irisnet.org,,,,Absent,https://jobs.dragonfly.com/companies
+dragonfly,Unmatched,Iron Fish,ironfish.network,,,,Present,https://jobs.dragonfly.com/companies
+dragonfly,Unmatched,Lava Labs,lavalabs.gg,,,,Absent,https://jobs.dragonfly.com/companies
+dragonfly,Unmatched,Levana Protocol,levana.finance,,,,Absent,https://jobs.dragonfly.com/companies
+dragonfly,Unmatched,Level,level.money,,,,Absent,https://jobs.dragonfly.com/companies
+dragonfly,Unmatched,LI.FI,li.finance,,,,Absent,https://jobs.dragonfly.com/companies
+dragonfly,Unmatched,Mana,mana.ai,,,,Absent,https://jobs.dragonfly.com/companies
+dragonfly,Unmatched,Maple Finance,maple.finance,,,,Absent,https://jobs.dragonfly.com/companies
+dragonfly,Unmatched,Matrixport,matrixport.com,,,,Present,https://jobs.dragonfly.com/companies
+dragonfly,Unmatched,Megapot,megapot.io,,,,Absent,https://jobs.dragonfly.com/companies
+dragonfly,Unmatched,MetaverseGo,metaversego.gg,,,,Absent,https://jobs.dragonfly.com/companies
+dragonfly,Unmatched,Mina,minaprotocol.com,,,,Absent,https://jobs.dragonfly.com/companies
+dragonfly,Unmatched,Morph,morphl2.io,,,,Absent,https://jobs.dragonfly.com/companies
+dragonfly,Unmatched,MyShell,myshell.ai,,,,Absent,https://jobs.dragonfly.com/companies
+dragonfly,Unmatched,NEAR,near.org,,,,Present,https://jobs.dragonfly.com/companies
+dragonfly,Unmatched,notional-xyz,notional.xyz,,,,Absent,https://jobs.dragonfly.com/companies
+dragonfly,Unmatched,Numerai,numer.ai,,,,Present,https://jobs.dragonfly.com/companies
+dragonfly,Unmatched,o1Labs,o1labs.org,,,,Present,https://jobs.dragonfly.com/companies
+dragonfly,Unmatched,Oasis Labs,oasislabs.com,,,,Present,https://jobs.dragonfly.com/companies
+dragonfly,Unmatched,OP Labs,oplabs.co,,,,Absent,https://jobs.dragonfly.com/companies
+dragonfly,Unmatched,OPEN,op3n.world,,,,Absent,https://jobs.dragonfly.com/companies
+dragonfly,Unmatched,Opyn,opyn.co,,,,Present,https://jobs.dragonfly.com/companies
+dragonfly,Unmatched,PartyDAO,party.app,,,,Absent,https://jobs.dragonfly.com/companies
+dragonfly,Unmatched,Permian Labs,permianlabs.xyz,,,,Absent,https://jobs.dragonfly.com/companies
+dragonfly,Unmatched,Perpl,perpl.xyz,,,,Absent,https://jobs.dragonfly.com/companies
+dragonfly,Unmatched,PoolTogether,pooltogether.com,,,,Absent,https://jobs.dragonfly.com/companies
+dragonfly,Unmatched,Proximity Labs,proximity.dev,,,,Absent,https://jobs.dragonfly.com/companies
+dragonfly,Unmatched,Quadrata,quadrata.com,,,,Absent,https://jobs.dragonfly.com/companies
+dragonfly,Unmatched,QuestBook,questbook.app,,,,Absent,https://jobs.dragonfly.com/companies
+dragonfly,Unmatched,RSS3,rss3.io,,,,Absent,https://jobs.dragonfly.com/companies
+dragonfly,Unmatched,Rumpel Labs,rumpel.xyz,,,,Absent,https://jobs.dragonfly.com/companies
+dragonfly,Unmatched,Sense Finance,sense.finance,,,,Present,https://jobs.dragonfly.com/companies
+dragonfly,Unmatched,Socean,socean.fi,,,,Absent,https://jobs.dragonfly.com/companies
+dragonfly,Unmatched,Solend,solend.fi,,,,Absent,https://jobs.dragonfly.com/companies
+dragonfly,Unmatched,SPICYEST,spicyest.com,,,,Absent,https://jobs.dragonfly.com/companies
+dragonfly,Unmatched,Spindl,spindl.xyz,,,,Present,https://jobs.dragonfly.com/companies
+dragonfly,Unmatched,Stablehouse,stablehouse.com,,,,Absent,https://jobs.dragonfly.com/companies
+dragonfly,Unmatched,Sway,sway.xyz,,,,Absent,https://jobs.dragonfly.com/companies
+dragonfly,Unmatched,Swipe.io,swipe.io,,,,Absent,https://jobs.dragonfly.com/companies
+dragonfly,Unmatched,SZNS,szns.io,,,,Absent,https://jobs.dragonfly.com/companies
+dragonfly,Unmatched,Teleport,teleport.co,,,,Absent,https://jobs.dragonfly.com/companies
+dragonfly,Unmatched,WOO Network,woo.org,,,,Absent,https://jobs.dragonfly.com/companies
+dragonfly,Unmatched,Zarta,zarta.com,,,,Absent,https://jobs.dragonfly.com/companies
+firstmark,Unmatched,A24,,,,,,https://firstmark.com/portfolio/
+firstmark,Unmatched,ActionIQ,,Acquired,,,,https://firstmark.com/portfolio/
+firstmark,Unmatched,Ada,,,,,,https://firstmark.com/portfolio/
+firstmark,Unmatched,Airbnb,,Listed,,,,https://firstmark.com/portfolio/
+firstmark,Unmatched,Aspect,,,,,,https://firstmark.com/portfolio/
+firstmark,Unmatched,Astronomer,,,,,,https://firstmark.com/portfolio/
+firstmark,Unmatched,Aveksa,,Acquired,,,,https://firstmark.com/portfolio/
+firstmark,Unmatched,Baba,,,,,,https://firstmark.com/portfolio/
+firstmark,Unmatched,Backflip,,,,,,https://firstmark.com/portfolio/
+firstmark,Unmatched,BioDigital,,Acquired,,,,https://firstmark.com/portfolio/
+firstmark,Unmatched,Boomi,,Acquired,,,,https://firstmark.com/portfolio/
+firstmark,Unmatched,Caramel,,Acquired,,,,https://firstmark.com/portfolio/
+firstmark,Unmatched,CognitOps,,,,,,https://firstmark.com/portfolio/
+firstmark,Unmatched,Conductor,,Acquired,,,,https://firstmark.com/portfolio/
+firstmark,Unmatched,Digital Currency Group,,,,,,https://firstmark.com/portfolio/
+firstmark,Unmatched,Disconnect,,,,,,https://firstmark.com/portfolio/
+firstmark,Unmatched,DraftKings,,Listed,,,,https://firstmark.com/portfolio/
+firstmark,Unmatched,Engagio,,Acquired,,,,https://firstmark.com/portfolio/
+firstmark,Unmatched,Espresso AI,,,,,,https://firstmark.com/portfolio/
+firstmark,Unmatched,EvolutionIQ,,Acquired,,,,https://firstmark.com/portfolio/
+firstmark,Unmatched,Ezra,,Acquired,,,,https://firstmark.com/portfolio/
+firstmark,Unmatched,Frame.ai,,Acquired,,,,https://firstmark.com/portfolio/
+firstmark,Unmatched,Frame.io,,Acquired,,,,https://firstmark.com/portfolio/
+firstmark,Unmatched,GoodDay,,,,,,https://firstmark.com/portfolio/
+firstmark,Unmatched,H,,,,,,https://firstmark.com/portfolio/
+firstmark,Unmatched,Harmattan AI,,,,,,https://firstmark.com/portfolio/
+firstmark,Unmatched,Henry,,,,,,https://firstmark.com/portfolio/
+firstmark,Unmatched,Here,,,,,,https://firstmark.com/portfolio/
+firstmark,Unmatched,Highbeam,,,,,,https://firstmark.com/portfolio/
+firstmark,Unmatched,HyperComply,,Acquired,,,,https://firstmark.com/portfolio/
+firstmark,Unmatched,IMImobile,,Listed,,,,https://firstmark.com/portfolio/
+firstmark,Unmatched,Imperfect Foods,,,,,,https://firstmark.com/portfolio/
+firstmark,Unmatched,Kasa,,,,,,https://firstmark.com/portfolio/
+firstmark,Unmatched,Klara,,Acquired,,,,https://firstmark.com/portfolio/
+firstmark,Unmatched,Liquid Compute,,,,,,https://firstmark.com/portfolio/
+firstmark,Unmatched,Loop,,,,,,https://firstmark.com/portfolio/
+firstmark,Unmatched,Lumosity,,,,,,https://firstmark.com/portfolio/
+firstmark,Unmatched,Metaloop,,,,,,https://firstmark.com/portfolio/
+firstmark,Unmatched,Methodology,,,,,,https://firstmark.com/portfolio/
+firstmark,Unmatched,MinervaAI,,,,,,https://firstmark.com/portfolio/
+firstmark,Unmatched,Modal,,,,,,https://firstmark.com/portfolio/
+firstmark,Unmatched,Momentum,,Acquired,,,,https://firstmark.com/portfolio/
+firstmark,Unmatched,Nebulock,,,,,,https://firstmark.com/portfolio/
+firstmark,Unmatched,Nova Labs,,,,,,https://firstmark.com/portfolio/
+firstmark,Unmatched,Onyx Security,,,,,,https://firstmark.com/portfolio/
+firstmark,Unmatched,OpenGamma,,Acquired,,,,https://firstmark.com/portfolio/
+firstmark,Unmatched,Pangram,,,,,,https://firstmark.com/portfolio/
+firstmark,Unmatched,Parametrix,,,,,,https://firstmark.com/portfolio/
+firstmark,Unmatched,Payy,,,,,,https://firstmark.com/portfolio/
+firstmark,Unmatched,Phosphorus,,Acquired,,,,https://firstmark.com/portfolio/
+firstmark,Unmatched,Piccard,,,,,,https://firstmark.com/portfolio/
+firstmark,Unmatched,Pinterest,,Listed,,,,https://firstmark.com/portfolio/
+firstmark,Unmatched,Playnomics,,Acquired,,,,https://firstmark.com/portfolio/
+firstmark,Unmatched,Postmates,,Acquired,,,,https://firstmark.com/portfolio/
+firstmark,Unmatched,Proletariat,,,,,,https://firstmark.com/portfolio/
+firstmark,Unmatched,Quickwit,,Acquired,,,,https://firstmark.com/portfolio/
+firstmark,Unmatched,Ramp,,,,,,https://firstmark.com/portfolio/
+firstmark,Unmatched,Recombine,,Acquired,,,,https://firstmark.com/portfolio/
+firstmark,Unmatched,Remanence Labs,,,,,,https://firstmark.com/portfolio/
+firstmark,Unmatched,Rillet,,,,,,https://firstmark.com/portfolio/
+firstmark,Unmatched,Riot Games,,Acquired,,,,https://firstmark.com/portfolio/
+firstmark,Unmatched,Risk Reversal,,,,,,https://firstmark.com/portfolio/
+firstmark,Unmatched,ROLI,,,,,,https://firstmark.com/portfolio/
+firstmark,Unmatched,Roon,,,,,,https://firstmark.com/portfolio/
+firstmark,Unmatched,Schoology,,Acquired,,,,https://firstmark.com/portfolio/
+firstmark,Unmatched,SecondMarket,,Acquired,,,,https://firstmark.com/portfolio/
+firstmark,Unmatched,Sense360,,Acquired,,,,https://firstmark.com/portfolio/
+firstmark,Unmatched,Shopify,,Listed,,,,https://firstmark.com/portfolio/
+firstmark,Unmatched,Sketchfab,,Acquired,,,,https://firstmark.com/portfolio/
+firstmark,Unmatched,Skylar,,,,,,https://firstmark.com/portfolio/
+firstmark,Unmatched,Starry,,,,,,https://firstmark.com/portfolio/
+firstmark,Unmatched,Statespace,,,,,,https://firstmark.com/portfolio/
+firstmark,Unmatched,StraighterLine,,Acquired,,,,https://firstmark.com/portfolio/
+firstmark,Unmatched,StubHub,,,,,,https://firstmark.com/portfolio/
+firstmark,Unmatched,Tapad,,Acquired,,,,https://firstmark.com/portfolio/
+firstmark,Unmatched,Text IQ,,Acquired,,,,https://firstmark.com/portfolio/
+firstmark,Unmatched,Timber,,Acquired,,,,https://firstmark.com/portfolio/
+firstmark,Unmatched,Tommy John,,,,,,https://firstmark.com/portfolio/
+firstmark,Unmatched,TrueShort,,,,,,https://firstmark.com/portfolio/
+firstmark,Unmatched,Tubular,,,,,,https://firstmark.com/portfolio/
+firstmark,Unmatched,Unlimited,,,,,,https://firstmark.com/portfolio/
+firstmark,Unmatched,Upwork,,Listed,,,,https://firstmark.com/portfolio/
+firstmark,Unmatched,Vacasa,,Listed,,,,https://firstmark.com/portfolio/
+firstmark,Unmatched,Valence,,,,,,https://firstmark.com/portfolio/
+firstmark,Unmatched,Velocity,,,,,,https://firstmark.com/portfolio/
+firstmark,Unmatched,Welcome HR,,Acquired,,,,https://firstmark.com/portfolio/
+firstmark,Unmatched,Welcome Software,,Acquired,,,,https://firstmark.com/portfolio/
+firstmark,Unmatched,Zilla Security,,Acquired,,,,https://firstmark.com/portfolio/
+index-ventures,Unmatched,Chord,,,,,,https://www.indexventures.com/startup-jobs/
+index-ventures,Unmatched,ClauseMatch,,,,,,https://www.indexventures.com/startup-jobs/
+index-ventures,Unmatched,Sofar,,,,,,https://www.indexventures.com/startup-jobs/
+index-ventures,Unmatched,SoundCloud,,,,,,https://www.indexventures.com/startup-jobs/
+index-ventures,Unmatched,Tines,,,,,,https://www.indexventures.com/startup-jobs/
+menlo-ventures,Host only,SimpliVity,hpe.com,Acquired,3PAR,hpe.com,Present,https://menlovc.com/portfolio/simplivity/
+menlo-ventures,Unmatched,Aimmune Therapeutics,aimmune.com,IPO,,,Absent,https://menlovc.com/portfolio/aimmune-therapeutics/
+menlo-ventures,Unmatched,Alma,alma.food,,,,Absent,https://menlovc.com/portfolio/alma/
+menlo-ventures,Unmatched,AppDynamics,appdynamics.com,Acquired,,,Present,https://menlovc.com/portfolio/appdynamics/
+menlo-ventures,Unmatched,Aron,aronhq.com,Partnered,,,Absent,https://menlovc.com/portfolio/aron/
+menlo-ventures,Unmatched,Ascend Communications,al-enterprise.com,Acquired,,,Absent,https://menlovc.com/portfolio/ascend-communications/
+menlo-ventures,Unmatched,Ascentis,ascentis.com,Acquired,,,Absent,https://menlovc.com/portfolio/ascentis/
+menlo-ventures,Unmatched,Asthmatx,bostonscientific.com,Acquired,,,Absent,https://menlovc.com/portfolio/asthmatx/
+menlo-ventures,Unmatched,Atta,atta.app,Acquired,,,Absent,https://menlovc.com/portfolio/atta/
+menlo-ventures,Unmatched,AutoNavi,mobile.amap.com,IPO,,,Absent,https://menlovc.com/portfolio/autonavi/
+menlo-ventures,Unmatched,BlueGill Technologies,,Acquired,,,,https://menlovc.com/portfolio/bluegill-technologies/
+menlo-ventures,Unmatched,Bluenote,bluenotehealth.com,Partnered,,,Absent,https://menlovc.com/portfolio/bluenote/
+menlo-ventures,Unmatched,Carrier Access Corporation,,IPO,,,,https://menlovc.com/portfolio/carrier-access-corporation/
+menlo-ventures,Unmatched,CinemaNow,,Acquired,,,,https://menlovc.com/portfolio/cinemanow/
+menlo-ventures,Unmatched,ClearBrain,clearbrain.com,Acquired,,,Present,https://menlovc.com/portfolio/clearbrain/
+menlo-ventures,Unmatched,Clearwater Analytics,clearwateranalytics.com,IPO,,,Absent,https://menlovc.com/portfolio/clearwater/
+menlo-ventures,Unmatched,Cyras,ciena.com,Acquired,,,Present,https://menlovc.com/portfolio/cyras/
+menlo-ventures,Unmatched,DataStax,datastax.com,,,,Present,https://menlovc.com/portfolio/datastax/
+menlo-ventures,Unmatched,Digital Insight,,IPO,,,,https://menlovc.com/portfolio/digital-insight/
+menlo-ventures,Unmatched,DocuSign,docusign.com,IPO,,,Present,https://menlovc.com/portfolio/docusign/
+menlo-ventures,Unmatched,Drawbridge,,Acquired,,,,https://menlovc.com/portfolio/drawbridge/
+menlo-ventures,Unmatched,Efficient Networks,,Acquired,,,,https://menlovc.com/portfolio/efficient-networks/
+menlo-ventures,Unmatched,Egnyte,egnyte.com,,,,Present,https://menlovc.com/portfolio/egnyte/
+menlo-ventures,Unmatched,EndoVascular Technologies,,Acquired,,,,https://menlovc.com/portfolio/endovascular-technologies/
+menlo-ventures,Unmatched,Entone,,Acquired,,,,https://menlovc.com/portfolio/entone/
+menlo-ventures,Unmatched,eXelate,crunchbase.com,Acquired,,,Absent,https://menlovc.com/portfolio/exelate/
+menlo-ventures,Unmatched,Exeros,,Acquired,,,,https://menlovc.com/portfolio/exeros/
+menlo-ventures,Unmatched,FaxSav,,IPO,,,,https://menlovc.com/portfolio/faxsav/
+menlo-ventures,Unmatched,Flapping Airplanes,flappingairplanes.com,Partnered,,,Present,https://menlovc.com/portfolio/flapping-airplanes/
+menlo-ventures,Unmatched,Fleet AI,fleetai.com,Partnered,,,Present,https://menlovc.com/portfolio/fleet-ai/
+menlo-ventures,Unmatched,Frame Technology Corporation,adobe.com,Acquired,,,Present,https://menlovc.com/portfolio/frame-technology-corporation/
+menlo-ventures,Unmatched,Freightquote,,Acquired,,,,https://menlovc.com/portfolio/freightquote/
+menlo-ventures,Unmatched,Gather,gatherhq.com,,,,Present,https://menlovc.com/portfolio/gather/
+menlo-ventures,Unmatched,HNC Software,fico.com,,,,Absent,https://menlovc.com/portfolio/hnc-software/
+menlo-ventures,Unmatched,iBasis,ibasis.com,IPO,,,Present,https://menlovc.com/portfolio/ibasis/
+menlo-ventures,Unmatched,IMVU,about.imvu.com,Partnered,,,Absent,https://menlovc.com/portfolio/imvu/
+menlo-ventures,Unmatched,Inception,inceptionlabs.ai,Partnered,,,Present,https://menlovc.com/portfolio/inception/
+menlo-ventures,Unmatched,Infoseek,thewaltdisneycompany.com,Acquired,,,Absent,https://menlovc.com/portfolio/infoseek/
+menlo-ventures,Unmatched,INVIDI,invidi.com,,,,Absent,https://menlovc.com/portfolio/invidi/
+menlo-ventures,Unmatched,Like.com,google.com,,,,Present,https://menlovc.com/portfolio/like-com/
+menlo-ventures,Unmatched,Livingly Media,livinglymedia.com,,,,Absent,https://menlovc.com/portfolio/livingly-media/
+menlo-ventures,Unmatched,Lytx,lytx.com,,,,Present,https://menlovc.com/portfolio/lytx/
+menlo-ventures,Unmatched,Okthx,okthx.com,Partnered,,,Absent,https://menlovc.com/portfolio/okthx/
+menlo-ventures,Unmatched,Palo Alto Networks,paloaltonetworks.com,IPO,,,Present,https://menlovc.com/portfolio/palo-alto-networks/
+menlo-ventures,Unmatched,Phylo,phylo.bio,Partnered,,,Present,https://menlovc.com/portfolio/phylo/
+menlo-ventures,Unmatched,Puppet,puppet.com,Acquired,,,Absent,https://menlovc.com/portfolio/puppet/
+menlo-ventures,Unmatched,Redfast,redfast.com,Partnered,,,Absent,https://menlovc.com/portfolio/redfast/
+menlo-ventures,Unmatched,Redfin,redfin.com,IPO,,,Present,https://menlovc.com/portfolio/redfin/
+menlo-ventures,Unmatched,RNA Networks,dell.com,Acquired,,,Absent,https://menlovc.com/portfolio/rna-networks/
+menlo-ventures,Unmatched,Rubric,,Acquired,,,,https://menlovc.com/portfolio/rubric/
+menlo-ventures,Unmatched,Scality,scality.com,Partnered,,,Absent,https://menlovc.com/portfolio/scality/
+menlo-ventures,Unmatched,Scan,scan.snapchat.com,Acquired,,,Absent,https://menlovc.com/portfolio/scan/
+menlo-ventures,Unmatched,Schooner,,Acquired,,,,https://menlovc.com/portfolio/schooner/
+menlo-ventures,Unmatched,SessionM,sessionm.com,Acquired,,,Present,https://menlovc.com/portfolio/sessionm/
+menlo-ventures,Unmatched,Shazam,shazam.com,Acquired,,,Present,https://menlovc.com/portfolio/shazam/
+menlo-ventures,Unmatched,Shopkick,shopkick.com,Acquired,,,Present,https://menlovc.com/portfolio/shopkick/
+menlo-ventures,Unmatched,Smartsheet,smartsheet.com,IPO,,,Present,https://menlovc.com/portfolio/smartsheet/
+menlo-ventures,Unmatched,SpectraLink,spectralink.com,IPO,,,Absent,https://menlovc.com/portfolio/spectralink/
+menlo-ventures,Unmatched,Spinnaker Networks,netapp.com,,,,Present,https://menlovc.com/portfolio/spinnaker-networks/
+menlo-ventures,Unmatched,Squad Health,squadhealth.ai,Partnered,,,Present,https://menlovc.com/portfolio/squad-health/
+menlo-ventures,Unmatched,Swantide,swantide.com,Partnered,,,Absent,https://menlovc.com/portfolio/swantide/
+menlo-ventures,Unmatched,Syntellect,,,,,,https://menlovc.com/portfolio/syntellect/
+menlo-ventures,Unmatched,Teaching Strategies,teachingstrategies.com,,,,Absent,https://menlovc.com/portfolio/teaching-strategies/
+menlo-ventures,Unmatched,Trigo,trigodata.com,Partnered,,,Present,https://menlovc.com/portfolio/trigo/
+menlo-ventures,Unmatched,Truework,truework.com,Partnered,,,Present,https://menlovc.com/portfolio/truework/
+menlo-ventures,Unmatched,Upstart,upstart.com,IPO,,,Present,https://menlovc.com/portfolio/upstart/
+menlo-ventures,Unmatched,Upwork,upwork.com,IPO,,,Present,https://menlovc.com/portfolio/upwork/
+menlo-ventures,Unmatched,UUNET,,,,,,https://menlovc.com/portfolio/uunet/
+menlo-ventures,Unmatched,Valid Logic Systems,,Acquired,,,,https://menlovc.com/portfolio/valid-logic-systems/
+menlo-ventures,Unmatched,VNUS Medical Technologies,,IPO,,,,https://menlovc.com/portfolio/vnus-medical-technologies/
+menlo-ventures,Unmatched,Walden Robotics,waldenrobotics.com,Partnered,,,Present,https://menlovc.com/portfolio/walden-robotics/
+menlo-ventures,Unmatched,WisdomAI,askwisdom.ai,,,,Absent,https://menlovc.com/portfolio/wisdomai/
+menlo-ventures,Unmatched,WorkUp,workup.health,Partnered,,,Absent,https://menlovc.com/portfolio/workup/
+menlo-ventures,Unmatched,YuMe,,,,,,https://menlovc.com/portfolio/yume/
+softbank-vision-fund,Different host,CertiK,certik.org,,CertiK,certik.com,Absent,https://careers.visionfund.com/companies
+softbank-vision-fund,Different host,Consensys,consensys.net,,Consensys,consensys.io,Absent,https://careers.visionfund.com/companies
+softbank-vision-fund,Different host,Emergent,emergent.sh,,Emergent,app.emergent.sh,Present,https://careers.visionfund.com/companies
+softbank-vision-fund,Different host,Fanatics,fanaticsinc.com,,Fanatics,fanatics.com,Present,https://careers.visionfund.com/companies
+softbank-vision-fund,Different host,Ginkgo Bioworks,ginkgobioworks.com,,Ginkgo Bioworks,ginkgo.bio,Absent,https://careers.visionfund.com/companies
+softbank-vision-fund,Different host,JUSPAY,juspay.in,,Juspay,juspay.io,Absent,https://careers.visionfund.com/companies
+softbank-vision-fund,Different host,LegalOn,legalontech.com,,LegalOn,legalontech.jp,Absent,https://careers.visionfund.com/companies
+softbank-vision-fund,Different host,Leyden Labs,leydenlabs.com,,Leyden Labs,legalontech.jp,Present,https://careers.visionfund.com/companies
+softbank-vision-fund,Different host,OakNorth,oaknorth.com,,OakNorth,oaknorth.co,Absent,https://careers.visionfund.com/companies
+softbank-vision-fund,Different host,Recursion,recursionpharma.com,,Recursion,recursion.com,Absent,https://careers.visionfund.com/companies
+softbank-vision-fund,Different host,Tines,tines.io,,Tines,tines.com,Absent,https://careers.visionfund.com/companies
+softbank-vision-fund,Different host,VIP THINK,vipthink.cn,,VIPThink,web.vipthink.cn,Absent,https://careers.visionfund.com/companies
+softbank-vision-fund,Different host,Zipline,flyzipline.com,,Zipline,zipline.com,Absent,https://careers.visionfund.com/companies
+softbank-vision-fund,Host only,Abogen Biosciences,abogenbio.com,,Abogen,abogenbio.com,Present,https://careers.visionfund.com/companies
+softbank-vision-fund,Host only,Agile Robots AG,agile-robots.com,,Agile Robots,agile-robots.com,Present,https://careers.visionfund.com/companies
+softbank-vision-fund,Host only,Attentive Mobile,attentive.com,,Attentive,attentive.com,Present,https://careers.visionfund.com/companies
+softbank-vision-fund,Host only,Aurora Innovation,aurora.tech,,Aurora,aurora.tech,Present,https://careers.visionfund.com/companies
+softbank-vision-fund,Host only,Better.com,better.com,,Better,better.com,Present,https://careers.visionfund.com/companies
+softbank-vision-fund,Host only,bKash Limited,bkash.com,,bKash,bkash.com,Present,https://careers.visionfund.com/companies
+softbank-vision-fund,Host only,bloXroute Labs,bloxroute.com,,bloXroute,bloxroute.com,Present,https://careers.visionfund.com/companies
+softbank-vision-fund,Host only,Cityblock Health,cityblock.com,,Cityblock,cityblock.com,Present,https://careers.visionfund.com/companies
+softbank-vision-fund,Host only,Clarify Health Solutions,clarifyhealth.com,,Clarify Health,clarifyhealth.com,Present,https://careers.visionfund.com/companies
+softbank-vision-fund,Host only,Dewpoint Therapeutics,dewpointx.com,,Dewpoint,dewpointx.com,Present,https://careers.visionfund.com/companies
+softbank-vision-fund,Host only,Dianxiaomi Group,dianxiaomi.com,,Dianxiaomi,dianxiaomi.com,Present,https://careers.visionfund.com/companies
+softbank-vision-fund,Host only,Didi Labs,didiglobal.com,,DiDi Autonomous,didiglobal.com,Present,https://careers.visionfund.com/companies
+softbank-vision-fund,Host only,Dingdong Fresh,100.me,,Dingdong Maicai,100.me,Present,https://careers.visionfund.com/companies
+softbank-vision-fund,Host only,EDDA Technology,eddatech.com,,EDDA,eddatech.com,Present,https://careers.visionfund.com/companies
+softbank-vision-fund,Host only,Embark Veterinary,embarkvet.com,,Embark,embarkvet.com,Present,https://careers.visionfund.com/companies
+softbank-vision-fund,Host only,Envelop,enveloprisk.com,,Envelop Risk,enveloprisk.com,Present,https://careers.visionfund.com/companies
+softbank-vision-fund,Host only,Fourier,fftai.com,,Fourier Intelligence,fftai.com,Present,https://careers.visionfund.com/companies
+softbank-vision-fund,Host only,GoTo Group,gotocompany.com,,GoTo,gotocompany.com,Present,https://careers.visionfund.com/companies
+softbank-vision-fund,Host only,InterVenn Biosciences,intervenn.com,,InterVenn,intervenn.com,Present,https://careers.visionfund.com/companies
+softbank-vision-fund,Host only,JAKA Robotics,jaka.com,,JAKA,jaka.com,Present,https://careers.visionfund.com/companies
+softbank-vision-fund,Host only,JINGDONG Logistics,jdl.com,,JD Logistics,jdl.com,Present,https://careers.visionfund.com/companies
+softbank-vision-fund,Host only,Lenskart.com,lenskart.com,,Lenskart,lenskart.com,Present,https://careers.visionfund.com/companies
+softbank-vision-fund,Host only,M1,m1.com,,M1 Finance,m1.com,Present,https://careers.visionfund.com/companies
+softbank-vision-fund,Host only,Ola Cabs,olacabs.com,,Ola,olacabs.com,Present,https://careers.visionfund.com/companies
+softbank-vision-fund,Host only,Opentrons Labworks,opentrons.com,,Opentrons,opentrons.com,Present,https://careers.visionfund.com/companies
+softbank-vision-fund,Host only,Pantheon Platform,pantheon.io,,Pantheon,pantheon.io,Present,https://careers.visionfund.com/companies
+softbank-vision-fund,Host only,PayPay Corporation,paypay.ne.jp,,PayPay,paypay.ne.jp,Present,https://careers.visionfund.com/companies
+softbank-vision-fund,Host only,Perk.com,perk.com,,Perk,perk.com,Present,https://careers.visionfund.com/companies
+softbank-vision-fund,Host only,Perplexity AI,perplexity.ai,,Perplexity,perplexity.ai,Present,https://careers.visionfund.com/companies
+softbank-vision-fund,Host only,Quris AI,quris.ai,,Quris,quris.ai,Present,https://careers.visionfund.com/companies
+softbank-vision-fund,Host only,Rimac Automobili,rimac-automobili.com,,Rimac,rimac-automobili.com,Present,https://careers.visionfund.com/companies
+softbank-vision-fund,Host only,Roivant Sciences,roivant.com,,Roivant,roivant.com,Present,https://careers.visionfund.com/companies
+softbank-vision-fund,Host only,RunwayML,runwayml.com,,Runway,runwayml.com,Absent,https://careers.visionfund.com/companies
+softbank-vision-fund,Host only,Sense Talent Labs,sensehq.com,,Sense,sensehq.com,Present,https://careers.visionfund.com/companies
+softbank-vision-fund,Host only,Terabase Energy,terabase.energy,,Terabase,terabase.energy,Present,https://careers.visionfund.com/companies
+softbank-vision-fund,Host only,Tilly Therapy,tillytherapy.com,,Tilly,tillytherapy.com,Present,https://careers.visionfund.com/companies
+softbank-vision-fund,Host only,Trax Retail,traxretail.com,,Trax,traxretail.com,Present,https://careers.visionfund.com/companies
+softbank-vision-fund,Host only,Trendyol Group,trendyol.com,,Trendyol,trendyol.com,Present,https://careers.visionfund.com/companies
+softbank-vision-fund,Host only,Umoja Biopharma,umoja-biopharma.com,,Umoja,umoja-biopharma.com,Present,https://careers.visionfund.com/companies
+softbank-vision-fund,Host only,Vir Biotechnology,vir.bio,,Vir,vir.bio,Present,https://careers.visionfund.com/companies
+softbank-vision-fund,Host only,Zuoyebang Education Technology,zuoyebang.com,,Zuoyebang,zuoyebang.com,Present,https://careers.visionfund.com/companies
+softbank-vision-fund,Missing host in connector,Eigencomm,eigencomm.com,,Eigencomm,,Absent,https://careers.visionfund.com/companies
+softbank-vision-fund,Missing host in connector,Full Truck Alliance,fulltruckalliance.com,,Full Truck Alliance,,Absent,https://careers.visionfund.com/companies
+softbank-vision-fund,Unmatched,AUTO1 Group,auto1-group.com,,,,Absent,https://careers.visionfund.com/companies
+softbank-vision-fund,Unmatched,CloudMinds Technology,cloudminds.com,,,,Absent,https://careers.visionfund.com/companies
+softbank-vision-fund,Unmatched,Eruditus Executive Education,eruditus.com,,,,Absent,https://careers.visionfund.com/companies
+softbank-vision-fund,Unmatched,Ethos Life,ethoslife.com,,,,Absent,https://careers.visionfund.com/companies
+softbank-vision-fund,Unmatched,Fetch Rewards,fetchrewards.com,,,,Absent,https://careers.visionfund.com/companies
+softbank-vision-fund,Unmatched,Gamma,gamma.app,,,,Present,https://careers.visionfund.com/companies
+softbank-vision-fund,Unmatched,Genki Robotics,genki.com,,,,Absent,https://careers.visionfund.com/companies
+softbank-vision-fund,Unmatched,Guazi.com,en.guazi.com,,,,Absent,https://careers.visionfund.com/companies
+softbank-vision-fund,Unmatched,Island,island.io,,,,Present,https://careers.visionfund.com/companies
+softbank-vision-fund,Unmatched,Noah Medical,noahmed.com,,,,Absent,https://careers.visionfund.com/companies
+softbank-vision-fund,Unmatched,OpenAI Startup Fund,openai.fund,,,,Absent,https://careers.visionfund.com/companies
+softbank-vision-fund,Unmatched,OYO,oyorooms.com,,,,Present,https://careers.visionfund.com/companies
+softbank-vision-fund,Unmatched,Redis Labs,redis.com,,,,Absent,https://careers.visionfund.com/companies
+softbank-vision-fund,Unmatched,SB Energy,sbenergy.com,,,,Absent,https://careers.visionfund.com/companies
+softbank-vision-fund,Unmatched,ThinkAR,thinkar.com,,,,Absent,https://careers.visionfund.com/companies
+softbank-vision-fund,Unmatched,Treasure AI,treasure.ai,,,,Present,https://careers.visionfund.com/companies
+softbank-vision-fund,Unmatched,Tungee Global,tungee.com,,,,Absent,https://careers.visionfund.com/companies
+softbank-vision-fund,Unmatched,Zaihui,kezaihui.com,,,,Absent,https://careers.visionfund.com/companies
+threshold-ventures,Different host,ChangeEngine,changeengine.com,Active,ChangeEngine,changeengine.ai,Present,https://threshold.vc/portfolio
+threshold-ventures,Different host,Spellbook,spellbook.legal,Active,Spellbook,spellbook.com,Absent,https://threshold.vc/portfolio
+threshold-ventures,Different host,Transcarent,transcarent.ai,Active,Transcarent,transcarent.com,Absent,https://threshold.vc/portfolio
+threshold-ventures,Different host,Vital,vitaler.com,Active,Vital,vital.io,Absent,https://threshold.vc/portfolio
+threshold-ventures,Different host,Xealth,xealth.io,Active,Xealth,xealth.com,Absent,https://threshold.vc/portfolio
+threshold-ventures,Host only,Autopoiesis,autopoiesis.science,Active,Autopoiesis Sciences,autopoiesis.science,Present,https://threshold.vc/portfolio
+threshold-ventures,Host only,Bluefish,bluefishai.com,Active,Bluefish AI,bluefishai.com,Present,https://threshold.vc/portfolio
+threshold-ventures,Host only,Forward,forwardnetworks.com,Active,Forward Networks,forwardnetworks.com,Present,https://threshold.vc/portfolio
+threshold-ventures,Host only,Imagen,imagen.ai,Active,Imagen Technologies,imagen.ai,Present,https://threshold.vc/portfolio
+threshold-ventures,Host only,Interia,inertia.com,Active,Inertia,inertia.com,Present,https://threshold.vc/portfolio
+threshold-ventures,Host only,Sanity,sanity.io,Active,Sanity.io,sanity.io,Present,https://threshold.vc/portfolio
+threshold-ventures,Host only,Tia Health,asktia.com,Active,Tia,asktia.com,Present,https://threshold.vc/portfolio
+threshold-ventures,Host only,Videa,videa.ai,Active,VideaHealth,videa.ai,Present,https://threshold.vc/portfolio
+threshold-ventures,Host only,Yellowbrick,yellowbrick.com,Active,Yellowbrick Data,yellowbrick.com,Present,https://threshold.vc/portfolio
+threshold-ventures,Malformed link,Vera Health,,Active tab,,,,https://threshold.vc/portfolio
+threshold-ventures,Malformed link,Yammer,,M&A,,,,https://threshold.vc/portfolio
+threshold-ventures,Unmatched,AngelList,angellist.com,Active,,,Present,https://threshold.vc/portfolio
+threshold-ventures,Unmatched,Atomwise,atomwise.com,Active,,,Redirect to numerionlabs.ai,https://threshold.vc/portfolio
+threshold-ventures,Unmatched,AutoLeap,autoleap.com,Active,,,Present,https://threshold.vc/portfolio
+threshold-ventures,Unmatched,BentoBox,getbento.com,M&A,,,Absent,https://threshold.vc/portfolio
+threshold-ventures,Unmatched,Box,box.com,IPO,,,Present,https://threshold.vc/portfolio
+threshold-ventures,Unmatched,Chartbeat,chartbeat.com,M&A,,,Absent,https://threshold.vc/portfolio
+threshold-ventures,Unmatched,Chef,chef.io,M&A,,,Present,https://threshold.vc/portfolio
+threshold-ventures,Unmatched,Doximity,doximity.com,IPO,,,Present,https://threshold.vc/portfolio
+threshold-ventures,Unmatched,Enclave,enclave.ai,Active,,,Present,https://threshold.vc/portfolio
+threshold-ventures,Unmatched,Epocrates,epocrates.com,IPO,,,Absent,https://threshold.vc/portfolio
+threshold-ventures,Unmatched,HumanFirst,gohumanfirst.com,M&A,,,Present,https://threshold.vc/portfolio
+threshold-ventures,Unmatched,Instil,instil.io,Active,,,200 on same host,https://threshold.vc/portfolio
+threshold-ventures,Unmatched,Laborup,laborup.com,Active,,,200 on same host,https://threshold.vc/portfolio
+threshold-ventures,Unmatched,LendKey,lendkey.com,Active,,,200 on same host,https://threshold.vc/portfolio
+threshold-ventures,Unmatched,Livongo,livongo.com,IPO,,,Present,https://threshold.vc/portfolio
+threshold-ventures,Unmatched,Loftium,loftium.com,M&A,,,Absent,https://threshold.vc/portfolio
+threshold-ventures,Unmatched,Lumity,lumity.com,M&A,,,Absent,https://threshold.vc/portfolio
+threshold-ventures,Unmatched,M7 Health,m7health.com,M&A,,,Present,https://threshold.vc/portfolio
+threshold-ventures,Unmatched,Moonlake,moonlakeai.com,Active,,,Present,https://threshold.vc/portfolio
+threshold-ventures,Unmatched,Mythic,mythic.ai,Active,,,Present,https://threshold.vc/portfolio
+threshold-ventures,Unmatched,Narrative,narrative.co,Active,,,200 on same host,https://threshold.vc/portfolio
+threshold-ventures,Unmatched,Nervana,intel.com,M&A,,,Present,https://threshold.vc/portfolio
+threshold-ventures,Unmatched,OODA Health,ooda-health.com,M&A,,,Absent,https://threshold.vc/portfolio
+threshold-ventures,Unmatched,Parspec,parspec.io,Active,,,200 on same host,https://threshold.vc/portfolio
+threshold-ventures,Unmatched,Periscope Data,periscopedata.com,M&A,,,Present,https://threshold.vc/portfolio
+threshold-ventures,Unmatched,Probably Genetic,probablygenetic.com,Active,,,Present,https://threshold.vc/portfolio
+threshold-ventures,Unmatched,Redfin,redfin.com,IPO,,,Present,https://threshold.vc/portfolio
+threshold-ventures,Unmatched,Remitly,remitly.com,IPO,,,Absent,https://threshold.vc/portfolio
+threshold-ventures,Unmatched,Ritten,ritten.io,Active,,,Present,https://threshold.vc/portfolio
+threshold-ventures,Unmatched,SugarCRM,sugarcrm.com,M&A,,,Present,https://threshold.vc/portfolio
+threshold-ventures,Unmatched,Suger,suger.io,Active,,,Redirect to fours.com,https://threshold.vc/portfolio
+threshold-ventures,Unmatched,Topos Bio,toposbio.ai,Active,,,Present,https://threshold.vc/portfolio
+threshold-ventures,Unmatched,Twilio,twilio.com,IPO,,,Present,https://threshold.vc/portfolio
+threshold-ventures,Unmatched,Upside Foods,upsidefoods.com,Active,,,Present,https://threshold.vc/portfolio
+threshold-ventures,Unmatched,Verge Labs,vergelabs.com,Active,,,Present,https://threshold.vc/portfolio
+threshold-ventures,Unmatched,Veritus,veritus.com,Active,,,Present,https://threshold.vc/portfolio
+threshold-ventures,Unmatched,Wellframe,wellframe.com,M&A,,,Absent,https://threshold.vc/portfolio
+threshold-ventures,Unmatched,Zoox,zoox.com,M&A,,,Present,https://threshold.vc/portfolio

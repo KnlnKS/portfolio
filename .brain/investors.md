@@ -1,5 +1,7 @@
 # Investor sites
 
+The [December 2026 source audit](vc-source-audit.md) compares the original 66 firms’ portfolios, CMS feeds and hiring boards. Its [company-level differences](vc-source-deltas.csv) predate the changes to the 62-firm registry.
+
 ## The record (`connector.ts`)
 
 - A company's domain is its identity, so one without a website is not indexed. An absent `status` means the site says nothing, not "private".
@@ -10,7 +12,7 @@
 
 ## Sites and job boards together
 
-A firm's hosted board (Getro or Consider) covers more companies and gives websites but says nothing of exits; its site says who exited but often gives names alone. `withBoard` reads both and lists a company once: kept apart, the two copies became 305 duplicate companies wherever their websites differed (alasco.de and alasco.com). A firm read from its board alone has no statuses, and an exited company silently leaves it.
+A firm’s hosted board can add companies and websites. Its own portfolio often supplies exit information missing from the board. Combining matching names in `withBoard` removed 305 duplicate companies whose websites differed across sources (for example, alasco.de and alasco.com). A board-only source leaves status unknown and may silently drop exited companies.
 
 ## Descriptions (`companies.ts`)
 
