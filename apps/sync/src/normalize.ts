@@ -118,8 +118,14 @@ const postedBy = (at: Posting["postedAt"], now: number) =>
 const HYBRID_OR_REMOTE =
   /^(\p{Lu}[\p{L} .'-]{1,45}) \([Hh]ybrid\) or (\p{Lu}[\p{L} .'-]{1,45}) \([Rr]emote\)(?= [·|–—-]|$)/mu;
 
+const HIRING_PAUSED =
+  /\bwe(?: are|['’]re) (?:not currently|currently not) hiring(?:,? but (?:we are|we['’]re) (?:keeping|leaving) this (?:page|posting)| additional [\w -]{2,40}\s*\.\s*if you are interested in joining)/iu;
+
 const readPosting = (posting: Posting) => {
   const description = plainText(posting.description);
+  if (HIRING_PAUSED.test(description)) {
+    return [];
+  }
   const title = oneLine(decodeHTML(posting.title)).replaceAll(COPIED, "");
   if (description.includes(") or ")) {
     const [, office, remote] = HYBRID_OR_REMOTE.exec(description) ?? [];

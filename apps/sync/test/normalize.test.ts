@@ -433,3 +433,17 @@ describe("newestOfEach", () => {
     { arbitrary: { size: 12 } }
   );
 });
+
+it("omits interest forms when hiring is paused but keeps regional exclusions", () => {
+  const descriptions = [
+    "NOTE: We are not currently hiring, but we are leaving this page up for the future.",
+    "WE ARE NOT CURRENTLY HIRING ADDITIONAL NPs . IF YOU ARE INTERESTED IN JOINING, APPLY BELOW.",
+    "We are not currently hiring in Alaska.",
+  ];
+  expect(
+    prepare(
+      descriptions.map((description) => posted({ description })),
+      0
+    )
+  ).toHaveLength(1);
+});
