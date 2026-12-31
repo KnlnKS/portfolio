@@ -1,9 +1,11 @@
 import { describe, expect, it } from "@effect/vitest";
 import { ALL_COMPANIES, encodeDirectory } from "@portfolio/core/companies";
-import { ALL_JOBS, encodeJobIndex } from "@portfolio/core/jobs";
+import { shardLine, shardPath } from "@portfolio/core/ids";
+import { ALL_JOBS, encodeJobIndex, keyOfJob } from "@portfolio/core/jobs";
 import type { IndexedJob } from "@portfolio/core/jobs";
 import { gzip } from "@portfolio/core/snapshot";
 import { Context, Deferred, Effect, Fiber, Layer } from "effect";
+import { TestClock } from "effect/testing";
 
 import { Catalog, answerable, orWithoutEachFilter } from "../src/catalog.ts";
 import { dataUrl } from "../src/data.ts";
@@ -67,6 +69,22 @@ const searching = (
   );
 };
 
+const path = shardPath("links", ramp.slug);
+const query = { ...ALL_JOBS, saved: ["ramp:42"], hidden: ["ramp:87"] };
+const link = (id: string) => ({
+  url: `https://a.co/${id}`,
+  requisition: `ramp:${id}`,
+});
+const linksFor = (engineer: string, designer: string) =>
+  gzip(
+    new TextEncoder().encode(
+      shardLine(ramp.slug, {
+        [keyOfJob(ramp.slug, job(0, "Engineer"))]: link(engineer),
+        [keyOfJob(ramp.slug, job(0, "Designer"))]: link(designer),
+      })
+    )
+  );
+
 describe("Catalog.layerIndex", () => {
   it.effect("downloads an index on the first search, and only then", () =>
     Effect.gen(function* once() {
@@ -89,6 +107,50 @@ describe("Catalog.layerIndex", () => {
       ]);
       expect(asked).toStrictEqual(["index.bin", "companies.bin"]);
     })
+  );
+
+  it.effect("retries a lost link file and reuses it on the next search", () =>
+    Effect.gen(function* preferences() {
+      const files: Record<string, BodyInit> = { ...(yield* indexes) };
+      const { asked, catalog } = yield* searching(files);
+      const first = yield* Effect.forkChild(catalog.jobs(query));
+      yield* TestClock.adjust("1 millis");
+      files[path] = yield* linksFor("87", "42");
+      yield* TestClock.adjust("1 second");
+      expect((yield* Fiber.join(first)).counts.only).toStrictEqual({
+        saved: 1,
+        hidden: 1,
+      });
+      yield* catalog.jobs({ ...query, only: "saved" });
+      expect(asked.toSorted()).toStrictEqual(
+        ["index.bin", path, path].toSorted()
+      );
+    })
+  );
+
+  it.effect(
+    "follows edited postings and drops closed requisitions across snapshots",
+    () =>
+      Effect.gen(function* changed() {
+        for (const [engineer, designer, saved, hidden] of [
+          ["42", "87", ["Engineer"], 1],
+          ["42", "42", ["Designer", "Engineer"], 0],
+          ["87", "42", ["Designer"], 1],
+          ["87", "99", [], 1],
+        ] as const) {
+          const { catalog } = yield* searching({
+            ...(yield* indexes),
+            [path]: yield* linksFor(engineer, designer),
+          });
+          const found = yield* catalog.jobs({ ...query, only: "saved" });
+          expect(
+            found.groups
+              .flatMap(({ rows }) => rows.flat().map(({ title }) => title))
+              .toSorted()
+          ).toStrictEqual(saved);
+          expect((yield* catalog.jobs(query)).jobs).toBe(2 - hidden);
+        }
+      })
   );
 
   it.effect("opens an index once the loader has started it", () =>

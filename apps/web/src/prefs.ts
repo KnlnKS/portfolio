@@ -2,7 +2,7 @@ import { JobQuery, PREF_LISTS } from "@portfolio/core/jobs";
 import { Effect, Schema, Struct } from "effect";
 import { Command } from "effect/ui";
 
-const KEY = "portfolio:prefs";
+const KEY = "portfolio:prefs:2";
 
 export const Prefs = Schema.Struct(Struct.pick(JobQuery.fields, PREF_LISTS));
 export type Prefs = typeof Prefs.Type;

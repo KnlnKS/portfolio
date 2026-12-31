@@ -13,6 +13,10 @@ export const hash32 = (value: string) => {
 export const jobKey = (companySlug: string, id: number) =>
   `${companySlug}-${id.toString(36)}`;
 
+export const requisitionKey = (slug: string, id: string) => `${slug}:${id}`;
+export const companyOfRequisition = (key: string) =>
+  key.slice(0, key.indexOf(":"));
+
 export const companyOfKey = (key: string) => key.slice(0, key.lastIndexOf("-"));
 
 export const shardFile = (folder: ShardFolder, shard: number) =>

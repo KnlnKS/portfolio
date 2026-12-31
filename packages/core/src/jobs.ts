@@ -343,6 +343,7 @@ const rowAt = (
     posted: index.posted[at] || null,
     salary: stringAt(index.salaryLabel, index.salary[at] ?? 0),
     title,
+    requisition: null,
     url: null,
     workplace: uncode(WORKPLACES, index.workplace[at]) ?? UNSAID_WORKPLACE,
   };

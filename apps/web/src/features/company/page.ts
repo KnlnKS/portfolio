@@ -7,7 +7,7 @@ import { Component, Head, UiSchema } from "effect/ui";
 import { Html, HtmlHead } from "effect/ui/html";
 
 import { GetCompany } from "../../company.ts";
-import { PageEvent } from "../../events.ts";
+import { JobTarget, PageEvent } from "../../events.ts";
 import { Prefs } from "../../prefs.ts";
 import { AppRoute, SITE } from "../../routes.ts";
 import { ExternalLink, Logo, TextButton, focus } from "../../ui/controls.ts";
@@ -18,8 +18,8 @@ import { Heading, Missing } from "../../ui/page.ts";
 const CompanyMessage = UiSchema.TaggedEnum({
   ClickedMore: {},
   OpenedPostings: { key: Schema.String },
-  ClickedSave: { key: Schema.String },
-  ClickedUnhide: { key: Schema.String },
+  ClickedSave: JobTarget.fields,
+  ClickedUnhide: JobTarget.fields,
 });
 
 const BRIEF = 160;
@@ -76,9 +76,12 @@ const CompanyPageNoDeps = Html.component({
       $.evolve({ opened: [...$.model.opened, key] }).run(
         focus(JobTitle.at(key))
       ),
-    ClickedSave: ($, { key }) => $.emit(PageEvent.ToggledSaved({ key })),
-    ClickedUnhide: ($, { key }) =>
-      $.emit(PageEvent.ToggledHidden({ key })).run(focus(JobTitle.at(key))),
+    ClickedSave: ($, { requisition }) =>
+      $.emit(PageEvent.ToggledSaved({ requisition })),
+    ClickedUnhide: ($, { key, requisition }) =>
+      $.emit(PageEvent.ToggledHidden({ requisition })).run(
+        focus(JobTitle.at(key))
+      ),
   },
   view: (h, { more, opened }) => {
     const { known } = h.props;
@@ -147,9 +150,9 @@ const CompanyPageNoDeps = Html.component({
                 hour: h.props.hour,
                 live: h.props.live,
                 mode: "company",
-                onHide: (key) => CompanyMessage.ClickedUnhide({ key }),
+                onHide: CompanyMessage.ClickedUnhide,
                 onOpen: (key) => CompanyMessage.OpenedPostings({ key }),
-                onSave: (key) => CompanyMessage.ClickedSave({ key }),
+                onSave: CompanyMessage.ClickedSave,
                 opened,
                 rows: jobs.rows,
                 prefs: h.props.prefs,

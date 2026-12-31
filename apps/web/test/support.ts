@@ -24,6 +24,7 @@ const posting = (key: string): JobRow => ({
   key,
   location: "",
   posted: 0,
+  requisition: `ramp:${key}`,
   salary: "",
   title: "Engineer",
   url: `https://jobs.ashbyhq.com/ramp/${key}`,

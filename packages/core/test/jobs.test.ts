@@ -265,6 +265,7 @@ const rowOf =
     posted: job.postedAtMillis === null ? null : epochHour(job.postedAtMillis),
     salary: formatSalary(job.salary),
     title: job.title,
+    requisition: null,
     url: null,
     workplace: job.workplace,
   });
