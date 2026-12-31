@@ -27,7 +27,7 @@ const RANGE = new RegExp(
     String.raw`(?:(?<sign>${SIGN})\s?|(?!401[Kk(])(?=\d[\d,.\s]*\d{3}|\d+[Kk])|(?!\d[\d.]*[^\d$€£₹¥]*${SIGN}\s?\d))`,
     String.raw`${amount("low")},?`,
     String.raw`${A_PERIOD}(?:\s?(?<lowCode>${SIGN_AFTER}))?${A_PERIOD}${IN_THE_LOWEST_MARKET}`,
-    String.raw`(?:\s*(?:[-–—]{1,2}|(?:to|TO|and|or)\b)\s*(?:up to\s)?|\s(?=${SIGN}\d{2,3},\d{3}))`,
+    String.raw`(?:\s*(?:[-–—]{1,2}|(?:to|TO|and|or|et)\b)\s*(?:up to\s)?|\s(?=${SIGN}\d{2,3},\d{3}))`,
     String.raw`(?:(?<highSign>${SIGN})\s?)?${amount("high")}${NOT_A_COUNT_OF_TIME}(?:\s?(?<code>${SIGN_AFTER}))?${BEFORE_TAX}`,
     String.raw`(?:\s?(?:\/|per|an?)?\s?(?<period>${PERIOD}))?`,
   ].join(""),
@@ -171,6 +171,7 @@ interface Said {
 const lastSentence = (text: string) => text.split(/[.;!?]\s/u).at(-1) ?? "";
 
 const isOfSomethingElse = (before: string, after: string) =>
+  /\b(?:quotas?|arr|acv|bookings|revenue)\s*[:=]?$/iu.test(before) ||
   WHAT_A_SELLER_BRINGS_IN.test(after) ||
   (NOT_OF_PAY.test(before) && !SURELY_OF_PAY.test(lastSentence(before)));
 

@@ -76,6 +76,9 @@ const repaired = (pay: Pay): Pay | null => {
   if (pay.min === 0 || max <= min * MOST_A_RANGE_SPANS) {
     return { ...pay, max, min };
   }
+  if (/^9{2,}$/u.test(String(min)) && /^9{5,}$/u.test(String(max))) {
+    return null;
+  }
   const inThousands = min * THOUSAND;
   if (inThousands <= max && max <= inThousands * MOST_A_RANGE_SPANS) {
     return { ...pay, max, min: inThousands };
@@ -133,7 +136,7 @@ const payKind = (pay: Pay): Pay => {
     return { ...pay, kind: "onTarget" };
   }
   return pay.kind === "yearly" &&
-    /\btotal comp(?:ensation)?(?:\s*:$|\b.*\bbase (?:plus|and|\+) bonus\b)/iu.test(
+    /\btotal (?:earnings\b|cash compensation\b|comp(?:ensation)?(?:\s*:$|\b.*\bbase (?:plus|and|\+) bonus\b))/iu.test(
       pay.label ?? ""
     )
     ? { ...pay, kind: "total" }
@@ -215,22 +218,31 @@ const statedOrDescribed = (stated: readonly Pay[], description: string) => {
   if (stated.length === 0) {
     return describedPay(description);
   }
-  if (!EARNINGS.test(description) && !stated.every(isOnTarget)) {
+  const annual = /\b(?:brut annuel|annual gross|gross annual)\b/iu.test(
+    description
+  );
+  if (!annual && !EARNINGS.test(description) && !stated.every(isOnTarget)) {
     return stated;
   }
   const described = describedPay(description);
-  const pay = stated.map((one) =>
-    !isOnTarget(one) &&
-    described.some(
-      (other) =>
-        isOnTarget(other) &&
-        other.min === one.min &&
-        other.max === one.max &&
-        sameCurrency(one, other)
-    )
+  const pay = stated.map((one) => {
+    const matches = (other: Pay, times = 1) =>
+      other.min * times === one.min &&
+      other.max * times === one.max &&
+      sameCurrency(one, other);
+    if (annual && one.kind === "yearly") {
+      const yearly = described.find(
+        (other) => other.kind === "yearly" && matches(other, MONTHS_A_YEAR)
+      );
+      if (yearly) {
+        return { ...one, min: yearly.min, max: yearly.max };
+      }
+    }
+    return !isOnTarget(one) &&
+      described.some((other) => isOnTarget(other) && matches(other))
       ? { ...one, label: `${one.label ?? ""} OTE` }
-      : one
-  );
+      : one;
+  });
   return pay.every(isOnTarget)
     ? [
         ...pay,

@@ -404,3 +404,39 @@ describe("postingPay", () => {
     ]).toStrictEqual(["hourly", "hourly", "hourly", "hourly", "yearly"]);
   });
 });
+
+it.each([
+  [
+    "High income potential with total earnings ranging from $450,000 - $950,000 annually",
+    "$450–950k total",
+  ],
+  [
+    "Total Cash Compensation Range $300,000 - $480,000 per year (Total Cash Compensation is composed of a base salary and a target bonus.)",
+    "$300–480k total",
+  ],
+  [
+    "Salary range: $150,000 Base + 10% Commission (annual quota: $1.2-1.8M new business ARR)",
+    "$150k",
+  ],
+  ["Annual salary budget: SGD 145,000", "SGD 145k"],
+  ["Annual Salary Range: $999.00-$999,999.00", ""],
+])("preserves the meaning of %s", (description, expected) => {
+  expect(shown(driverPay(description))).toBe(expected);
+});
+
+it("corrects a monthly field only when the stated annual endpoints agree", () => {
+  const pay = [{ ...flat(408_000, "EUR"), min: 360_000 }];
+  const corrected = postingPay(
+    { pay },
+    "Support",
+    "Rémunération : Entre 30K€ et 34K€ brut annuel"
+  );
+  expect(shown(corrected)).toBe("€30–34k");
+  expect(
+    postingPay(
+      { pay },
+      "Support",
+      "Rémunération : Entre 30K€ et 44K€ brut annuel"
+    )
+  ).toStrictEqual(pay);
+});
