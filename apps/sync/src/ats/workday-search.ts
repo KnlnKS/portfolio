@@ -153,27 +153,28 @@ export const workdaySearch = (url: string) => {
     start: Page,
     filters: Filters,
     jobs: Map<string, typeof Listed.Type>,
-    overlapping: boolean
+    unpublishedIds: Set<string> | undefined
   ) {
     const { total } = start;
-    const batch = overlapping ? new Set<string>() : undefined;
+    const batch = unpublishedIds && new Set<string>();
     const before = jobs.size;
-    let unpublished = 0;
+    let unpublishedCount = 0;
     let offset = 0;
     let pages: readonly Page[] = [start];
     while (pages.length > 0) {
       for (const { jobPostings } of pages) {
         offset += PAGE_SIZE;
         for (const job of jobPostings) {
-          if (job.externalPath) {
+          if (job.externalPath === undefined) {
+            unpublishedCount += 1;
+            unpublishedIds?.add(JSON.stringify(job.bulletFields));
+          } else {
             batch?.add(job.externalPath);
             jobs.set(job.externalPath, job);
-          } else {
-            unpublished += 1;
           }
         }
         if (
-          (batch?.size ?? jobs.size - before) + unpublished !==
+          (batch?.size ?? jobs.size - before) + unpublishedCount !==
           Math.min(offset, total)
         ) {
           return yield* broken(url, "Workday results changed while paging");
@@ -192,6 +193,7 @@ export const workdaySearch = (url: string) => {
     const jobs = new Map<string, typeof Listed.Type>();
     const queue: Query[] = [{ filters: {} }];
     let union: number | undefined;
+    const unpublishedIds = new Set<string>();
     const samples = new Set<string>();
     for (let query = queue.shift(); query; query = queue.shift()) {
       const { filters, count } = query;
@@ -211,7 +213,7 @@ export const workdaySearch = (url: string) => {
           const { parts, union: expected } = plan;
           union = expected;
           for (const job of start.jobPostings) {
-            if (job.externalPath) {
+            if (job.externalPath !== undefined) {
               samples.add(job.externalPath);
             }
           }
@@ -231,9 +233,9 @@ export const workdaySearch = (url: string) => {
           );
         }
       }
-      yield* collect(start, filters, jobs, union !== undefined);
+      yield* collect(start, filters, jobs, union ? unpublishedIds : undefined);
     }
-    if (union && jobs.size !== union) {
+    if (union && jobs.size + unpublishedIds.size !== union) {
       return yield* broken(
         url,
         "Workday job families did not cover the confirmed total"

@@ -18,7 +18,7 @@ const facet = (facetParameter: string, counts: readonly number[]) => ({
 });
 const result = (
   total: number,
-  jobPostings: ReturnType<typeof rows>,
+  jobPostings: (ReturnType<typeof rows>[number] | { bulletFields: string[] })[],
   facets: readonly unknown[] = []
 ) => Response.json({ facets, jobPostings, total });
 
@@ -123,13 +123,10 @@ it.effect(
 );
 
 it.effect(
-  "counts a requisition with no public posting toward the page size only",
+  "checks page size without publishing a hidden requisition",
   Effect.fnUntraced(function* hidden() {
     const site = web(() =>
-      Response.json({
-        total: 2,
-        jobPostings: [{ bulletFields: ["JR366412"] }, ...rows(1, 1)],
-      })
+      result(2, [{ bulletFields: ["JR366412"] }, ...rows(1, 1)])
     );
     expect(
       yield* workdaySearch(URL).list.pipe(Effect.provide(site.layer))
@@ -137,25 +134,30 @@ it.effect(
   })
 );
 
-it.effect("counts a job in multiple families once and verifies the union", () =>
+it.effect("verifies the union of public and hidden requisitions", () =>
   Effect.gen(function* families() {
     for (const missing of [0, 1]) {
       const site = web(({ body }) => {
         if (!body.includes("jobFamilyGroup")) {
           return result(2000, rows(0, 20), [
-            facet("jobFamilyGroup", [1600, 300, 107]),
+            facet("jobFamilyGroup", [1600, 300, 108]),
             facet("workerSubType", [2001, 4]),
             facet("timeType", [2002, 3]),
           ]);
         }
         const left = body.includes('"jobFamilyGroup":["0","1"]');
         const offset = offsetOf(body);
-        const total = left ? 1899 : 107;
+        const total = left ? 1899 : 108;
+        const page = rows(
+          (left ? 0 : 1897 - missing) + offset,
+          Math.min(20, total - offset)
+        );
         return result(
           total,
-          rows(
-            (left ? 0 : 1898 - missing) + offset,
-            Math.min(20, total - offset)
+          page.map((job) =>
+            job.externalPath === "/job/Role_1898"
+              ? { bulletFields: ["JR1898"] }
+              : job
           )
         );
       });
@@ -163,7 +165,10 @@ it.effect("counts a job in multiple families once and verifies the union", () =>
       if (missing) {
         yield* Effect.flip(read);
       } else {
-        expect(yield* read).toStrictEqual(rows(0, 2005));
+        expect(yield* read).toStrictEqual([
+          ...rows(0, 1898),
+          ...rows(1899, 106),
+        ]);
       }
     }
   })
