@@ -96,7 +96,7 @@ describe("listings", () => {
   );
   it.effect(
     "reads location and working mode from the detail when the index carries only a title",
-    Effect.fnUntraced(function* locations() {
+    Effect.fnUntraced(function* listingPlaces() {
       const url = "https://www.floodmapp.com/careers";
       const [posting] = yield* listings.postings(url).pipe(
         Effect.provide(
@@ -408,3 +408,35 @@ describe("careers", () => {
     })
   );
 });
+
+it.effect(
+  "carries each listing location to its own detail unless the detail has a place",
+  () =>
+    Effect.gen(function* listingPlaces() {
+      const role = page(
+        "Rocket Engineer",
+        "Your role is to build rockets. You have years of practice. Apply today."
+      );
+      const jobs = yield* reading({
+        [BOARD]: `<a href="/careers/a"><h3>Engineer</h3><p id="one-location">Remote - Americas</p></a>
+      <a href="/careers/b"><div><h3>Engineer</h3></div><p>Toronto, Canada · Miami, FL</p></a>
+      <li data-location="Poland"><a href="/careers/c">Engineer</a></li>
+      <a href="/careers/d"><span class="Jobs_location__abc">London, UK</span></a>
+      <a href="/careers/e"><h3>Engineer</h3><p>Join our team</p></a>`,
+        [`${CAREERS}/a`]: role,
+        [`${CAREERS}/b`]: role,
+        [`${CAREERS}/c`]: role,
+        [`${CAREERS}/d`]: role,
+        [`${CAREERS}/e`]: page("Rocket Engineer", JOB),
+      });
+      expect(
+        jobs.map(({ locations }) => locations.map(({ name }) => name))
+      ).toStrictEqual([
+        ["Remote - Americas"],
+        ["Toronto, Canada", "Miami, FL"],
+        ["Poland"],
+        ["London, UK"],
+        ["Oslo, Norway"],
+      ]);
+    })
+);

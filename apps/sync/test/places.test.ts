@@ -342,6 +342,7 @@ describe("locator", () => {
   });
 
   it("reads the regions companies hire across as the four the site groups places in", () => {
+    expect(labels("TOLA")).toStrictEqual(["United States"]);
     expect(labels("EMEA", "LATAM")).toStrictEqual(["Europe", "Americas"]);
     expect(labels("Asia Pacific", "Middle East")).toStrictEqual([
       "Asia-Pacific",

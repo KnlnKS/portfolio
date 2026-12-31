@@ -1,13 +1,14 @@
 import { oneLine } from "@portfolio/core/text";
+import { load } from "cheerio";
 import { Effect } from "effect";
 import { decodeHTML } from "entities";
 
 import { SentAgainAfter, fetchPage, isRefusal, missing } from "../http.ts";
-import { incremental } from "./connector.ts";
+import { incremental, unaddressed } from "./connector.ts";
 import type { Ats, Page, Posting } from "./connector.ts";
 import { asHtml, jobPostingsIn, stated } from "./structured.ts";
+import { isListOfFacts } from "./written-place.ts";
 import { cardsOn, jobIn, writtenOn } from "./written.ts";
-import type { Told } from "./written.ts";
 
 const HREF = /<a\b[^>]*?\bhref=["']?([^"'\s>]+)/giu;
 const NUMBERED = /\/page\/\d+\/?$/u;
@@ -41,12 +42,53 @@ const statedOn = ({ html, url }: Page): readonly Posting[] =>
 
 type Links = (link: URL, listing: URL) => boolean;
 
-export const jobsListedOn = (pages: readonly Page[], isJob: Links) => {
+const locationsOn = ({ html, url }: Page, jobs: ReadonlySet<string>) => {
+  const $ = load(html);
+  const places = new Map<string, string>();
+  for (const anchor of $("a[href]")) {
+    const link = $(anchor);
+    const target = URL.parse(link.attr("href") ?? "", url);
+    if (!target || !jobs.has(withoutFragment(target))) {
+      continue;
+    }
+    const named =
+      link.closest("[data-location]").attr("data-location") ??
+      link
+        .find('[id$="-location"], [class*="_location__"], .location')
+        .first()
+        .text();
+    const place = oneLine(
+      named ||
+        (link.find("h3").length ? link.children("p:only-of-type").text() : "")
+    );
+    if (
+      place &&
+      (named || (/(?:,|^Remote\b)/iu.test(place) && isListOfFacts(place)))
+    ) {
+      places.set(withoutFragment(target), place);
+    }
+  }
+  return places;
+};
+
+export const jobsListedOn = (
+  pages: readonly Page[],
+  isJob: Links,
+  details = false
+) => {
   const listed = pages.flatMap((page) => {
     const listing = new URL(page.url);
-    const linked = linksOn(page)
-      .filter((link) => isJob(link, listing) && !NUMBERED.test(link.pathname))
-      .map((link) => ({ id: withoutFragment(link) }));
+    const links = linksOn(page).filter(
+      (link) => isJob(link, listing) && !NUMBERED.test(link.pathname)
+    );
+    const places =
+      details && links.length
+        ? locationsOn(page, new Set(links.map(withoutFragment)))
+        : undefined;
+    const linked = links.map((link) => {
+      const id = withoutFragment(link);
+      return { id, place: places?.get(id) };
+    });
     const jobs = [...statedOn(page), ...linked];
     return jobs.length ? jobs : cardsOn(page);
   });
@@ -80,12 +122,23 @@ export const pagesOf = Effect.fnUntraced(function* pagesOf(url: string) {
   return pages;
 });
 
-const NO_JOB: Told = {
+const NO_JOB = {
+  description: "",
   department: "",
   locations: [],
   pay: [],
   title: "",
   workplace: null,
+};
+
+const detailOn = (page: Page) => {
+  const [posting] = statedOn(page);
+  if (posting && posting.description.length >= SHORTEST_DESCRIPTION) {
+    return posting;
+  }
+  const written = writtenOn(page);
+  const told = posting ?? jobIn(written);
+  return told ? { ...told, description: asHtml(written.text) } : NO_JOB;
 };
 
 export const jobPages = (
@@ -97,7 +150,7 @@ export const jobPages = (
     ats,
     (board) =>
       Effect.map(pagesOf(listing(board)), (pages) =>
-        jobsListedOn(pages, isJob)
+        jobsListedOn(pages, isJob, true)
       ),
     Effect.fnUntraced(function* detail(_board, job) {
       if ("title" in job) {
@@ -108,15 +161,16 @@ export const jobPages = (
           Effect.fail(missing(job.id, "Nothing here: the page is refused"))
         )
       );
-      const [posting] = statedOn(page);
-      const address = { id: job.id, url: job.id };
-      if (posting && posting.description.length >= SHORTEST_DESCRIPTION) {
-        return { ...posting, ...address };
-      }
-      const written = writtenOn(page);
-      const told = posting ?? jobIn(written);
-      return told
-        ? { ...told, ...address, description: asHtml(written.text) }
-        : { ...NO_JOB, ...address, description: "" };
+      const told = detailOn(page);
+      return {
+        ...told,
+        id: job.id,
+        url: job.id,
+        locations:
+          job.place &&
+          !told.locations.some(({ name, address }) => name || address)
+            ? job.place.split(/\s*[·|•]\s*/u).map(unaddressed)
+            : told.locations,
+      };
     })
   );

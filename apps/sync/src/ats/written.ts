@@ -90,7 +90,7 @@ export const cardsOn = ({ html, url }: Page): Posting[] => {
     });
 };
 
-export type Told = Omit<Posting, "description" | "id" | "url">;
+type Told = Omit<Posting, "description" | "id" | "url">;
 
 const isRole = (title: string) =>
   title.length <= LONGEST_TITLE &&

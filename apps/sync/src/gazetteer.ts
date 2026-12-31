@@ -78,7 +78,13 @@ const COUNTRY_NICKNAMES: Readonly<Record<string, readonly string[]>> = {
   NL: ["Holland"],
   SA: ["KSA"],
   TR: ["Türkiye"],
-  US: ["America", "East Coast", "United States of America", "West Coast"],
+  US: [
+    "America",
+    "East Coast",
+    "TOLA",
+    "United States of America",
+    "West Coast",
+  ],
 };
 
 const STATE_NICKNAMES: Readonly<Record<string, readonly string[]>> = {
