@@ -2,9 +2,7 @@
   "name": "Minerva Project",
   "description": "Minerva Project partners with visionary leaders to create new academic programs and build entirely new institutions. Together, we are transforming higher education for the future of humankind.",
   "describedBy": "minervaproject.com",
-  "investors": [
-    "benchmark"
-  ],
+  "investors": [],
   "board": {
     "ats": "breezy",
     "board": "minerva-project"

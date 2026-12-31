@@ -4,8 +4,7 @@
   "description": "Powered by Elasticsearch. Ready to deploy your data? Start free.",
   "describedBy": "elastic.co",
   "investors": [
-    "nea",
-    "benchmark"
+    "nea"
   ],
   "board": {
     "ats": "greenhouse",

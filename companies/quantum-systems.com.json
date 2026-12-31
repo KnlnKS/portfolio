@@ -1,8 +1,6 @@
 {
   "name": "Quantum Systems",
-  "investors": [
-    "bond"
-  ],
+  "investors": [],
   "searched": "2026-12-29",
   "override": {
     "fallback": "private",

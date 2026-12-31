@@ -1,8 +1,6 @@
 {
   "name": "Flink",
-  "investors": [
-    "bond"
-  ],
+  "investors": [],
   "searched": "2026-12-23",
   "override": {
     "fallback": "private",

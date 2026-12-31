@@ -3,8 +3,7 @@
   "description": "Sunday is a subscription service that provides nutrient and soil health plans for gardens and lawns. It uses climate, soil and satellite data to deliver gardening and lawn maintenance-related products and services.",
   "describedBy": "sequoia",
   "investors": [
-    "sequoia",
-    "bond"
+    "sequoia"
   ],
   "searched": "2026-12-23",
   "override": {

@@ -4,8 +4,7 @@
   "description": "An online marketplace for independent design and art.",
   "describedBy": "norwest",
   "investors": [
-    "norwest",
-    "benchmark"
+    "norwest"
   ],
   "board": {
     "ats": "lever",

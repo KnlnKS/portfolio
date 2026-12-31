@@ -8,8 +8,7 @@
     "bessemer",
     "iconiq",
     "ivp",
-    "atomico",
-    "benchmark"
+    "atomico"
   ],
   "board": {
     "ats": "ashby",

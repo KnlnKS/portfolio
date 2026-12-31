@@ -3,8 +3,7 @@
   "description": "Sidecar Health is a health insurtech solution that helps people get the health care they need with price transparency and direct payments for care.",
   "describedBy": "menlo-ventures",
   "investors": [
-    "menlo-ventures",
-    "bond"
+    "menlo-ventures"
   ],
   "board": {
     "ats": "greenhouse",

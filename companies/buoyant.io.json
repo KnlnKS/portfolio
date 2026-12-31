@@ -3,8 +3,7 @@
   "description": "Self-hosted AI inference and enterprise service mesh for Kubernetes, from the creators of Linkerd. Run models and services on infrastructure you control.",
   "describedBy": "buoyant.io",
   "investors": [
-    "gv",
-    "benchmark"
+    "gv"
   ],
   "searched": "2026-12-30",
   "override": {

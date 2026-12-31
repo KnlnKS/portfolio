@@ -3,8 +3,7 @@
   "description": "Protect private applications and services with identity-aware access that evaluates every request from users, services, and AI agents.",
   "describedBy": "pomerium.com",
   "investors": [
-    "bain-capital-ventures",
-    "benchmark"
+    "bain-capital-ventures"
   ],
   "board": {
     "ats": "careers",

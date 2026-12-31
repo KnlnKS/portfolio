@@ -1,8 +1,6 @@
 {
   "name": "Stitch Fix",
-  "investors": [
-    "benchmark"
-  ],
+  "investors": [],
   "board": {
     "ats": "greenhouse",
     "board": "stitchfix"

@@ -8,8 +8,7 @@
     "accel",
     "ivp",
     "atomico",
-    "softbank-vision-fund",
-    "benchmark"
+    "softbank-vision-fund"
   ],
   "board": {
     "ats": "ashby",

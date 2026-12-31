@@ -1,8 +1,6 @@
 {
   "name": "Zillow",
-  "investors": [
-    "benchmark"
-  ],
+  "investors": [],
   "board": {
     "ats": "workday",
     "board": "zillow.wd5.myworkdayjobs.com/Zillow_Group_External"

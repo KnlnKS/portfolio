@@ -2,9 +2,7 @@
   "name": "Asaas",
   "description": "Ofereça diferentes formas de pagamento, gerencie cobranças, emita notas, antecipe recebíveis e pague fornecedores. Tudo em um só lugar.",
   "describedBy": "asaas.com",
-  "investors": [
-    "bond"
-  ],
+  "investors": [],
   "searched": "2026-12-30",
   "override": {
     "fallback": "private",

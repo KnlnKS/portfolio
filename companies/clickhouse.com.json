@@ -11,11 +11,9 @@
     "battery-ventures",
     "craft-ventures",
     "coatue",
-    "bond",
     "redpoint",
     "ivp",
-    "firstmark",
-    "benchmark"
+    "firstmark"
   ],
   "board": {
     "ats": "ashby",

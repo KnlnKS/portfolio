@@ -3,9 +3,7 @@
   "slug": "team-alwayz-co",
   "description": "레브잇 채용 홈페이지입니다.",
   "describedBy": "team.alwayz.co",
-  "investors": [
-    "bond"
-  ],
+  "investors": [],
   "searched": "2026-12-23",
   "override": {
     "fallback": "private",
