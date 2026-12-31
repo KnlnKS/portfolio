@@ -12,6 +12,9 @@
   "searched": "2026-12-13",
   "override": {
     "fallback": "private",
-    "why": "Its site is live with a 2026 copyright, and it launched an AI Builder Program in March 2026."
+    "why": "Leland operates a coaching marketplace. Its Coaches department recruits contract coaches for the marketplace. Staff jobs and internships are listed separately.",
+    "departments": [
+      "-Coaches"
+    ]
   }
 }
