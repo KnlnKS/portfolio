@@ -11,5 +11,9 @@
     "ats": "greenhouse",
     "board": "yubico"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "status": "public",
+    "why": "Yubico trades on Nasdaq Stockholm. https://investors.yubico.com/en/investors/the-share/"
+  }
 }

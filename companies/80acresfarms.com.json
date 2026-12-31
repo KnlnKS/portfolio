@@ -9,5 +9,9 @@
     "ats": "adp",
     "board": "e3f7ddd0-3b05-44b2-8172-16d19c7f63cb/19000101_000001"
   },
-  "searched": "2026-12-26"
+  "searched": "2026-12-26",
+  "override": {
+    "fallback": "private",
+    "why": "80 Acres Farms merged with Soli Organic and continues as a privately held business. https://www.80acresfarms.com/2025/08/18/indoor-farming-leaders-unite-to-build-a-national-powerhouse/"
+  }
 }

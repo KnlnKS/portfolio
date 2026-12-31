@@ -9,5 +9,9 @@
     "ats": "ashby",
     "board": "qualitate"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "private",
+    "why": "Operating independently with private backing and no reported listing or sale at the December 2026 review. https://www.qualitate.io/news/qualitate-announces-25m-series-a"
+  }
 }

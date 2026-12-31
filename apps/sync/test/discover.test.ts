@@ -218,6 +218,16 @@ describe("discover", () => {
       })
   );
 
+  it.effect("keeps the last reported status when the investor omits it", () =>
+    Effect.gen(function* omitted() {
+      const { kept } = yield* discovered(
+        new Map([["acme.com", { ...ACME, investors: ["south-park-commons"] }]]),
+        southParkListing([{ domain: "acme.com", name: "Acme" }])
+      );
+      expect(kept.get("acme.com")?.status).toBe("public");
+    })
+  );
+
   it.effect(
     "names the companies with a board that stay off the site for want of a status",
     () =>

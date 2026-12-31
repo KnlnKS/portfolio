@@ -54,6 +54,9 @@ const MAY_LEAD_PEOPLE = /\b(?:manager|director|lead)\b/u;
 const SAYS_IT_LEADS_PEOPLE =
   /\b(?:(?:your|with|manag\w*|lead\w*|coach\w*|develop\w*|motivat\w*|\d+\+?) direct reports\b|people management (?:experience|responsibilit\w*)|people management: (?=oversee|manage|supervise|lead)|(?:includes?|with) people management\b|manag(?:e|ing) (?:a|your) team\b|lead(?:ing)? (?:a|your) team of \w+|lead and train (?:a |the )?(?:\w+ ){0,2}team|supervise and support (?:pharmacists|nurses|staff)|(?:build|grow)(?:ing)?,? and (?:lead|manage|scale)(?:ing)? (?:a|your|the) (?:skilled )?team\b|manag(?:e|ing),? (?:coach(?:ing)?,? )?and develop (?:a |the |your )?(?:[\w-]+ ){0,3}?(?:team|direct reports?|people|individual contributors|staff)\b|supervis(?:e|ing) (?:a|the|your) (?:team|staff|crew)\b)/u;
 
+const INDIVIDUAL_REMIT =
+  /\b(?:this(?: role| position| job)?|it|manager) is an? (?:(?!not\b)[\w-]+,? ){0,3}individual contributor\b/iu;
+
 const SAYS_IT_HAS_NO_REPORTS =
   /\bindividual contributor\b|\b(?:no|without(?: any)?(?: formal)?|not have) (?:direct reports|people management)|\bnot (?:to )?(?:a |include |involve )?(?:people )?manag(?:e|ement|er|ing)\b/u;
 
@@ -213,6 +216,18 @@ const stated = (title: Title, description: string) => {
   const { role, text } = title;
   if (INTERN.test(text)) {
     return "intern";
+  }
+  if (MAY_LEAD_PEOPLE.test(text)) {
+    const remit = INDIVIDUAL_REMIT.exec(description);
+    if (remit) {
+      if (/\bdirector\b/u.test(text)) {
+        return "senior";
+      }
+      return (
+        individual(title) ??
+        (/\bsenior\b/iu.test(remit[0]) ? "senior" : undefined)
+      );
+    }
   }
   if (EXECUTIVE_ROLE.test(role)) {
     return "executive";

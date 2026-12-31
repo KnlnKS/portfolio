@@ -317,3 +317,19 @@ describe("namedWorkplace", () => {
     ]);
   });
 });
+
+it("resolves conflicts between location tags and explicit attendance", () => {
+  expect(
+    settledWorkplace(
+      "remote",
+      "Work Location: Onsite at the base (This is not a remote position)"
+    )
+  ).toBe("onsite");
+  const schedule =
+    "#LI-Onsite Our in-office work policy is designed to keep you connected - with four days a week in the office and Fridays from home for those near one of our offices.";
+  expect(settledWorkplace(null, schedule)).toBe("hybrid");
+  expect(
+    settledWorkplace(null, schedule.replace("#LI-Onsite", "#LI-Remote"))
+  ).toBe("remote");
+  expect(settledWorkplace("remote", schedule)).toBe("remote");
+});

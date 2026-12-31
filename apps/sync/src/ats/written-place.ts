@@ -21,7 +21,7 @@ const NAMES_A_PLACE =
   /(?<!\p{L})(?:\p{Lu}\p{L}*\p{Ll}|(?:ANZ|APAC|EMEA|LATAM|NYC?|SF|UAE|UK|USA?)(?!\p{L}))/u;
 const ANOTHER_FACT = /[\d:]|time$|\b(?:grad|internship)\b/iu;
 
-const isListOfFacts = (line: string) =>
+export const isListOfFacts = (line: string) =>
   line.length <= LONGEST_LINE &&
   !HEADING_OR_SENTENCE.test(line) &&
   [...line.replaceAll(TERMS, "").matchAll(WORDS)].every(

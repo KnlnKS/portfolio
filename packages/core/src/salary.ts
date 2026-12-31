@@ -46,6 +46,7 @@ const USD_RATES: Readonly<Record<string, number>> = {
   HUF: 0.00292,
   ILS: 0.303,
   INR: 0.0108,
+  ISK: 0.00784,
   JPY: 0.00618,
   KHR: 0.000245,
   KRW: 0.000749,

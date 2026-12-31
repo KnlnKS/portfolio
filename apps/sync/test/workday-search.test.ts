@@ -136,3 +136,35 @@ it.effect(
     ).toStrictEqual(rows(1, 1));
   })
 );
+
+it.effect("counts a job in multiple families once and verifies the union", () =>
+  Effect.gen(function* families() {
+    for (const missing of [0, 1]) {
+      const site = web(({ body }) => {
+        if (!body.includes("jobFamilyGroup")) {
+          return result(2000, rows(0, 20), [
+            facet("jobFamilyGroup", [1600, 300, 107]),
+            facet("workerSubType", [2001, 4]),
+            facet("timeType", [2002, 3]),
+          ]);
+        }
+        const left = body.includes('"jobFamilyGroup":["0","1"]');
+        const offset = offsetOf(body);
+        const total = left ? 1899 : 107;
+        return result(
+          total,
+          rows(
+            (left ? 0 : 1898 - missing) + offset,
+            Math.min(20, total - offset)
+          )
+        );
+      });
+      const read = workdaySearch(URL).list.pipe(Effect.provide(site.layer));
+      if (missing) {
+        yield* Effect.flip(read);
+      } else {
+        expect(yield* read).toStrictEqual(rows(0, 2005));
+      }
+    }
+  })
+);

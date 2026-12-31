@@ -6,13 +6,9 @@
     "salesforce-ventures",
     "cisco-investments"
   ],
-  "board": {
-    "ats": "teamtailor",
-    "board": "teamviewer.teamtailor.com"
-  },
-  "searched": "2026-12-16",
   "override": {
     "fallback": "acquired",
-    "why": "TeamViewer bought Upskill and folded its Skylight platform into TeamViewer Frontline; upskill.io redirects to TeamViewer's acquisitions page."
+    "board": null,
+    "why": "TeamViewer bought Upskill and folded its Skylight platform into TeamViewer Frontline; upskill.io redirects to TeamViewer's acquisitions page. The linked board belongs to TeamViewer and is already listed there."
   }
 }

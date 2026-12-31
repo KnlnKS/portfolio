@@ -332,3 +332,9 @@ describe("describedPay", () => {
     ).toStrictEqual(["$ 90000-120000"]);
   });
 });
+
+it("honors the currency after a dollar sign and the stated monthly period", () => {
+  expect(
+    ranges("For this role, the estimated pay rate is $725,000 ISK per month.")
+  ).toStrictEqual(["ISK 8700000-8700000"]);
+});

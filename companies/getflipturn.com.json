@@ -11,5 +11,9 @@
     "ats": "ashby",
     "board": "flipturn"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "status": "acquired",
+    "why": "Flipturn says it is now part of Einride. https://jobs.ashbyhq.com/flipturn/a823b2a8-e196-4c01-969c-a025ff7a4909"
+  }
 }

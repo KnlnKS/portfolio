@@ -10,5 +10,9 @@
     "board": "veeamsoftware"
   },
   "guessed": true,
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "private",
+    "why": "Insight Partners owns Veeam, which continues to operate and hire independently. https://www.veeam.com/company/press-release/insight-partners-completes-acquisition-of-cloud-data-management-leader-veeam-for-a-value-of-5-billion-dollars.html"
+  }
 }

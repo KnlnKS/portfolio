@@ -6,9 +6,8 @@
   "investors": [
     "y-combinator"
   ],
-  "board": {
-    "ats": "careers",
-    "board": "https://www.splashtop.com/job-openings"
-  },
-  "searched": "2026-12-29"
+  "override": {
+    "board": null,
+    "why": "The linked board belongs to Splashtop and is already listed there."
+  }
 }

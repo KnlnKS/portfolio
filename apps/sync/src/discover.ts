@@ -228,7 +228,8 @@ export const discover = Effect.fn("discover")(function* discover(
     Effect.fnUntraced(function* record(listed) {
       const previous = known.get(recordedAt(listed.domain));
       const override = previous?.override;
-      const company = corrected(listed, override);
+      const status = listed.status ?? previous?.status ?? null;
+      const company = corrected({ ...listed, status }, override);
       const finding = isSearchable(company, override)
         ? yield* boards.find(company, previous ?? UNSEARCHED).pipe(
             Effect.catch((error) => {
@@ -247,7 +248,7 @@ export const discover = Effect.fn("discover")(function* discover(
         name: listed.name,
         override,
         slug: listed.slug === slugify(listed.name) ? null : listed.slug,
-        status: listed.status,
+        status,
       };
       yield* records.write(listed.domain, next);
       done += 1;

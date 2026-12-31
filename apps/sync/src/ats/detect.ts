@@ -204,7 +204,9 @@ const scan = Effect.fn("detect.scan")(function* scan(prospect: Prospect) {
   const home = yield* load([`https://${prospect.domain}`], constTrue);
   const sites = [
     prospect.domain,
-    ...home.flatMap(({ url }) => companyDomain(url) ?? []),
+    ...(prospect.status === "acquired"
+      ? []
+      : home.flatMap(({ url }) => companyDomain(url) ?? [])),
   ];
   const ours = (...urls: readonly string[]) =>
     urls.some((url) => sites.some((site) => isWithin(url, site)));

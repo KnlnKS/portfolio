@@ -10,5 +10,11 @@
     "ats": "workable",
     "board": "runware"
   },
-  "searched": "2026-12-11"
+  "searched": "2026-12-11",
+  "override": {
+    "backedBy": [
+      "a16z"
+    ],
+    "why": "Runware names a16z speedrun as an investor. https://runware.ai/blog/runware-raises-50m-series-a-to-power-all-intelligent-applications"
+  }
 }

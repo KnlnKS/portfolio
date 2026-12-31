@@ -7,13 +7,9 @@
   "investors": [
     "a16z"
   ],
-  "board": {
-    "ats": "careers",
-    "board": "http://www.fireblocks.com/careers"
-  },
-  "searched": "2026-12-30",
   "override": {
     "status": "acquired",
+    "board": null,
     "why": "Acquired by Fireblocks in 2025; dynamic.xyz now forwards to fireblocks.com."
   }
 }

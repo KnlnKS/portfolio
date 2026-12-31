@@ -15,5 +15,11 @@
     "emergence",
     "general-atlantic"
   ],
-  "searched": "2026-12-26"
+  "override": {
+    "board": {
+      "ats": "greenhouse",
+      "board": "boxinc"
+    },
+    "why": "Box lists its openings under boxinc. https://job-boards.greenhouse.io/boxinc"
+  }
 }

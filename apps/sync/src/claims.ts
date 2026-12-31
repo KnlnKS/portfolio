@@ -20,10 +20,7 @@ const linksTo = (
   { domain }: Listed
 ) => jobs.some(({ url }) => isWithin(url, domain));
 
-export const settleClaims = <
-  Job extends { readonly url: string },
-  Company extends Listed,
->(
+const ownersOf = <Job extends { readonly url: string }, Company extends Listed>(
   found: readonly Indexed<Job, Company>[]
 ): Indexed<Job, Company>[] =>
   Object.values(
@@ -57,3 +54,48 @@ export const settleClaims = <
     ];
     return [{ ...owner, company: { ...owner.company, investors } }];
   });
+
+const requisition = (url: string) => /_(JR\d+)(?:-\d+)?$/iu.exec(url)?.[1];
+
+export const settleClaims = <
+  Job extends { readonly url: string },
+  Company extends Listed,
+>(
+  found: readonly Indexed<Job, Company>[]
+) => {
+  const owners = ownersOf(found);
+  const tenants = Map.groupBy(
+    owners.filter(({ ref }) => ref.ats === "workday"),
+    ({ ref }) => ref.board.slice(0, ref.board.lastIndexOf("/"))
+  );
+  const claimed = new Map<string, Set<string>>();
+  for (const sites of tenants.values()) {
+    if (sites.length < 2) {
+      continue;
+    }
+    const ids = new Set<string>();
+    for (const { ref, company, jobs } of sites) {
+      const site = ref.board.slice(ref.board.lastIndexOf("/") + 1);
+      if (!namedAfter({ ...ref, board: site }, company)) {
+        claimed.set(ref.board, ids);
+        continue;
+      }
+      for (const { url } of jobs) {
+        const id = requisition(url);
+        if (id) {
+          ids.add(id);
+        }
+      }
+    }
+  }
+  return owners.flatMap((owner) => {
+    const ids = claimed.get(owner.ref.board);
+    if (!ids?.size) {
+      return [owner];
+    }
+    const jobs = owner.jobs.filter(
+      ({ url }) => !ids.has(requisition(url) ?? "")
+    );
+    return jobs.length ? [{ ...owner, jobs }] : [];
+  });
+};

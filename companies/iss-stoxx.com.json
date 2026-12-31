@@ -5,13 +5,12 @@
   "investors": [
     "general-atlantic"
   ],
-  "board": {
-    "ats": "workday",
-    "board": "issgovernance.wd1.myworkdayjobs.com/ISScareers"
-  },
-  "searched": "2026-12-25",
   "override": {
     "fallback": "acquired",
-    "why": "Deutsche Börse, its majority owner since 2021, agreed in February 2026 to buy General Atlantic's last 20%. It hires under its own name."
+    "board": {
+      "ats": "workday",
+      "board": "issgovernance.wd1.myworkdayjobs.com/ISScareers"
+    },
+    "why": "Deutsche Börse, its majority owner since 2021, agreed in February 2026 to buy General Atlantic's last 20%. It hires under its own name. All 52 listings on ISScareers name ISS STOXX. https://www.iss-stoxx.com/about/careers/"
   }
 }
