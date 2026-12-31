@@ -6,7 +6,8 @@ import {
 import type { Salary } from "@portfolio/core/salary";
 
 export const EARNINGS = /\b(?:ote|on[- ]target earnings)\b/iu;
-const TARGET_RANGE = /\b(?:on[- ]target earnings(?: \(ote\))?|ote) range\b/iu;
+const TARGET_RANGE =
+  /\b(?:on[- ]target earnings(?: \(["“']?ote["”']?\))?|ote) range\b/iu;
 
 export const earningsLabel = (
   title: string,

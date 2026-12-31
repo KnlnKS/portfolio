@@ -60,8 +60,18 @@ describe("greenhouse", () => {
               blurb:
                 "Salary range for non-commissionable roles or on-target earnings for commissionable roles.",
             },
+            {
+              currency_type: "USD",
+              max_cents: 18_000_000,
+              min_cents: 13_000_000,
+              title: "Zone 3 Pay Range",
+            },
           ],
         },
+      ]);
+      expect(posting?.pay.map(({ kind }) => kind)).toStrictEqual([
+        "baseOrTarget",
+        "baseOrTarget",
       ]);
       const [pay] = posting?.pay ?? [];
       expect(formatSalary(pay ?? null)).toBe("$150–200k base or OTE");
@@ -145,3 +155,30 @@ describe("greenhouse", () => {
     })
   );
 });
+
+it.effect(
+  "applies a conditional earnings note only to the named department",
+  () =>
+    Effect.gen(function* sales() {
+      const postings = yield* read(
+        ["Sales", "Engineering"].map((name, id) => ({
+          ...job(id, "Boston"),
+          departments: [{ name }],
+          pay_input_ranges: [
+            {
+              currency_type: "USD",
+              min_cents: 22_000_000,
+              max_cents: 30_000_000,
+              title: "Annual Salary:",
+              blurb:
+                'For sales roles, the range provided is the role’s On Target Earnings ("OTE") range, including annual base salary.',
+            },
+          ],
+        }))
+      );
+      expect(postings.map(({ pay }) => pay[0]?.label)).toStrictEqual([
+        "Annual Salary: OTE",
+        "Annual Salary:",
+      ]);
+    })
+);

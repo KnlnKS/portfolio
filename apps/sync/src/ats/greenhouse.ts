@@ -51,8 +51,18 @@ type Job = (typeof Board.Type)["jobs"][number];
 
 const SENT_WHOLE = new Set(["HUF", "JPY"]);
 
-const payOf = ({ pay_input_ranges }: Job) =>
-  (pay_input_ranges ?? []).flatMap((range) => {
+const CONDITIONAL =
+  /\bnon-commissionable roles or on[- ]target earnings for commissionable roles\b/iu;
+
+const payOf = ({ departments, pay_input_ranges }: Job) => {
+  const ranges = pay_input_ranges ?? [];
+  const conditional = ranges.some(({ blurb }) => CONDITIONAL.test(blurb ?? ""));
+  return ranges.flatMap((range) => {
+    const note =
+      /\bfor sales roles\b/iu.test(range.blurb ?? "") &&
+      !departments?.some(({ name }) => /\bsales$/iu.test(name))
+        ? undefined
+        : range.blurb;
     const unit = SENT_WHOLE.has(range.currency_type ?? "") ? 1 : 100;
     const label = range.title ?? "";
     return annual(
@@ -61,14 +71,12 @@ const payOf = ({ pay_input_ranges }: Job) =>
       range.currency_type,
       label
     ).map((pay): Pay =>
-      pay.kind === "yearly" &&
-      /\bnon-commissionable roles or on[- ]target earnings for commissionable roles\b/iu.test(
-        range.blurb ?? ""
-      )
+      pay.kind === "yearly" && conditional
         ? { ...pay, kind: "baseOrTarget", label }
-        : { ...pay, label: earningsLabel(label, range.blurb) }
+        : { ...pay, label: earningsLabel(label, note) }
     );
   });
+};
 
 const NAMES_ONLY_A_WORKPLACE =
   /^(?:hybrid|distributed|in[- ]office|on[- ]?site)$/iu;
