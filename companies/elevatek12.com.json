@@ -6,13 +6,9 @@
   "investors": [
     "general-catalyst"
   ],
-  "board": {
-    "ats": "workable",
-    "board": "fullmind"
-  },
-  "searched": "2026-12-17",
   "override": {
     "status": "acquired",
-    "why": "Fullmind announced its purchase of Elevate K-12 on 12 March 2026, and the site says so."
+    "board": null,
+    "why": "Fullmind announced its purchase of Elevate K-12 on 12 March 2026, and the site says so. All 19 openings on the linked board name Fullmind."
   }
 }

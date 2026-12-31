@@ -416,6 +416,19 @@ describe("detect", () => {
     })
   );
 
+  it.effect("does not treat a buyer's listings as the acquired company's", () =>
+    Effect.gen(function* acquired() {
+      const found = yield* detected(
+        site(
+          { [HOME]: link("/careers/engineer") },
+          { [HOME]: "https://buyer.com/careers" }
+        ),
+        { ...acme, status: "acquired" }
+      );
+      expect(found.boards).toStrictEqual([]);
+    })
+  );
+
   it.effect("counts the site its address forwards to as its own", () =>
     Effect.gen(function* forwarded() {
       const found = yield* detected(

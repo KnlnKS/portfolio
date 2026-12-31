@@ -7,9 +7,8 @@
     "norwest",
     "nea"
   ],
-  "board": {
-    "ats": "careers",
-    "board": "https://lakefrontbio.com/join-us/"
-  },
-  "searched": "2026-12-29"
+  "override": {
+    "board": null,
+    "why": "Gilead and Lakefront bought Ouro. The linked careers page lists Lakefront openings."
+  }
 }

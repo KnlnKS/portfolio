@@ -7,9 +7,8 @@
     "insight-partners",
     "battery-ventures"
   ],
-  "board": {
-    "ats": "careers",
-    "board": "https://www.salesforce.com/company/careers/"
-  },
-  "searched": "2026-12-29"
+  "override": {
+    "board": null,
+    "why": "The linked careers site lists jobs across Salesforce."
+  }
 }

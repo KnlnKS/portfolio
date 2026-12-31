@@ -5,13 +5,9 @@
   "investors": [
     "salesforce-ventures"
   ],
-  "board": {
-    "ats": "teamtailor",
-    "board": "careers.orisha.com"
-  },
-  "searched": "2026-12-16",
   "override": {
     "fallback": "acquired",
+    "board": null,
     "why": "Finalcad merged with Wizzcad in 2023 to form Advae, which Orisha bought in March 2025; the domain redirects to Orisha, which sells Finalcad as the site-monitoring app of Orisha Construction."
   }
 }

@@ -11,13 +11,14 @@ import {
 } from "effect";
 
 import type { BoardRef } from "./ats/connector.ts";
-import { detect, hinted } from "./ats/detect.ts";
+import { detect, hinted, namedAfter } from "./ats/detect.ts";
 import { connectors, isBackup } from "./ats/registry.ts";
 import type { Company } from "./companies.ts";
 import { broken, isMissing, sourceFailure } from "./http.ts";
 import type { SourceError } from "./http.ts";
 import { hasOpening } from "./openings.ts";
 import type { Finding } from "./records.ts";
+import { isWithin } from "./url.ts";
 import { considerHints } from "./vc/consider.ts";
 
 const LOOKS_AGAIN_EVERY_DAYS = 14;
@@ -128,8 +129,17 @@ export const boardSearch = Effect.fn("boardSearch")(function* boardSearch(
   const scan = ({ domain, name, status }: Prospect) =>
     Cache.get(sites, { domain, name, status });
 
-  const plan = (domain: string, { board, searched }: Finding) => {
-    const due = isDue(searched, today, domain);
+  const plan = (company: Prospect, { board, searched }: Finding) => {
+    if (
+      board &&
+      company.status === "acquired" &&
+      !(board.ats === "careers"
+        ? isWithin(board.board, company.domain)
+        : namedAfter(board, company))
+    ) {
+      return { due: true, checkFirst: null };
+    }
+    const due = isDue(searched, today, company.domain);
     return {
       due,
       checkFirst: board && !(due && isBackup(board)) ? board : null,
@@ -140,7 +150,7 @@ export const boardSearch = Effect.fn("boardSearch")(function* boardSearch(
     company: Prospect,
     previous: Finding
   ) {
-    const { checkFirst, due } = plan(company.domain, previous);
+    const { checkFirst, due } = plan(company, previous);
     const board =
       checkFirst ?? (due ? (yield* scan(company)).boards[0] : undefined);
     if (board) {
@@ -198,7 +208,7 @@ export const boardSearch = Effect.fn("boardSearch")(function* boardSearch(
     company: Company,
     previous: Finding
   ) {
-    const { checkFirst, due } = plan(company.domain, previous);
+    const { checkFirst, due } = plan(company, previous);
     const kept = checkFirst
       ? yield* firstLive(company, [checkFirst], previous.guessed)
       : undefined;

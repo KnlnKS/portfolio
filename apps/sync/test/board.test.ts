@@ -477,3 +477,14 @@ describe("findBoard", () => {
       })
   );
 });
+
+it.effect("rechecks a buyer's live board immediately after a sale", () =>
+  Effect.gen(function* sold() {
+    const site = web(({ url }) =>
+      url === lever("buyer") ? Response.json([ROLE]) : refuse(404)
+    );
+    const previous = recorded({ board: onLever("buyer"), searched: TODAY });
+    const result = yield* find(site, previous, { ...acme, status: "acquired" });
+    expect(result.board).toBeNull();
+  })
+);

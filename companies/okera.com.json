@@ -6,9 +6,8 @@
   "investors": [
     "bessemer"
   ],
-  "board": {
-    "ats": "careers",
-    "board": "https://www.databricks.com/company/careers/open-positions"
-  },
-  "searched": "2026-12-29"
+  "override": {
+    "board": null,
+    "why": "The careers page lists Databricks openings across the buyer's business."
+  }
 }
