@@ -12,5 +12,11 @@
     "ats": "workday",
     "board": "stord.wd503.myworkdayjobs.com/Stord_External_Career"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "backedBy": [
+      "founders-fund"
+    ],
+    "why": "Stord names Founders Fund in its Series F announcement. https://www.stord.com/newsroom/stord-raises-250m-series-f"
+  }
 }

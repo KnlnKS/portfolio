@@ -10,5 +10,9 @@
     "ats": "greenhouse",
     "board": "workera"
   },
-  "searched": "2026-12-13"
+  "searched": "2026-12-13",
+  "override": {
+    "status": "acquired",
+    "why": "Workera says it is now part of Pearson. https://job-boards.greenhouse.io/workera/jobs/4765633005"
+  }
 }
