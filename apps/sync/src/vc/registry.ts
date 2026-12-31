@@ -13,7 +13,6 @@ import { contrary } from "./contrary.ts";
 import { conviction } from "./conviction.ts";
 import { craft } from "./craft.ts";
 import { crv } from "./crv.ts";
-import { dragonfly } from "./dragonfly.ts";
 import { eightVc } from "./eight-vc.ts";
 import { emergence } from "./emergence.ts";
 import { felicis } from "./felicis.ts";
@@ -106,7 +105,6 @@ export const investors: readonly VcConnector[] = [
   atomico,
   amplify,
   sapphire,
-  dragonfly,
   neo,
   initialized,
   crv,

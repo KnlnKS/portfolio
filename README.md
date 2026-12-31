@@ -1,6 +1,6 @@
 # Portfolio
 
-A job board for venture-backed companies. It reads the portfolios of 63 venture firms, finds each company's own job board, and indexes every open role into one fast, searchable list.
+A job board for venture-backed companies. It reads the portfolios of 62 venture firms, finds each company's own job board, and indexes every open role into one fast, searchable list.
 
 ## How it works
 
