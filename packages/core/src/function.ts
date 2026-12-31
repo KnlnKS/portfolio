@@ -5,7 +5,7 @@ type Rules = readonly (readonly [JobFunction, RegExp])[];
 const COMPOUNDS: Rules = [
   [
     "clinical",
-    /\bbehavio\w* (?:analyst|technician)\b|\b(?:community health|drug safety)\b|\bresearch (?:\w+ )?nurses?\b/u,
+    /\bdevelopment asset leader\b|\bbehavio\w* (?:analyst|technician)\b|\b(?:community health|drug safety)\b|\bresearch (?:\w+ )?nurses?\b/u,
   ],
   [
     "clinical",
@@ -21,6 +21,7 @@ const COMPOUNDS: Rules = [
     "operations",
     /\b(?:physical|industrial|site|facility|personnel|special) security\b/u,
   ],
+  ["engineering", /\bforward[ -]deployed software engineer(?:s|ing)?\b/u],
   [
     "sales",
     /\bforward deployed\b|\bbusiness developers?\b|\blegal engineer\w*/u,
@@ -413,7 +414,7 @@ export const classifyFunction = (
     group.toLowerCase().replace(DESIGN_AMONG_OTHERS, "")
   );
   if (
-    /^sales associate\b/u.test(lower) &&
+    /^(?:sales associate|team member)\b/u.test(lower) &&
     teams.some((group) => /^retail\b/u.test(group))
   ) {
     return "retail";

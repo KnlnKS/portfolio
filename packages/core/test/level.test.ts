@@ -372,3 +372,31 @@ describe("classifyLevels", () => {
     }
   );
 });
+
+it("uses an explicit individual remit even for management titles", () => {
+  const title = "Manager, Business Development";
+  expect(
+    classifyLevel(
+      "Staff Product Manager",
+      "This is a senior individual contributor role."
+    )
+  ).toBe("staff");
+  expect(
+    classifyLevel(
+      "Associate Director, Compliance",
+      "This is a senior individual contributor role."
+    )
+  ).toBe("senior");
+  expect(
+    classifyLevel("Sales Director", "This is an individual contributor role.")
+  ).toBe("senior");
+  expect(
+    classifyLevel(title, "This is a senior individual contributor role.")
+  ).toBe("senior");
+  expect(
+    classifyLevel(title, "This is an individual contributor position.")
+  ).toBe("mid");
+  expect(
+    classifyLevel(title, "Coach each individual contributor on your team.")
+  ).toBe("manager");
+});

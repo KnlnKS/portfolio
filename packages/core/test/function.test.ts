@@ -60,7 +60,9 @@ describe("classifyFunction", () => {
     ["Board Certified Behavior Analyst (BCBA)", "clinical"],
     ["Urgent Care Medical Assistant", "clinical"],
     ["Senior Clinical Data Engineer", "data"],
-    ["Forward Deployed Software Engineer", "sales"],
+    ["Forward Deployed Software Engineer", "engineering"],
+    ["Forward-Deployed Software Engineer", "engineering"],
+    ["Forward Deployed Software Engineering Manager", "engineering"],
     ["Staff Software Engineer -Tax Setup", "engineering"],
     ["SoC Micro-Architect & RTL Designer", "engineering"],
     ["Director of Product Security", "engineering"],
@@ -153,6 +155,12 @@ describe("classifyFunction", () => {
   });
 
   it.each([
+    ["Team Member (Part Time)", "Retail - West", "retail"],
+    [
+      "Vice President, Development Asset Leader, Liver Franchise",
+      "R&D Executive",
+      "clinical",
+    ],
     ["Release Manager", "Release & Compliance", "engineering"],
     ["Senior Proposal Specialist", "Government Affairs", "sales"],
     ["Manager, Proposals and Capture", "Legal and Business Affairs", "sales"],
