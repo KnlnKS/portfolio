@@ -1,10 +1,6 @@
 {
   "name": "Internet Game",
-  "description": "Internet Game makes multiplayer games for the browser.",
-  "describedBy": "dragonfly",
-  "investors": [
-    "dragonfly"
-  ],
+  "investors": [],
   "searched": "2026-12-27",
   "override": {
     "fallback": "private",

@@ -2,9 +2,7 @@
   "name": "Paradigm",
   "description": "Deep liquidity for 120+ products across any asset, instrument or strategy. Trade with any counterparty and settle on the venue of your choice.",
   "describedBy": "paradigm.co",
-  "investors": [
-    "dragonfly"
-  ],
+  "investors": [],
   "board": {
     "ats": "hosted",
     "board": "careers.kula.ai/paradigm"

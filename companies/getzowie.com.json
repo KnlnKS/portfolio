@@ -1,0 +1,17 @@
+{
+  "name": "Zowie",
+  "description": "The AI agent platform leading enterprises trust to run in production. Monos, InPost, Decathlon, and Payoneer - customer-facing AI that resolves, acts, and scales.",
+  "describedBy": "getzowie.com",
+  "investors": [
+    "tiger-global"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "zowie"
+  },
+  "searched": "2026-12-31",
+  "override": {
+    "fallback": "private",
+    "why": "Zowie operates as a venture-backed customer service software company and recruits on Ashby."
+  }
+}

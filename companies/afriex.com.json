@@ -1,11 +1,10 @@
 {
   "name": "Afriex",
   "status": "private",
-  "description": "Afriex allows users to make instant, affordable money transfers both at home and abroad.",
-  "describedBy": "dragonfly",
+  "description": "Collect, hold, convert and move money across Africa and the world with Afriex. Global collections, payouts, local accounts and FX for businesses.",
+  "describedBy": "afriex.com",
   "investors": [
-    "y-combinator",
-    "dragonfly"
+    "y-combinator"
   ],
   "board": {
     "ats": "yc",

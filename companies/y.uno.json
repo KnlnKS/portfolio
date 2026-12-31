@@ -4,7 +4,8 @@
   "description": "AI agents powering financial infrastructure for merchants, banks, and wallets.",
   "describedBy": "y.uno",
   "investors": [
-    "a16z"
+    "a16z",
+    "tiger-global"
   ],
   "override": {
     "board": {

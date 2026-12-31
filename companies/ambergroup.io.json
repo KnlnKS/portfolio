@@ -1,10 +1,10 @@
 {
   "name": "Amber Group",
-  "description": "Amber Group is a one-stop crypto finance service provider that provides liquidity provision, trading and asset management services 24/7.",
-  "describedBy": "dragonfly",
+  "description": "Amber Group is an incubator and investor in frontier technologies, including AI and Web3. Home of amber.ac and RigSec.",
+  "describedBy": "ambergroup.io",
   "investors": [
-    "dragonfly",
-    "paradigm"
+    "paradigm",
+    "tiger-global"
   ],
   "searched": "2026-12-29",
   "override": {

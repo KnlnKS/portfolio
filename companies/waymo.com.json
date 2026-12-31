@@ -9,7 +9,8 @@
     "bessemer",
     "gv",
     "kleiner-perkins",
-    "capitalg"
+    "capitalg",
+    "tiger-global"
   ],
   "override": {
     "board": {

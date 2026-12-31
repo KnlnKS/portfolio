@@ -1,11 +1,10 @@
 {
   "name": "Quantstamp",
   "status": "private",
-  "description": "Quantstamp conducts smart contract, off-chain, networking, and front-end audits in order to enhance the security of decentralized applications.",
-  "describedBy": "dragonfly",
+  "description": "Security auditing for Web3",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator",
-    "dragonfly",
     "softbank-vision-fund"
   ],
   "board": {

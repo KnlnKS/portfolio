@@ -1,10 +1,6 @@
 {
   "name": "Perpl",
-  "description": "Perpl improves financial systems by creating a clear pricing engine on an effective blockchain.",
-  "describedBy": "dragonfly",
-  "investors": [
-    "dragonfly"
-  ],
+  "investors": [],
   "board": {
     "ats": "gem",
     "board": "aionex-xyz"

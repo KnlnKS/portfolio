@@ -1,10 +1,6 @@
 {
   "name": "Frax",
-  "description": "Frax is a fractional stablecoin and crypto-native consumer price index.",
-  "describedBy": "dragonfly",
-  "investors": [
-    "dragonfly"
-  ],
+  "investors": [],
   "searched": "2026-12-29",
   "override": {
     "fallback": "private",

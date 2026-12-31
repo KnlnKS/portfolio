@@ -1,11 +1,7 @@
 {
   "name": "DoubleZero",
   "slug": "doublezero-xyz",
-  "description": "The internet optimized for high-performance distributed systems.",
-  "describedBy": "dragonfly",
-  "investors": [
-    "dragonfly"
-  ],
+  "investors": [],
   "board": {
     "ats": "ashby",
     "board": "doublezero"

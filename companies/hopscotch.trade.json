@@ -1,10 +1,6 @@
 {
   "name": "Hopscotch",
-  "description": "Hopscotch builds trust infrastructure for online marketplaces.",
-  "describedBy": "dragonfly",
-  "investors": [
-    "dragonfly"
-  ],
+  "investors": [],
   "searched": "2026-12-17",
   "override": {
     "fallback": "private",

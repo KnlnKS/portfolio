@@ -1,13 +1,13 @@
 {
   "name": "Polygon",
   "status": "public",
-  "description": "Polygon is an Ethereum-centric blockchain scaling platform focused on products that leverage proof-of-stake and rollup technology.",
-  "describedBy": "dragonfly",
+  "description": "Polygon Labs is a global blockchain payments company building and operating infrastructure to move money instantly, reliably, and at internet scale, with the mission to move all money onchain. \n\nWe are building the Polygon Open Money Stack, an open and integrated stack of services and technologies to instantly and reliably move money anywhere, and put it to work. \n\nOur infrastructure has facilitated trillions of dollars in onchain value transfer and supported millions of transactions daily for some of the globe's largest banks, fintechs, enterprises, and consumer applications.",
+  "describedBy": "lightspeed",
   "investors": [
     "lightspeed",
     "union-square-ventures",
-    "dragonfly",
-    "softbank-vision-fund"
+    "softbank-vision-fund",
+    "tiger-global"
   ],
   "board": {
     "ats": "ashby",

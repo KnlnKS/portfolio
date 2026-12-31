@@ -3,8 +3,7 @@
   "description": "Caldera is a network of interconnected, purpose-built blockchains, settling on Ethereum.",
   "describedBy": "caldera.xyz",
   "investors": [
-    "sequoia",
-    "dragonfly"
+    "sequoia"
   ],
   "board": {
     "ats": "dover",

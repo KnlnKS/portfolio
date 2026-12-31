@@ -1,10 +1,6 @@
 {
   "name": "T Plus",
-  "description": "Tplus is a private, self-custodial trading venue for any asset, around the clock, with matched-book margin and yield on deposits.",
-  "describedBy": "dragonfly",
-  "investors": [
-    "dragonfly"
-  ],
+  "investors": [],
   "searched": "2026-12-17",
   "override": {
     "fallback": "private",

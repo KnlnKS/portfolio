@@ -1,12 +1,11 @@
 {
   "name": "Compound",
   "status": "private",
-  "description": "Compound is an algorithmic, autonomous interest rate protocol built for developers, to unlock a universe of open financial applications.",
-  "describedBy": "dragonfly",
+  "description": "The global market for capital. Connecting suppliers and borrowers through secure and transparent lending markets.",
+  "describedBy": "compound.xyz",
   "investors": [
     "a16z",
     "south-park-commons",
-    "dragonfly",
     "paradigm"
   ],
   "searched": "2026-12-24"

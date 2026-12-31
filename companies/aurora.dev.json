@@ -2,9 +2,7 @@
   "name": "Aurora",
   "description": "Any chain. Any asset. One integration. Aurora Intents Connect is the cross-chain execution layer for your app.",
   "describedBy": "aurora.dev",
-  "investors": [
-    "dragonfly"
-  ],
+  "investors": [],
   "searched": "2026-12-23",
   "override": {
     "fallback": "private",

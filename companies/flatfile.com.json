@@ -3,7 +3,8 @@
   "description": "Flatfile is the AI data preparation and migration software that helps teams extract, prepare, map, transform, and validate messy data.",
   "describedBy": "flatfile.com",
   "investors": [
-    "scale-venture-partners"
+    "scale-venture-partners",
+    "tiger-global"
   ],
   "searched": "2026-12-18",
   "override": {

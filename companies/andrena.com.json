@@ -2,9 +2,7 @@
   "name": "Andrena",
   "description": "Welcome to your new Internet. Try Andrena Internet today with the first month free.",
   "describedBy": "andrena.com",
-  "investors": [
-    "dragonfly"
-  ],
+  "investors": [],
   "searched": "2026-12-20",
   "override": {
     "fallback": "private",

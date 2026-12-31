@@ -1,11 +1,7 @@
 {
   "name": "August",
   "slug": "augustdigital-io",
-  "description": "August Digital is an institutional platform for digital asset trading and lending.",
-  "describedBy": "dragonfly",
-  "investors": [
-    "dragonfly"
-  ],
+  "investors": [],
   "searched": "2026-12-29",
   "override": {
     "fallback": "private",

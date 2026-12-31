@@ -1,10 +1,6 @@
 {
   "name": "Mina",
-  "description": "Mina is building a privacy-preserving gateway between the real world and crypto — and the infrastructure for the secure, democratic future we all deserve.",
-  "describedBy": "dragonfly",
-  "investors": [
-    "dragonfly"
-  ],
+  "investors": [],
   "board": {
     "ats": "workable",
     "board": "mina-foundation"

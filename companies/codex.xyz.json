@@ -2,9 +2,7 @@
   "name": "Codex",
   "description": "Codex FX is a stablecoin-native FX platform, enabling businesses to convert, receive, and pay with fiat and stablecoins at institutional rates, 24/7.",
   "describedBy": "codex.xyz",
-  "investors": [
-    "dragonfly"
-  ],
+  "investors": [],
   "board": {
     "ats": "ashby",
     "board": "codex"

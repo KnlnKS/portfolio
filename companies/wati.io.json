@@ -1,0 +1,17 @@
+{
+  "name": "Wati",
+  "description": "Join 16,000+ businesses that sell, support, and market on WhatsApp, Instagram and TikTok with Wati. Send broadcasts, build chatbots, and let AI agents run conversations by your rules.",
+  "describedBy": "wati.io",
+  "investors": [
+    "tiger-global"
+  ],
+  "board": {
+    "ats": "workable",
+    "board": "wati-dot-i-o"
+  },
+  "searched": "2026-12-31",
+  "override": {
+    "fallback": "private",
+    "why": "Wati links to its Workable board and names its venture investors in the postings."
+  }
+}

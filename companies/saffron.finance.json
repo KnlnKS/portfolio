@@ -2,9 +2,7 @@
   "name": "Saffron",
   "description": "Saffron is a peer-to-peer risk adjustment protocol. Underlying yield is transformed by a smart contract system according to users' indicated risk.",
   "describedBy": "saffron.finance",
-  "investors": [
-    "dragonfly"
-  ],
+  "investors": [],
   "searched": "2026-12-29",
   "override": {
     "fallback": "private",

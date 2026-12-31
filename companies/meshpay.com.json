@@ -1,10 +1,9 @@
 {
   "name": "Mesh",
   "slug": "meshpay-com",
-  "description": "Mesh is a crypto payments network enabling instant transfers, deposits, and payments across wallets and exchanges.",
-  "describedBy": "dragonfly",
+  "description": "Payments, deposits, payouts and on- and off-ramps across local currency, stablecoins and crypto. 300+ wallets and exchanges, local rails like Pix and SPEI. One integration.",
+  "describedBy": "meshpay.com",
   "investors": [
-    "dragonfly",
     "paradigm"
   ],
   "board": {

@@ -1,10 +1,6 @@
 {
   "name": "Innie",
-  "description": "Innie is an iPhone app that uses short quests and science-inspired personality assessments to help people understand their own patterns.",
-  "describedBy": "dragonfly",
-  "investors": [
-    "dragonfly"
-  ],
+  "investors": [],
   "searched": "2026-12-20",
   "override": {
     "fallback": "private",

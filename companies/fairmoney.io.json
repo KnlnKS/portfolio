@@ -1,0 +1,16 @@
+{
+  "name": "FairMoney",
+  "description": "Get quick loans, save smarter and manage your finances—all in one app. Licensed by NDIC, trusted by millions. Download FairMoney today.",
+  "describedBy": "fairmoney.io",
+  "investors": [
+    "tiger-global"
+  ],
+  "override": {
+    "fallback": "private",
+    "board": {
+      "ats": "workable",
+      "board": "fairmoney"
+    },
+    "why": "FairMoney operates a digital bank and names its venture investors in its Workable postings."
+  }
+}

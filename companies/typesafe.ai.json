@@ -1,12 +1,11 @@
 {
   "name": "TypeSafe AI",
   "status": "private",
-  "description": "TypeSafe AI is an AI lab building machine-native intelligence infrastructure for automation, with models designed to make decisions inside software.",
-  "describedBy": "dragonfly",
+  "description": "TypeSafe makes System One Models for software developers and enterprise teams, returning typed classifications, probabilities and confidence scores for routing, agent control, evaluation, screening and extraction.",
+  "describedBy": "sequoia",
   "investors": [
     "sequoia",
-    "a16z",
-    "dragonfly"
+    "a16z"
   ],
   "board": {
     "ats": "ashby",

@@ -1,10 +1,9 @@
 {
   "name": "Animoca Brands",
   "status": "private",
-  "description": "Animoca Brands is a blockchain game publisher and web3 investment firm working to advance digital property rights and the open metaverse.",
-  "describedBy": "dragonfly",
+  "description": "Animoca Brands is a global digital assets leader building and investing in impactful technologies and ecosystems to reimagine future economies. Over 600 portfolio companies.",
+  "describedBy": "animocabrands.com",
   "investors": [
-    "dragonfly",
     "softbank-vision-fund"
   ],
   "board": {

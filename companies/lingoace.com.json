@@ -1,0 +1,17 @@
+{
+  "name": "LingoAce",
+  "description": "LingoAce provides a fun & engaging online learning platform for kids aged 3-15. Learn our Chinese class, English Class and Math Class today. Recognized as 2025 Forbes Influential Brand in Education. Sign up for a free trial!",
+  "describedBy": "lingoace.com",
+  "investors": [
+    "tiger-global"
+  ],
+  "board": {
+    "ats": "workday",
+    "board": "pplingo.wd3.myworkdayjobs.com/External"
+  },
+  "searched": "2026-12-31",
+  "override": {
+    "fallback": "private",
+    "why": "LingoAce announced its Series C and recruits through PPLingo on Workday."
+  }
+}

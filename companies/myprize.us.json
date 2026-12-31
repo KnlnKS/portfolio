@@ -1,10 +1,6 @@
 {
   "name": "MyPrize",
-  "description": "First online crypto casino with multiplayer experiences.",
-  "describedBy": "dragonfly",
-  "investors": [
-    "dragonfly"
-  ],
+  "investors": [],
   "searched": "2026-12-30",
   "override": {
     "fallback": "private",

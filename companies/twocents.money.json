@@ -1,10 +1,6 @@
 {
   "name": "Two Cents",
-  "description": "Twocents is a social finance app where your username is your verified net worth.",
-  "describedBy": "dragonfly",
-  "investors": [
-    "dragonfly"
-  ],
+  "investors": [],
   "searched": "2026-12-21",
   "override": {
     "fallback": "private",

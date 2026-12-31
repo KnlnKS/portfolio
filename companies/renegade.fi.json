@@ -1,10 +1,6 @@
 {
   "name": "Renegade",
-  "description": "Renegade is an on-chain dark pool based on multi-party computation (MPC) and zero-knowledge proofs.",
-  "describedBy": "dragonfly",
-  "investors": [
-    "dragonfly"
-  ],
+  "investors": [],
   "searched": "2026-12-18",
   "override": {
     "fallback": "private",

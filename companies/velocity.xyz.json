@@ -1,10 +1,9 @@
 {
   "name": "Velocity",
   "slug": "velocity-xyz",
-  "description": "Velocity is a stablecoin payments infrastructure platform for enterprise treasury and cross-border payments.",
-  "describedBy": "dragonfly",
+  "description": "The new global standard for moving capital. Move and manage funds seamlessly across banks, blockchains, and borders. Seamless. Secure. Stablecoin-powered.",
+  "describedBy": "velocity.xyz",
   "investors": [
-    "dragonfly",
     "firstmark"
   ],
   "board": {

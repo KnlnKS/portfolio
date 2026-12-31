@@ -3,8 +3,7 @@
   "description": "A research and development organization mitigating the negative externalities posed by MEV.",
   "describedBy": "flashbots.net",
   "investors": [
-    "paradigm",
-    "dragonfly"
+    "paradigm"
   ],
   "searched": "2026-12-27",
   "override": {

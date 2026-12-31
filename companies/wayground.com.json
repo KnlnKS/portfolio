@@ -1,0 +1,16 @@
+{
+  "name": "Wayground",
+  "description": "Find standards-aligned resources that engage every student. Wayground (formerly Quizizz) helps teachers differentiate instruction with AI and track student progress.",
+  "describedBy": "wayground.com",
+  "investors": [
+    "tiger-global"
+  ],
+  "override": {
+    "fallback": "private",
+    "board": {
+      "ats": "lever",
+      "board": "Wayground"
+    },
+    "why": "Wayground, formerly Quizizz, links to its Lever board from its careers page."
+  }
+}

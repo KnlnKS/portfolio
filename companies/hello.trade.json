@@ -1,10 +1,6 @@
 {
   "name": "Hello.Trade",
-  "description": "HelloTrade is a blockchain-powered leveraged trading platform on MegaETH for stocks, ETFs, commodities, and crypto.",
-  "describedBy": "dragonfly",
-  "investors": [
-    "dragonfly"
-  ],
+  "investors": [],
   "searched": "2026-12-29",
   "override": {
     "fallback": "private",

@@ -1,10 +1,6 @@
 {
   "name": "Parcl",
-  "description": "Parcl provides real-time data on the housing market.",
-  "describedBy": "dragonfly",
-  "investors": [
-    "dragonfly"
-  ],
+  "investors": [],
   "searched": "2026-12-23",
   "override": {
     "fallback": "private",

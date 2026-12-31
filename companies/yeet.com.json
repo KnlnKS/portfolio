@@ -1,10 +1,6 @@
 {
   "name": "Yeet",
-  "description": "Yeet is a crypto-native casino and sportsbook with standard and crypto-themed games.",
-  "describedBy": "dragonfly",
-  "investors": [
-    "dragonfly"
-  ],
+  "investors": [],
   "searched": "2026-12-20",
   "override": {
     "fallback": "private",

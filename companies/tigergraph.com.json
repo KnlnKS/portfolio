@@ -4,7 +4,8 @@
   "description": "TigerGraph is helping organizations extract insights from data through its scalable graph database.",
   "describedBy": "softbank-vision-fund",
   "investors": [
-    "softbank-vision-fund"
+    "softbank-vision-fund",
+    "tiger-global"
   ],
   "board": {
     "ats": "hosted",

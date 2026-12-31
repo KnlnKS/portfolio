@@ -1,10 +1,9 @@
 {
   "name": "Ethena",
-  "description": "Ethena launched USDe, a synthetic dollar on Ethereum, backed by staked Ethereum yields and perp futures basis yields for a unique onchain structured product.",
-  "describedBy": "dragonfly",
+  "description": "Ethena is a synthetic dollar protocol built on crypto rails, issuing USDe - a fully backed, dollar-denominated digital asset - alongside sUSDe, the protocol's autonomously and permissionlessly created globally accessible savings asset.",
+  "describedBy": "ethena.fi",
   "investors": [
-    "ribbit-capital",
-    "dragonfly"
+    "ribbit-capital"
   ],
   "searched": "2026-12-20",
   "override": {

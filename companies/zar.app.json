@@ -1,10 +1,6 @@
 {
   "name": "ZAR",
-  "description": "ZAR bridges the gap between cash-based economies and web3, accelerating stablecoin adoption.",
-  "describedBy": "dragonfly",
-  "investors": [
-    "dragonfly"
-  ],
+  "investors": [],
   "searched": "2026-12-26",
   "override": {
     "fallback": "private",

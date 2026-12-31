@@ -1,10 +1,9 @@
 {
   "name": "InfStones",
   "status": "private",
-  "description": "InfStones provides infrastructure solutions that simplify Web3 development, scaling, node management, and staking.",
-  "describedBy": "dragonfly",
+  "description": "Enterprise-grade Node Management, Non-custodial Staking, and Scalable APIs to Power the Next Generation of Web3 Development",
+  "describedBy": "infstones.com",
   "investors": [
-    "dragonfly",
     "softbank-vision-fund"
   ],
   "board": {

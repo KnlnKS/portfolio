@@ -1,11 +1,10 @@
 {
   "name": "Metatheory",
   "status": "private",
-  "description": "Metatheory is a technology and entertainment company building Web3 games, interactive content, social experiences.",
-  "describedBy": "dragonfly",
+  "description": "Metatheory focuses on building Web3 games and virtual worlds imagined across innovative new story franchise IPs. Metatheory Inc. is an interactive technology and entertainment company building Web3 games, interactive content, social experiences, and other community-driven adventures. Metatheory’s mission is to inspire imagination by connecting people worldwide through immersive worlds built on cross-generational IP.",
+  "describedBy": "a16z",
   "investors": [
-    "a16z",
-    "dragonfly"
+    "a16z"
   ],
   "searched": "2026-12-29"
 }

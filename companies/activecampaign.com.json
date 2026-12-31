@@ -1,0 +1,16 @@
+{
+  "name": "ActiveCampaign",
+  "description": "Go beyond marketing automation with ActiveCampaign's autonomous marketing platform. Your team of AI agents handles email, SMS, WhatsApp and more for you, backed by billions of data points.",
+  "describedBy": "activecampaign.com",
+  "investors": [
+    "tiger-global"
+  ],
+  "override": {
+    "fallback": "private",
+    "board": {
+      "ats": "lever",
+      "board": "activecampaign"
+    },
+    "why": "ActiveCampaign names its private investors in its FAQ and hires through this Lever board."
+  }
+}

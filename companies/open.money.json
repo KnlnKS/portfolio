@@ -1,0 +1,17 @@
+{
+  "name": "Open Money",
+  "description": "Open is AI-native corporate internet banking. Connect 40+ Indian banks, then run payables, receivables, spend controls and GST and TDS compliance in one place.",
+  "describedBy": "open.money",
+  "investors": [
+    "tiger-global"
+  ],
+  "board": {
+    "ats": "keka",
+    "board": "openfinancial"
+  },
+  "searched": "2026-12-31",
+  "override": {
+    "fallback": "private",
+    "why": "Open Money names its venture backers and links to its Keka board on its website."
+  }
+}

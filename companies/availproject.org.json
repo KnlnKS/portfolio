@@ -3,9 +3,7 @@
   "slug": "availproject-org",
   "description": "Build multi-chain apps in hours, not weeks. Fund accounts in seconds. Powered by the AVAIL token and verifiable infrastructure.",
   "describedBy": "availproject.org",
-  "investors": [
-    "dragonfly"
-  ],
+  "investors": [],
   "board": {
     "ats": "keka",
     "board": "avail"

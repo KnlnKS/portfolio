@@ -1,10 +1,6 @@
 {
   "name": "Bybit",
-  "description": "Bybit is a cryptocurrency exchange that provides innovative online spot and derivatives trading services, mining and staking products, as well as API support, to retail and institutional clients around the world.",
-  "describedBy": "dragonfly",
-  "investors": [
-    "dragonfly"
-  ],
+  "investors": [],
   "board": {
     "ats": "greenhouse",
     "board": "bybit"

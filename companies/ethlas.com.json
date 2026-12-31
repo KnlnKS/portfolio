@@ -1,10 +1,6 @@
 {
   "name": "Ethlas",
-  "description": "Ethlas is a venture studio working across AI and cryptography.",
-  "describedBy": "dragonfly",
-  "investors": [
-    "dragonfly"
-  ],
+  "investors": [],
   "searched": "2026-12-20",
   "override": {
     "fallback": "private",

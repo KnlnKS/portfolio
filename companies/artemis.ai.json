@@ -2,9 +2,7 @@
   "name": "Artemis",
   "description": "See what your friends are buying, share your portfolio, and get AI research on any stock or crypto. Join the waitlist.",
   "describedBy": "artemis.ai",
-  "investors": [
-    "dragonfly"
-  ],
+  "investors": [],
   "searched": "2026-12-29",
   "override": {
     "fallback": "private",

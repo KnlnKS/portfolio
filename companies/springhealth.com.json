@@ -1,0 +1,16 @@
+{
+  "name": "Spring Health",
+  "description": "Mental healthcare that’s right for you. Use your insurance, your employer benefit, or self-pay to see therapists and psychiatrists available this week.",
+  "describedBy": "springhealth.com",
+  "investors": [
+    "tiger-global"
+  ],
+  "override": {
+    "fallback": "private",
+    "board": {
+      "ats": "ashby",
+      "board": "deaa6ad2-d184-436b-b69e-17f761da1d94"
+    },
+    "why": "Spring Health announced its venture financing and its open roles API links to this Ashby board. The former Greenhouse board is gone."
+  }
+}

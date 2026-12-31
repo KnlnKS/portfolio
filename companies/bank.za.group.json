@@ -1,10 +1,6 @@
 {
   "name": "ZA Bank",
-  "description": "ZA Bank is Hong Kong’s first digital bank offering retail cryptocurrency trading services with 800,000+ users.",
-  "describedBy": "dragonfly",
-  "investors": [
-    "dragonfly"
-  ],
+  "investors": [],
   "searched": "2026-12-29",
   "override": {
     "fallback": "private",
