@@ -128,18 +128,29 @@ export interface IndexedJob {
   readonly postedAtMillis: number | null;
   readonly salary: Salary | null;
   readonly title: string;
+  readonly variant?: number;
   readonly workplace: Workplace;
 }
 
 const UNDATED = 0;
 
-const keyOf = (companySlug: string, title: string, places: readonly string[]) =>
-  jobKey(companySlug, hash32([title, ...places.toSorted()].join("\n")));
+const keyOf = (
+  companySlug: string,
+  title: string,
+  places: readonly string[],
+  variant = 0
+) => {
+  const key = jobKey(
+    companySlug,
+    hash32([title, ...places.toSorted()].join("\n"))
+  );
+  return variant ? `${key}.${variant.toString(36)}` : key;
+};
 
 export const keyOfJob = (
   companySlug: string,
-  { places, title }: Pick<IndexedJob, "places" | "title">
-) => keyOf(companySlug, foldable(title), places.map(labelOf));
+  { places, title, variant }: Pick<IndexedJob, "places" | "title" | "variant">
+) => keyOf(companySlug, foldable(title), places.map(labelOf), variant);
 
 const hourOf = ({ postedAtMillis }: IndexedJob) =>
   postedAtMillis === null ? UNDATED : epochHour(postedAtMillis);
@@ -188,6 +199,7 @@ export const encodeJobIndex = (input: {
     salaryLabel: salaries.values.map(formatSalary),
     salaryMinimum: Uint32Array.from(salaries.values, minimumUsd),
     title: jobs.map((job) => foldable(job.title)),
+    variant: Uint32Array.from(jobs, (job) => job.variant ?? 0),
     workplace: Uint32Array.from(jobs, (job) => code(WORKPLACES, job.workplace)),
     ...investorColumns(input.investors, input.companies),
   };
@@ -288,6 +300,7 @@ export const decodeJobIndex = (buffer: ArrayBuffer) => {
     salaryLabel: strings(table, "salaryLabel"),
     title,
     titleFolded: foldedRows(title),
+    variant: numbers(table, "variant"),
     workplace: numbers(table, "workplace"),
   };
 };
@@ -310,7 +323,11 @@ const namedAt = (
 ) => {
   const title = stringAt(index.title, at);
   const places = labelsOf(index.places, index.location[at] ?? 0, picked);
-  return { key: keyOf(companySlug, title, places), places, title };
+  return {
+    key: keyOf(companySlug, title, places, index.variant[at]),
+    places,
+    title,
+  };
 };
 
 const rowAt = (
@@ -326,6 +343,7 @@ const rowAt = (
     posted: index.posted[at] || null,
     salary: stringAt(index.salaryLabel, index.salary[at] ?? 0),
     title,
+    requisition: null,
     url: null,
     workplace: uncode(WORKPLACES, index.workplace[at]) ?? UNSAID_WORKPLACE,
   };

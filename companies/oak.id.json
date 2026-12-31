@@ -11,5 +11,11 @@
     "ats": "ashby",
     "board": "oak"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "backedBy": [
+      "greylock"
+    ],
+    "why": "The investor lists Oak in its portfolio, checked 2026-12-31 at https://greylock.com/portfolio/oak/"
+  }
 }

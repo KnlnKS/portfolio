@@ -73,6 +73,7 @@ export const JobRow = Schema.Struct({
   key: Schema.String,
   location: Schema.String,
   posted: Schema.NullOr(Schema.Int),
+  requisition: Schema.NullOr(Schema.String),
   salary: Schema.String,
   title: Schema.String,
   url: Schema.NullOr(Schema.String),
@@ -80,7 +81,11 @@ export const JobRow = Schema.Struct({
 });
 export type JobRow = typeof JobRow.Type;
 
-export const JobLinks = Schema.Record(Schema.String, Schema.String);
+const JobLink = Schema.Struct({
+  requisition: Schema.NonEmptyString,
+  url: Schema.String,
+});
+export const JobLinks = Schema.Record(Schema.String, JobLink);
 export type JobLinks = typeof JobLinks.Type;
 
 export const Postings = Schema.NonEmptyArray(JobRow);
@@ -88,8 +93,14 @@ export type Postings = typeof Postings.Type;
 
 export const linked = (
   rows: readonly Postings[],
-  urlOf: (key: string) => string | null
-) => rows.map(Arr.map((row) => ({ ...row, url: row.url ?? urlOf(row.key) })));
+  linkOf: (key: string) => Pick<JobRow, "url" | "requisition"> | null
+) =>
+  rows.map(
+    Arr.map((row) => {
+      const link = row.url === null && linkOf(row.key);
+      return link ? { ...row, ...link } : row;
+    })
+  );
 
 export const CompanyRow = Schema.Struct({
   ...CompanyRef.fields,

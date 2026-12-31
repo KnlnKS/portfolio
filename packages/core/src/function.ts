@@ -392,6 +392,9 @@ const GROUP_RULES = [...TITLE_RULES, ...LAST_RESORTS];
 
 const DESIGN_AMONG_OTHERS = /(?:[,&/+]|\band) ?design\b/u;
 
+const STAFF_SPECIALTY =
+  /\btechnical staff\s*[,(:|–—-]\s*(?:[\w-]+ ){0,3}(?:designer|(?:product|brand|ux|ui|web) design|product manager)\b/u;
+
 const HEAD = /\s*[,(|]\s*|\s+[-–—]\s+/u;
 
 const LONG_FORMS: Readonly<Record<string, string>> = {
@@ -409,7 +412,7 @@ export const classifyFunction = (
   ...groups: readonly string[]
 ) => {
   const lower = title.toLowerCase().replaceAll(SHORTENED, longForm);
-  const lead = leadPhrase(lower);
+  const lead = STAFF_SPECIALTY.test(lower) ? lower : leadPhrase(lower);
   const teams = groups.map((group) =>
     group.toLowerCase().replace(DESIGN_AMONG_OTHERS, "")
   );

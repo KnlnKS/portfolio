@@ -148,15 +148,19 @@ export const mergeCompanies = (
   for (const { companies, investor } of portfolios) {
     for (const listed of companies) {
       const listedAt = companyDomain(listed.website);
-      const domain = listedAt && (aliases.get(listedAt) ?? listedAt);
+      if (!listedAt) {
+        continue;
+      }
+      const domain = aliases.get(listedAt) ?? listedAt;
       const { name, names, status } = asListed(listed);
       if (
-        !domain ||
         firms.has(domain) ||
         !name ||
         notBackedBy.get(domain)?.includes(investor.slug) ||
         ((listed.exited || hasExited(status)) &&
-          !isOnOwnSite({ domain, names }))
+          ![domain, listedAt].some((site) =>
+            isOnOwnSite({ domain: site, names })
+          ))
       ) {
         continue;
       }

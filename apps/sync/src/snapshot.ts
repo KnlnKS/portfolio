@@ -6,7 +6,13 @@ import {
 } from "@portfolio/core/companies";
 import { epochHour, linked } from "@portfolio/core/domain";
 import type { CompanyDetail, JobLinks } from "@portfolio/core/domain";
-import { SHARDS, shardFile, shardLine, shardNumber } from "@portfolio/core/ids";
+import {
+  SHARDS,
+  requisitionKey,
+  shardFile,
+  shardLine,
+  shardNumber,
+} from "@portfolio/core/ids";
 import {
   ALL_JOBS,
   companyPage,
@@ -131,13 +137,19 @@ export const writeSnapshot = Effect.fn("writeSnapshot")(function* writeSnapshot(
       const entries = shards.get(shard) ?? [];
       for (const { company, describedBy, first, postings } of entries) {
         const { slug } = company;
-        const urls: JobLinks = Object.fromEntries(
-          postings.map((job) => [keyOfJob(slug, job), job.url])
+        const byKey: JobLinks = Object.fromEntries(
+          postings.map((job) => [
+            keyOfJob(slug, job),
+            {
+              url: job.url,
+              requisition: requisitionKey(slug, job.requisition),
+            },
+          ])
         );
-        const urlOf = (key: string) => urls[key] ?? null;
+        const linkOf = (key: string) => byKey[key] ?? null;
         const group = firstGroups.get(slug);
         if (group) {
-          firstGroups.set(slug, { ...group, rows: linked(group.rows, urlOf) });
+          firstGroups.set(slug, { ...group, rows: linked(group.rows, linkOf) });
         }
         const { rows, total } = companyPage(
           index,
@@ -151,10 +163,10 @@ export const writeSnapshot = Effect.fn("writeSnapshot")(function* writeSnapshot(
           investors: investors.filter((investor) =>
             company.investors.includes(investor.slug)
           ),
-          jobs: { rows: linked(rows, urlOf), total },
+          jobs: { rows: linked(rows, linkOf), total },
         };
         details.push(shardLine(slug, detail));
-        links.push(shardLine(slug, urls));
+        links.push(shardLine(slug, byKey));
       }
       yield* writeShard(shardFile("companies", shard), details);
       yield* writeShard(shardFile("links", shard), links);

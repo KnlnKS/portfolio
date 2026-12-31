@@ -1,14 +1,29 @@
+import { JobLinks } from "@portfolio/core/domain";
 import { shardPath, shardRecord } from "@portfolio/core/ids";
 import type { ShardFolder } from "@portfolio/core/ids";
 import { SNAPSHOT_DIRECTORY, gunzip } from "@portfolio/core/snapshot";
 import type { SnapshotFile } from "@portfolio/core/snapshot";
-import { Context, Effect, Layer, Schema } from "effect";
+import {
+  Cache,
+  Context,
+  Duration,
+  Effect,
+  Exit,
+  Layer,
+  Schedule,
+  Schema,
+} from "effect";
 
 export class DataError extends Schema.TaggedError<DataError>()("DataError", {
   path: Schema.String,
 }) {}
 
 export const staleTime = "1 hour";
+
+const RETRY_AFTER = Schedule.exponential("300 millis");
+
+export const cacheSuccess = (exit: Exit.Exit<unknown, unknown>) =>
+  Exit.isSuccess(exit) ? Duration.infinity : Duration.zero;
 
 const decoder = new TextDecoder();
 
@@ -48,6 +63,7 @@ export class Data extends Context.Service<
       open: (buffer: ArrayBuffer) => A
     ) => Effect.Effect<A, DataError>;
     readonly read: <A>(file: SnapshotFile<A>) => Effect.Effect<A, DataError>;
+    readonly links: (slug: string) => Effect.Effect<JobLinks | null, DataError>;
     readonly record: <A>(
       folder: ShardFolder,
       key: string,
@@ -65,28 +81,43 @@ export class Data extends Context.Service<
         Effect.flatMap(use),
         Effect.mapError(() => new DataError({ path }))
       );
-    return Layer.succeed(
+    const record: Data["Service"]["record"] = (folder, key, schema) =>
+      get(
+        shardPath(folder, key),
+        bytes,
+        Effect.fnUntraced(function* readRecord(zipped) {
+          const shard = decoder.decode(yield* gunzip(zipped));
+          const json = shardRecord(shard, key);
+          return json === undefined ? null : yield* decode(schema)(json);
+        })
+      );
+    return Layer.effect(
       Data,
-      Data.of({
-        index: (path, open) =>
-          get(path, bytes, (zipped) =>
-            Effect.flatMap(gunzip(zipped), (buffer) =>
-              Effect.try(() => open(buffer))
-            )
-          ),
-        read: ({ path, schema }) =>
-          get(path, (response) => response.text(), decode(schema)),
-        record: (folder, key, schema) =>
-          get(
-            shardPath(folder, key),
-            bytes,
-            Effect.fnUntraced(function* record(zipped) {
-              const shard = decoder.decode(yield* gunzip(zipped));
-              const json = shardRecord(shard, key);
-              return json === undefined ? null : yield* decode(schema)(json);
-            })
-          ),
-      })
+      Effect.map(
+        Cache.makeWith(
+          (slug: string) =>
+            record("links", slug, JobLinks).pipe(
+              Effect.retry({ schedule: RETRY_AFTER, times: 2 })
+            ),
+          {
+            capacity: 256,
+            timeToLive: cacheSuccess,
+          }
+        ),
+        (links) =>
+          Data.of({
+            index: (path, open) =>
+              get(path, bytes, (zipped) =>
+                Effect.flatMap(gunzip(zipped), (buffer) =>
+                  Effect.try(() => open(buffer))
+                )
+              ),
+            read: ({ path, schema }) =>
+              get(path, (response) => response.text(), decode(schema)),
+            record,
+            links: (slug) => Cache.get(links, slug),
+          })
+      )
     );
   };
 }

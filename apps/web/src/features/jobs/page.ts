@@ -22,7 +22,7 @@ import { Html } from "effect/ui/html";
 
 import { answerable } from "../../catalog.ts";
 import { GetCompany, GetLinks, nameOf } from "../../company.ts";
-import { PageEvent } from "../../events.ts";
+import { JobTarget, PageEvent } from "../../events.ts";
 import { GetOverview, listedIn } from "../../overview.ts";
 import { Prefs } from "../../prefs.ts";
 import {
@@ -156,9 +156,9 @@ const JobsMessage = UiSchema.TaggedEnum({
   ClickedMore: { rows: Schema.Int, slug: Schema.String },
   OpenedPostings: { key: Schema.String },
   ClickedPage: { page: Schema.Int },
-  ClickedSave: { key: Schema.String },
+  ClickedSave: JobTarget.fields,
   Reached: { company: CompanyRef },
-  ToggledHidden: { key: Schema.String },
+  ToggledHidden: JobTarget.fields,
 });
 
 const set =
@@ -241,21 +241,21 @@ const JobsPageNoDeps = Html.component({
         focus(JobTitle.at(key))
       ),
     ClickedPage: ($, { page }) => $.run(goToPage($.props.route, page)),
-    ClickedSave: ($, { key }) =>
+    ClickedSave: ($, { key, requisition }) =>
       ($.props.route.search.only === "saved"
         ? $.evolve({ held: holding($.model.held, $.props.visit, key) })
         : $
-      ).emit(PageEvent.ToggledSaved({ key })),
+      ).emit(PageEvent.ToggledSaved({ requisition })),
     Reached: ($, { company }) => $.emit(PageEvent.ReachedCompany({ company })),
-    ToggledHidden: ($, { key }) => {
+    ToggledHidden: ($, { key, requisition }) => {
       const { prefs, route, visit } = $.props;
       const toggled = $.evolve({
         held: holding($.model.held, visit, key),
-      }).emit(PageEvent.ToggledHidden({ key }));
+      }).emit(PageEvent.ToggledHidden({ requisition }));
       return route.search.only === "hidden"
         ? toggled
         : toggled.run(
-            prefs.hidden.includes(key)
+            prefs.hidden.includes(requisition)
               ? focus(JobTitle.at(key))
               : focus(JobUndo.at(key))
           );
@@ -280,8 +280,10 @@ const JobsPageNoDeps = Html.component({
         onSome: ({ result }) =>
           AsyncResult.isInitial(result)
             ? null
-            : (AsyncResult.getOrElse(result, () => null)?.[key] ??
-              AppRoute.Company.href({ params: { slug } })),
+            : (AsyncResult.getOrElse(result, () => null)?.[key] ?? {
+                url: AppRoute.Company.href({ params: { slug } }),
+                requisition: null,
+              }),
       });
     const menu = menusFor(h, search, set, live);
     const { fallback, orders } = sorting(SORTS, search);
@@ -379,9 +381,9 @@ const JobsPageNoDeps = Html.component({
                     hour,
                     live,
                     mode: search.only === "hidden" ? "hidden" : "jobs",
-                    onHide: (key) => JobsMessage.ToggledHidden({ key }),
+                    onHide: JobsMessage.ToggledHidden,
                     onOpen: (key) => JobsMessage.OpenedPostings({ key }),
-                    onSave: (key) => JobsMessage.ClickedSave({ key }),
+                    onSave: JobsMessage.ClickedSave,
                     opened,
                     rows: linked(rows, linkOf(company.slug)),
                     prefs,

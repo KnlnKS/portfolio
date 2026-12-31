@@ -36,6 +36,12 @@ const EXECUTIVE_ROLE = /\b(?:chief|ceo|cfo|cto|coo|cmo|cio|cpo|ciso|chro)\b/u;
 const EXECUTIVE =
   /\b(?:[aers]?vp|vice president|head of|president|general manager|director)\b/u;
 
+const LEADS_DIRECTORS =
+  /\byou(?: will|['’]ll) (?:lead|manage|oversee) (?:a |the |our )?team of (?:\d+ )?directors\b/iu;
+
+const ENTRY_ROLE =
+  /\bthis (?:is an entry[- ]level (?:role|position|job)|(?:role|position|job) is (?:an )?entry[- ]level)\b/iu;
+
 const SALES_DIRECTOR = /\bsales director\b/u;
 
 const LEADS_SELLERS =
@@ -135,7 +141,10 @@ const yearsAsked = (description: string): number | undefined => {
   return undefined;
 };
 
-const byYears = (description: string): Level | undefined => {
+const describedLevel = (description: string): Level | undefined => {
+  if (ENTRY_ROLE.test(description)) {
+    return "junior";
+  }
   const years = yearsAsked(description);
   if (years === undefined) {
     return /(?:^|[.!?]\s+|\n)(?:new|recent) grad(?:uate)?s (?:are )?welcome[!.]/imu.test(
@@ -229,7 +238,11 @@ const stated = (title: Title, description: string) => {
       );
     }
   }
-  if (EXECUTIVE_ROLE.test(role)) {
+  if (
+    EXECUTIVE_ROLE.test(role) ||
+    (/\b(?:leader|manager|head|lead)\b/u.test(text) &&
+      LEADS_DIRECTORS.test(description))
+  ) {
     return "executive";
   }
   if (EXECUTIVE.test(text)) {
@@ -279,7 +292,7 @@ export const classifyLevels = (
     const titled = read(title);
     const level = stated(titled, description);
     return {
-      asked: level ? undefined : byYears(description),
+      asked: level ? undefined : describedLevel(description),
       level: level && settled(level, titled.text, description),
       role: titled.role,
     };

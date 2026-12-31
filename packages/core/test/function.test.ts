@@ -41,6 +41,7 @@ describe("classifyFunction", () => {
     ["VP of Marketing", "marketing"],
     ["Data Scientist Intern", "data"],
     ["Research Scientist", "research"],
+    ["Member of Technical Staff, Product Designer", "design"],
     ["Staff Product Designer", "design"],
     ["Customer Success Manager", "customer"],
     ["General Counsel", "legal"],

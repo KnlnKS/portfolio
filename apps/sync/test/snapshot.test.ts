@@ -15,6 +15,7 @@ import {
 } from "@portfolio/core/snapshot";
 import { Effect, FileSystem, Schema } from "effect";
 
+import { newestOfEach } from "../src/normalize.ts";
 import type { NormalizedJob } from "../src/normalize.ts";
 import { writeSnapshot } from "../src/snapshot.ts";
 
@@ -27,6 +28,7 @@ const job = (title: string): NormalizedJob => ({
   level: null,
   places: [],
   postedAtMillis: 0,
+  requisition: title,
   role: title,
   salary: null,
   title,
@@ -56,9 +58,15 @@ describe("writeSnapshot", () => {
         const root = yield* fs.makeTempDirectoryScoped();
         const counts = Array.from({ length: LARGEST }, (_, at) => at + 1);
         const grouped = hiring(PAGE_SIZE + 1, "various-locations");
-        const newest = job("Engineer");
+        const newest = { ...job("Engineer"), requisition: "JR1" };
         grouped.jobs.push(
-          { ...newest, postedAtMillis: 1 },
+          { ...newest, postedAtMillis: 2 },
+          {
+            ...newest,
+            requisition: "second",
+            url: addressOf("second"),
+            postedAtMillis: 1,
+          },
           {
             ...newest,
             places: [["Europe", "France"]],
@@ -69,7 +77,10 @@ describe("writeSnapshot", () => {
           hour: 0,
           investors: [],
           logos: new Map(),
-          results: [grouped, ...counts.map((count) => hiring(count))],
+          results: [
+            { ...grouped, jobs: newestOfEach(grouped.jobs) },
+            ...counts.map((count) => hiring(count)),
+          ],
         });
         const data = `${root}/${SNAPSHOT_DIRECTORY}`;
         for (const folder of ["companies", "links"]) {
@@ -82,7 +93,15 @@ describe("writeSnapshot", () => {
         )(yield* fs.readFileString(`${data}/${FIRST_JOBS.path}`));
         expect(first.groups[0]?.rows[0]?.map(({ url }) => url)).toStrictEqual([
           newest.url,
+          addressOf("second"),
           addressOf("Paris"),
+        ]);
+        expect(
+          first.groups[0]?.rows[0]?.map(({ requisition }) => requisition)
+        ).toStrictEqual([
+          "various-locations:JR1",
+          "various-locations:second",
+          "various-locations:JR1",
         ]);
         const record = Effect.fnUntraced(function* record<A>(
           folder: ShardFolder,
@@ -109,16 +128,21 @@ describe("writeSnapshot", () => {
           const slug = `hires-${count}`;
           const { jobs } = yield* record("companies", slug, CompanyDetail);
           const links = yield* record("links", slug, JobLinks);
-          expect(Object.values(links).toSorted()).toStrictEqual(
+          expect(
+            Object.values(links)
+              .map(({ url }) => url)
+              .toSorted()
+          ).toStrictEqual(
             Array.from({ length: count }, (_, at) =>
               addressOf(`${slug} ${at}`)
             ).toSorted()
           );
-          for (const { key, title, url } of jobs.rows.flat()) {
-            expect([url, links[key]]).toStrictEqual([
-              addressOf(title),
-              addressOf(title),
-            ]);
+          for (const { key, title, url, requisition } of jobs.rows.flat()) {
+            expect(links[key]).toStrictEqual({
+              url: addressOf(title),
+              requisition: `${slug}:${title}`,
+            });
+            expect({ url, requisition }).toStrictEqual(links[key]);
           }
           expect(jobs.total).toBe(count);
           expect(jobs.rows.flat().map(({ title }) => title)).toStrictEqual(

@@ -31,6 +31,23 @@ const read = (jobs: readonly object[]) =>
     );
 
 describe("greenhouse", () => {
+  it.effect("distinguishes the requisition from its public ads", () =>
+    Effect.gen(function* requisitions() {
+      const ads = yield* read([
+        { ...job(1, "London"), internal_job_id: 17 },
+        { ...job(2, "London"), internal_job_id: 17 },
+        { ...job(3, "London"), internal_job_id: null },
+      ]);
+      expect(ads.map(({ id, requisition }) => [id, requisition])).toStrictEqual(
+        [
+          ["1", "17"],
+          ["2", "17"],
+          ["3", undefined],
+        ]
+      );
+    })
+  );
+
   it.effect(
     "separates enumerated states without splitting city and state pairs",
     Effect.fnUntraced(function* states() {

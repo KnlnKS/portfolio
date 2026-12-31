@@ -36,6 +36,7 @@ const JobPosting = Schema.Struct({
     })
   ),
   datePosted: ifValid(Schema.String),
+  identifier: ifValid(Schema.Struct({ value: Schema.NonEmptyString })),
   description: ifValid(Schema.String),
   jobLocation: ifValid(
     oneOrMore(

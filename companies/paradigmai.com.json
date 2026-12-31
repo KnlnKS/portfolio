@@ -11,5 +11,11 @@
     "ats": "ashby",
     "board": "paradigmai"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "backedBy": [
+      "general-catalyst"
+    ],
+    "why": "The investor lists Paradigm in its portfolio, checked 2026-12-31 at https://www.generalcatalyst.com/companies/paradigm"
+  }
 }

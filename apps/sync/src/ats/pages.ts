@@ -32,7 +32,8 @@ const statedOn = ({ html, url }: Page): readonly Posting[] =>
           {
             ...stated(posted),
             department: "",
-            id: own ?? title,
+            id: own ?? posted.identifier?.value ?? title,
+            requisition: posted.identifier?.value,
             title,
             url: own ?? url,
           },

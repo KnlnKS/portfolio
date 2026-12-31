@@ -5,6 +5,7 @@ import {
   Workplace,
 } from "@portfolio/core/domain";
 import { classifyFunction } from "@portfolio/core/function";
+import { hash32 } from "@portfolio/core/ids";
 import type { IndexedJob } from "@portfolio/core/jobs";
 import { classifyLevels } from "@portfolio/core/level";
 import type { Place } from "@portfolio/core/places";
@@ -82,6 +83,7 @@ const unplaced = (title: string, places: readonly Place[]) => {
 };
 
 export interface NormalizedJob extends Omit<IndexedJob, "company"> {
+  readonly requisition: string;
   readonly role: string;
   readonly url: string;
 }
@@ -91,6 +93,7 @@ export const Prepared = Schema.Struct({
   job: Schema.Struct({
     fn: Schema.NullOr(JobFunction),
     level: Level,
+    requisition: Schema.String,
     postedAtMillis: Schema.NullOr(Schema.Int),
     title: Schema.String,
     url: Schema.String,
@@ -171,6 +174,7 @@ export const prepare = (
             describedFunction(description),
           level,
           postedAtMillis: postedBy(posting.postedAt, now),
+          requisition: posting.requisition ?? (posting.id || posting.url),
           title,
           url: posting.url,
         },
@@ -235,9 +239,29 @@ const rowOf = ({ places, title }: NormalizedJob) =>
     ...places.map((place) => place.join("\t")).toSorted(),
   ].join("\n");
 
+const postedTime = (job: NormalizedJob) => job.postedAtMillis ?? 0;
+
 export const newestOfEach = (jobs: readonly NormalizedJob[]) => {
-  const oldestFirst = jobs.toSorted(
-    (a, b) => (a.postedAtMillis ?? 0) - (b.postedAtMillis ?? 0)
-  );
-  return [...new Map(oldestFirst.map((job) => [rowOf(job), job])).values()];
+  const kept: NormalizedJob[] = [];
+  for (const group of Map.groupBy(jobs, rowOf).values()) {
+    if (group.length === 1) {
+      kept.push(...group);
+      continue;
+    }
+    const distinct = new Map<string, NormalizedJob>();
+    for (const job of group) {
+      const { requisition, fn, level, workplace, salary } = job;
+      const key = JSON.stringify([requisition, fn, level, workplace, salary]);
+      const previous = distinct.get(key);
+      if (!previous || postedTime(job) >= postedTime(previous)) {
+        distinct.set(key, job);
+      }
+    }
+    for (const [key, job] of distinct) {
+      kept.push(
+        distinct.size === 1 ? job : { ...job, variant: hash32(key) || 1 }
+      );
+    }
+  }
+  return kept;
 };

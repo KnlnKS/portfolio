@@ -12,6 +12,7 @@ import { JobsPage } from "../src/features/jobs/page.ts";
 import { AppRoute } from "../src/routes.ts";
 import { KEY, found, listing } from "./support.ts";
 
+const ID = `ramp:${KEY}`;
 const browsing = {
   hour: 0,
   live: true,
@@ -34,7 +35,9 @@ const unlinked = (jobs: JobGroups): JobGroups => ({
   ...jobs,
   groups: jobs.groups.map((group) => ({
     ...group,
-    rows: group.rows.map(Arr.map((row) => ({ ...row, url: null }))),
+    rows: group.rows.map(
+      Arr.map((row) => ({ ...row, requisition: null, url: null }))
+    ),
   })),
 });
 
@@ -62,7 +65,12 @@ describe("JobsPage", () => {
           scene.all(HtmlLocator.role("link", { name: "Engineer" })).length;
         scene.expect(Locator.text("Engineer")).toExist();
         expect(linked()).toBe(0);
-        scene.loaded("links", { slug: "ramp" }, { [KEY]: "https://a.co/1" });
+        expect(actions.flatMap((action) => scene.all(action))).toHaveLength(0);
+        scene.loaded(
+          "links",
+          { slug: "ramp" },
+          { [KEY]: { requisition: ID, url: "https://a.co/1" } }
+        );
         scene
           .expect(HtmlLocator.role("link", { name: "Engineer" }))
           .toHaveAttribute("href", "https://a.co/1");
@@ -114,7 +122,7 @@ describe("JobsPage", () => {
           .props((props) => ({
             ...props,
             live: true,
-            prefs: { hidden: ["gone-hidden"], saved: [KEY, "gone-saved"] },
+            prefs: { hidden: ["gone-hidden"], saved: [ID, "gone-saved"] },
           }))
           .loaded("jobs", {
             ...found,
@@ -135,7 +143,7 @@ describe("JobsPage", () => {
         const saved = only === "saved";
         const scene = yield* HtmlScene.make(JobsPage, {
           ...browsing,
-          prefs: { ...browsing.prefs, [only]: [KEY] },
+          prefs: { ...browsing.prefs, [only]: [ID] },
           route: AppRoute.Jobs({ search: { only } }),
         });
         const asked = () =>
@@ -152,8 +160,8 @@ describe("JobsPage", () => {
           )
           .emitted(
             saved
-              ? PageEvent.ToggledSaved({ key: KEY })
-              : PageEvent.ToggledHidden({ key: KEY })
+              ? PageEvent.ToggledSaved({ requisition: ID })
+              : PageEvent.ToggledHidden({ requisition: ID })
           )
           .props((props) => ({ ...props, prefs: browsing.prefs }));
         expect(asked()).toMatchObject({ only, held: [KEY], [only]: [] });
@@ -176,16 +184,16 @@ describe("JobsPage", () => {
             .flatMap(({ args, name }) => (name === "jobs" ? [args] : []));
         scene
           .click(HtmlLocator.role("button", { name: "Hide" }))
-          .emitted(PageEvent.ToggledHidden({ key: KEY }))
+          .emitted(PageEvent.ToggledHidden({ requisition: ID }))
           .resolve(HtmlCommand.Focus, { found: true })
           .props((props) => ({
             ...props,
-            prefs: { hidden: [KEY], saved: [] },
+            prefs: { hidden: [ID], saved: [] },
           }));
         scene.expect(HtmlLocator.role("button", { name: "Undo" })).toExist();
-        expect(hidden()).toMatchObject([{ held: [KEY], hidden: [KEY] }]);
+        expect(hidden()).toMatchObject([{ held: [KEY], hidden: [ID] }]);
         scene.props((props) => ({ ...props, visit: 1 })).keepPending("jobs");
-        expect(hidden()).toMatchObject([{ held: [], hidden: [KEY] }]);
+        expect(hidden()).toMatchObject([{ held: [], hidden: [ID] }]);
       })
   );
 });

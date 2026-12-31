@@ -20,6 +20,7 @@ const FILTERS = new Set([
 ]);
 
 export const Listed = Schema.Struct({
+  bulletFields: maybe(Schema.Array(Schema.String)),
   externalPath: Schema.String.check(
     Schema.isPattern(/^\/job\/(?!.*(?:\.|%2e){2}\/)[^?#\\\s]+$/iu)
   ),

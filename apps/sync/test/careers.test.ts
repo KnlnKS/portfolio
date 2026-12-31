@@ -89,6 +89,7 @@ describe("listings", () => {
       );
       expect(posting).toMatchObject({
         url: link,
+        requisition: link,
         locations: [{ name: "Seattle, WA" }],
         workplace: "remote",
       });
@@ -182,6 +183,7 @@ describe("careers", () => {
         [`${CAREERS}/pilot`]: posted({
           datePosted: "2026-12-01",
           description,
+          identifier: { "@type": "PropertyValue", value: "REQ-78" },
           title: "Pilot &amp; Navigator",
         }),
       });
@@ -189,6 +191,7 @@ describe("careers", () => {
         {
           description,
           postedAt: "2026-12-01",
+          requisition: "REQ-78",
           title: "Pilot & Navigator",
           url: `${CAREERS}/pilot`,
         },
