@@ -60,6 +60,51 @@ const searchRow = (city: string) =>
 
 describe("listings", () => {
   it.effect(
+    "keeps the job link and separates the office from the schedule on employer cards",
+    Effect.fnUntraced(function* cards() {
+      const provision = "https://provision.com/careers";
+      const games = "https://supersolid.com/careers";
+      const solar = "https://smarthelio.com/careers/";
+      const form = "smarthelio-25040394.hs-sites-eu1.com/engineer";
+      const pages = site({
+        [provision]:
+          '<a href="/careers/engineer"><p>Software Engineer</p><p>Hybrid · Toronto · 3 days/week in office</p></a>',
+        [games]:
+          '<section class="careers--grid"><div><h4>Producer, Live Ops</h4><p class="sub">Hybrid / London Office</p><a href="/careers/producer">View Details</a></div></section>',
+        [solar]: `<div class="wpb_row row-inner"><h2>Performance Engineer</h2><h4>Noida, India</h4><a href="http://${form}">Apply</a></div><div class="wpb_row row-inner"><h2>Join our team</h2></div>`,
+      });
+      const jobs = yield* Effect.forEach(
+        [provision, games, solar],
+        listings.postings
+      ).pipe(Effect.provide(pages.layer));
+      expect(
+        jobs
+          .flat()
+          .map((j) => [j.url, j.locations.map((l) => l.name), j.workplace])
+      ).toEqual([
+        [`${provision}/engineer`, ["Toronto"], "hybrid"],
+        [`${games}/producer`, ["London"], "hybrid"],
+        [`https://${form}`, ["Noida, India"], null],
+      ]);
+    })
+  );
+  it.effect(
+    "does not retire open jobs on an interstitial with a success status",
+    Effect.fnUntraced(function* interstitial() {
+      const url = "https://smarthelio.com/careers/";
+      const result = yield* listings
+        .postings(url)
+        .pipe(
+          Effect.provide(
+            site({ [url]: "<title>One moment, please...</title>" }).layer
+          ),
+          Effect.result
+        );
+      expect(result._tag).toBe("Failure");
+    })
+  );
+
+  it.effect(
     "ignores lookalike company culture cards without a position link",
     Effect.fnUntraced(function* positions() {
       const url = "https://www.beryl8.com/en/careers/working-with-us";

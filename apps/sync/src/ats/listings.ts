@@ -20,6 +20,7 @@ interface Layout {
   readonly pay?: string;
 }
 
+const SMARTHELIO_FORM = "smarthelio-25040394.hs-sites-eu1.com";
 const EDERA_JOB = 'a[href^="https://jobs.lever.co/edera/"]';
 
 const layouts: Readonly<Record<string, Layout>> = {
@@ -60,8 +61,16 @@ const layouts: Readonly<Record<string, Layout>> = {
     place: ".role-meta",
   },
   "smarthelio.com": {
-    row: "div.vc_custom_heading_wrap:has(h2.h2)",
-    title: "h2 span",
+    row: ".wpb_row.row-inner:has(h2):has(h4)",
+    title: "h2",
+    place: "h4",
+    link: `a[href*="//${SMARTHELIO_FORM}/"]`,
+  },
+  "supersolid.com": {
+    row: '.careers--grid div:has(> h4):has(a[href*="/careers/"])',
+    title: "h4",
+    place: "p.sub",
+    link: 'a[href*="/careers/"]',
   },
   "axionclick.com": {
     row: "li.role",
@@ -250,16 +259,26 @@ const openings = ({ html, url }: Page, layout: Layout): Posting[] => {
       if (!isOpening(title)) {
         return [];
       }
-      const place = field(layout.place)
+      const location = field(layout.place)
         .replace(/^([A-Z]{2})-(.+)$/u, "$2, $1")
         .replace(/^(?:Location: |Full-time · )/iu, "");
+      const place =
+        /^(?:Hybrid|On[- ]?site|Remote) [·/] (.+?)(?: Office)?(?: · .*)?$/iu.exec(
+          location
+        )?.[1] ?? location;
       const href =
         layout.link === ":scope"
           ? row.attr("href")
           : layout.link && row.find(layout.link).attr("href");
       const link = href && URL.parse(href, url);
+      if (link && link.hostname === SMARTHELIO_FORM) {
+        link.protocol = "https:";
+      }
       const target =
-        link && (link.origin === origin || layout.link === EDERA_JOB)
+        link &&
+        (link.origin === origin ||
+          layout.link === EDERA_JOB ||
+          link.origin === `https://${SMARTHELIO_FORM}`)
           ? link.href
           : url;
       return [
@@ -270,7 +289,7 @@ const openings = ({ html, url }: Page, layout: Layout): Posting[] => {
           locations: place ? place.split(" / ").map(unaddressed) : [],
           department: "",
           description: textOf(row.contents().toArray()),
-          workplace: classifyWorkplace(field(layout.mode) || place),
+          workplace: classifyWorkplace(field(layout.mode) || location),
           pay: layout.pay ? statedPay(field(layout.pay).toUpperCase()) : [],
           url: target,
         },

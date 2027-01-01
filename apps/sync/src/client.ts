@@ -15,7 +15,7 @@ import {
   HttpClientRequest,
 } from "effect/http";
 
-import { browserTransport } from "./browser-transport.ts";
+import { browserTransport, curl } from "./browser-transport.ts";
 import {
   ANSWERS_WITHIN,
   NOT_MODIFIED,
@@ -156,17 +156,28 @@ export const answering = (
     })
   );
 
+const PUBLIC_LISTINGS = new Set([
+  "https://provision.com/careers",
+  "https://supersolid.com/careers",
+  "https://smarthelio.com/careers/",
+]);
+
 export const HttpLive = Layer.effect(
   HttpClient.HttpClient,
   Effect.gen(function* live() {
     const browser = yield* browserTransport;
+    const portable = yield* curl;
     const client = HttpClient.transform(
       yield* HttpClient.HttpClient,
-      (response, request) =>
-        request.url.startsWith("https://atomico.com/partners") ||
-        request.url === "https://threshold.vc/portfolio"
+      (response, request) => {
+        if (PUBLIC_LISTINGS.has(request.url)) {
+          return portable.execute(request);
+        }
+        return request.url.startsWith("https://atomico.com/partners") ||
+          request.url === "https://threshold.vc/portfolio"
           ? browser.execute(request)
-          : response
+          : response;
+      }
     );
     return workdayRequests(
       answering(client, yield* ycRequests(yield* Store)),
