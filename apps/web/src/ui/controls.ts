@@ -94,7 +94,7 @@ export const Logo = <M>(
         decoding: "async",
         fetchpriority: "low",
         height: `${size}`,
-        loading: "lazy",
+        loading: size === 24 ? "lazy" : "eager",
         src: `/${logoPath(domain)}`,
         width: `${size}`,
       })

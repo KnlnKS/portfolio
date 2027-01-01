@@ -6,7 +6,6 @@ import { HtmlCommand } from "effect/ui/html";
 import { HtmlLocator, HtmlScene } from "effect/ui/html/testing";
 import { Locator } from "effect/ui/testing";
 
-import { DataError } from "../src/data.ts";
 import { PageEvent } from "../src/events.ts";
 import { JobsPage } from "../src/features/jobs/page.ts";
 import { AppRoute } from "../src/routes.ts";
@@ -66,11 +65,9 @@ describe("JobsPage", () => {
         scene.expect(Locator.text("Engineer")).toExist();
         expect(linked()).toBe(0);
         expect(actions.flatMap((action) => scene.all(action))).toHaveLength(0);
-        scene.loaded(
-          "links",
-          { slug: "ramp" },
-          { [KEY]: { requisition: ID, url: "https://a.co/1" } }
-        );
+        scene.loaded("links", {
+          ramp: { [KEY]: { requisition: ID, url: "https://a.co/1" } },
+        });
         scene
           .expect(HtmlLocator.role("link", { name: "Engineer" }))
           .toHaveAttribute("href", "https://a.co/1");
@@ -86,13 +83,9 @@ describe("JobsPage", () => {
           scene
             .expect(HtmlLocator.role("link", { name: "Engineer" }))
             .toHaveAttribute("href", "/companies/ramp");
-        scene.loaded("links", { slug: "ramp" }, {});
+        scene.loaded("links", { ramp: {} });
         toCompany();
-        scene.loadFailed(
-          "links",
-          { slug: "ramp" },
-          new DataError({ path: "links/0000.bin" })
-        );
+        scene.loaded("links", { ramp: null });
         toCompany();
       })
   );

@@ -15,7 +15,7 @@ import type { JobGroups } from "@portfolio/core/domain";
 import { ALL_JOBS, PREF_LISTS } from "@portfolio/core/jobs";
 import type { Overview } from "@portfolio/core/jobs";
 import { JOB_INDEX } from "@portfolio/core/snapshot";
-import { Layer, Option, Schema, Struct } from "effect";
+import { Layer, Schema, Struct } from "effect";
 import { AsyncResult } from "effect/reactivity";
 import { Component, Head, UiSchema } from "effect/ui";
 import { Html } from "effect/ui/html";
@@ -132,11 +132,13 @@ const SORT_NAMES = {
 const tally = (found: JobGroups) =>
   `${counted(found.jobs, "job")} at ${companyCount(found.companies)}`;
 
-const unlinked = <E>(jobs: AsyncResult.AsyncResult<JobGroups, E>) =>
-  (AsyncResult.isSuccess(jobs) ? jobs.value.groups : []).flatMap(
-    ({ company: { slug }, rows }) =>
-      rows.flat().some(({ url }) => url === null) ? [{ slug }] : []
+const unlinked = <E>(jobs: AsyncResult.AsyncResult<JobGroups, E>) => {
+  const groups = AsyncResult.isSuccess(jobs) ? jobs.value.groups : [];
+  const slugs = groups.flatMap(({ company, rows }) =>
+    rows.some(([row]) => row.url === null) ? [company.slug] : []
   );
+  return slugs.length ? { slugs } : undefined;
+};
 
 const Held = Schema.Struct({
   keys: Schema.Array(Schema.String),
@@ -211,8 +213,7 @@ const JobsPageNoDeps = Html.component({
     },
     links: {
       args: ({ queries: { jobs } }) => unlinked(jobs),
-      debounce: "150 millis",
-      queryMany: GetLinks,
+      query: GetLinks,
     },
     overview: { args: () => ({}), query: GetOverview },
   },
@@ -274,17 +275,16 @@ const JobsPageNoDeps = Html.component({
     );
     const counts = AsyncResult.isSuccess(jobs) ? jobs.value.counts : undefined;
     const choices = choicesOf(h.queries.overview, counts);
-    const linkOf = (slug: string) => (key: string) =>
-      Option.match(h.queries.links.get({ slug }), {
-        onNone: () => null,
-        onSome: ({ result }) =>
-          AsyncResult.isInitial(result)
-            ? null
-            : (AsyncResult.getOrElse(result, () => null)?.[key] ?? {
-                url: AppRoute.Company.href({ params: { slug } }),
-                requisition: null,
-              }),
-      });
+    const links = AsyncResult.getOrElse(h.queries.links, () => null);
+    const linkOf = (slug: string) => (key: string) => {
+      const postings = links?.[slug];
+      return postings === undefined
+        ? null
+        : (postings?.[key] ?? {
+            url: AppRoute.Company.href({ params: { slug } }),
+            requisition: null,
+          });
+    };
     const menu = menusFor(h, search, set, live);
     const { fallback, orders } = sorting(SORTS, search);
     const only = (pick: keyof Prefs) => {

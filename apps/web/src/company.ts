@@ -22,17 +22,25 @@ export class GetCompany extends Query.Service<GetCompany>()("GetCompany", {
 }
 
 export class GetLinks extends Query.Service<GetLinks>()("GetLinks", {
-  args: { slug: Schema.String },
-  error: DataError,
+  args: { slugs: Schema.Array(Schema.String) },
+  error: Schema.Never,
   staleTime,
-  success: Schema.NullOr(JobLinks),
+  success: Schema.Record(Schema.String, Schema.NullOr(JobLinks)),
 }) {
   static readonly layer = this.toLayer(
     Effect.map(
       Data,
       (data) =>
-        ({ slug }) =>
-          data.links(slug)
+        ({ slugs }) =>
+          Effect.forEach(
+            slugs,
+            (slug) =>
+              data.links(slug).pipe(
+                Effect.orElseSucceed(() => null),
+                Effect.map((links) => [slug, links] as const)
+              ),
+            { concurrency: "unbounded" }
+          ).pipe(Effect.map(Object.fromEntries))
     )
   );
 }
