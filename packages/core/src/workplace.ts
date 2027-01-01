@@ -49,6 +49,8 @@ const THIS_JOB_IS_REMOTE = [
 type Phrases = readonly (readonly [Workplace, readonly string[]])[];
 
 const SAID: Phrases = [
+  ["remote", [String.raw`\bwork model:\s*remote\b`]],
+  ["hybrid", [String.raw`\bwork model:\s*hybrid\b`]],
   [
     "hybrid",
     [
@@ -158,11 +160,23 @@ const saysThisJobIsRemote = new RegExp(THIS_JOB_IS_REMOTE.join("|"), "iu");
 
 export const settledWorkplace = (
   stated: Workplace | null,
-  description: string
+  description: string,
+  title = ""
 ) => {
   if (
     stated === "remote" &&
-    /\bthis is not a remote (?:position|role|job)\b/iu.test(description)
+    /\bhybrid\b/iu.test(title) &&
+    /\bthis (?:is a hybrid (?:role|position|job)|(?:role|position|job) (?:is hybrid in|offers a hybrid work model))\b/iu.test(
+      description
+    )
+  ) {
+    return "hybrid";
+  }
+  if (
+    stated === "remote" &&
+    /\bthis is (?:not a remote|a fully on[- ]?site(?:, in[- ]office)?) (?:position|role|job)\b/iu.test(
+      description
+    )
   ) {
     return saidWorkplace(description) === "hybrid" ? "hybrid" : "onsite";
   }
@@ -186,11 +200,15 @@ const SPLIT_WEEK = new RegExp(
 
 export const classifyWorkplace = (text: string): Workplace | null => {
   const lower = text.toLowerCase().replaceAll(NAMES_NO_WORKPLACE, "");
-  if (lower.includes("hybrid") || SPLIT_WEEK.test(lower)) {
+  if (
+    lower.includes("hybrid") ||
+    /\bhíbrid[oa]\b/u.test(lower) ||
+    SPLIT_WEEK.test(lower)
+  ) {
     return "hybrid";
   }
   if (
-    /\bremote\b|télétravail complet possible|works? from home|\bhome office\b|distributed/u.test(
+    /\bremot[eo]\b|télétravail complet possible|works? from home|\bhome office\b|distributed/u.test(
       lower
     )
   ) {

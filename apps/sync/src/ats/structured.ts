@@ -22,6 +22,9 @@ const oneOrMore = <S extends Schema.Top>(schema: S) =>
 
 const JobPosting = Schema.Struct({
   "@type": Schema.Literal("JobPosting"),
+  applicantLocationRequirements: ifValid(
+    oneOrMore(Schema.Struct({ name: Schema.NonEmptyString }))
+  ),
   baseSalary: ifValid(
     Schema.Struct({
       currency: ifValid(Schema.String),

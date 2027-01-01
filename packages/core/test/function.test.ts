@@ -352,3 +352,24 @@ describe("classifyFunction", () => {
     ).toBe("research");
   });
 });
+
+it.each([
+  ["Specialist I - Technical Revenue Recognition", "finance"],
+  ["L&D Program Manager - Early Career Onboarding", "people"],
+  ["Intern Program Manager (12 month contract)", "people"],
+  ["Contract Manager", "legal"],
+  ["Specialist - Contract Management", "legal"],
+  ["Counsel, Contracts", "legal"],
+  ["Contract Olfactory Panelist", "research"],
+  ["Expert: Healthcare (Contract, Remote)", "clinical"],
+  ["Expert: Interactive Coding (Contract, Remote)", "engineering"],
+  ["Market Associate (Fixed-Term Contract)", "sales"],
+  ["Organized Play Specialist (Contract)", "operations"],
+  ["技术美术，渲染 (Contract)", "design"],
+  ["销售运营经理 (Contract)", "sales"],
+  ["Founding Growth Lead (Contract-to-Hire)", "marketing"],
+  ["Contract Narrative Writer (Part-time)", "marketing"],
+  ["Generalist (Contract)", null],
+])("reads the specialty in %s", (title, fn) => {
+  expect(classifyFunction(title)).toBe(fn);
+});

@@ -5,6 +5,7 @@ import { breezy } from "./breezy.ts";
 import { careers } from "./careers.ts";
 import { comeet } from "./comeet.ts";
 import type { Ats, AtsConnector, BoardRef } from "./connector.ts";
+import { consider } from "./consider.ts";
 import { deel } from "./deel.ts";
 import { dover } from "./dover.ts";
 import { gem } from "./gem.ts";
@@ -43,6 +44,7 @@ export const connectors: Readonly<Record<Ats, AtsConnector>> = {
   breezy,
   careers,
   comeet,
+  consider,
   deel,
   dover,
   gem,

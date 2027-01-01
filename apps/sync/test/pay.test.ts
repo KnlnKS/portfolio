@@ -440,3 +440,35 @@ it("corrects a monthly field only when the stated annual endpoints agree", () =>
     )
   ).toStrictEqual(pay);
 });
+
+it.each([
+  ["On-target earnings (base pay + commissions)", "", "$110–140k OTE"],
+  ["On-Target Earnings range (Base Salary + Variable)", "", "$110–140k OTE"],
+  [
+    "Total compensation pay range",
+    "The range below reflects the total on-target earnings (including base salary and performance-based bonus potential).",
+    "$110–140k OTE",
+  ],
+  [
+    "Total compensation pay range",
+    "The range below reflects base salary.",
+    "$110–140k",
+  ],
+  [
+    "",
+    "The anticipated total compensation for this role is $110,000–$140,000.",
+    "$110–140k total",
+  ],
+  [
+    "",
+    "Total compensation of $110,000–$140,000 including equity.",
+    "$110–140k total",
+  ],
+  ["", "Total Compensation Range: $110,000–$140,000", "$110–140k"],
+])(
+  "keeps the stated pay basis for %j with %j",
+  (label, description, expected) => {
+    const pay = label ? [labelled(label, 110, 140)] : [];
+    expect(shown(postingPay({ pay }, "", description))).toBe(expected);
+  }
+);

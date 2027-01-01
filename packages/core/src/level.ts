@@ -9,7 +9,7 @@ const NAMES_NO_LEVEL: readonly RegExp[] = [
   /\bstaff (?=(?:accountant|attorney|auditor|counsel|nurse|pharmacist|physician|psychiatr\w+|writer)\b)/gu,
   /\b(?:senior|sr\.?) (?=(?:staff|principal)\b)/gu,
   /\b(?:shift|crew|kitchen) lead(?:er)?\b|\bcrew chief\b|\blead gen\w*|\bmid[- ]market\b/gu,
-  /\b(?:(?:early|emerging) (?:careers?|talent)|university|campus|new grads?|graduate|interns?(?:hips?)?)(?: (?:&|and) [\w ]+?)? (?=recruit|sourc|relations|program manager|hiring)/gu,
+  /\b(?:(?:early|emerging) (?:careers?|talent)|university|campus|new grads?|graduate|interns?(?:hips?)?)(?: (?:&|and) [\w ]+?)? (?=recruit|sourc|relations|program manager|onboarding|hiring)/gu,
 ];
 
 const NAMES_A_LEVEL: readonly (readonly [Level, RegExp])[] = [
@@ -29,7 +29,7 @@ const NAMES_A_LEVEL: readonly (readonly [Level, RegExp])[] = [
 ];
 
 const INTERN =
-  /\bintern(?:ship)?s?\b|\bco-?op\b|\bapprentice\w*|\bworking student\b/u;
+  /\bintern(?:ship)?s?\b|\bco-?op\b|\bapprentice\w*|\bworking student\b|实习生|インターン|인턴/u;
 
 const EXECUTIVE_ROLE = /\b(?:chief|ceo|cfo|cto|coo|cmo|cio|cpo|ciso|chro)\b/u;
 
@@ -68,11 +68,11 @@ const SAYS_IT_HAS_NO_REPORTS =
 
 const INDIVIDUAL_RULES: readonly (readonly [Level, RegExp])[] = [
   ["staff", /\b(?:staff|principal|distinguished)\b/u],
-  ["senior", /\b(?:senior|sr|snr|lead)\b/u],
+  ["senior", /\b(?:s[eê]nior|sr|snr|lead)\b/u],
   ["mid", /\b(?:mid[- ]level|intermediate)\b/u],
   [
     "junior",
-    /\b(?:junior|jr|associate|entry[- ]level|(?:new|university|recent|college) grad\w*|graduate|(?:early|emerging) (?:careers?|talent)|trainee|fellow(?:ship)?|residency|resident(?! (?:\w+ ){0,3}(?:architect|chef|consultant|engineer|manager)\b)|post-?doc\w*)\b/u,
+    /\b(?:j[uú]nior|jr|associate|entry[- ]level|(?:new|university|recent|college) grad\w*|graduate|(?:early|emerging) (?:careers?|talent)|trainee|fellow(?:ship)?|residency|resident(?! (?:\w+ ){0,3}(?:architect|chef|consultant|engineer|manager)\b)|post-?doc\w*)\b/u,
   ],
 ];
 
@@ -197,17 +197,26 @@ const graded = (word: string) => named(word) ?? GRADES[word];
 const lowerOf = (one: Level, other: Level) =>
   LEVELS.indexOf(one) < LEVELS.indexOf(other) ? one : other;
 
-const individual = ({ role, text }: Title) => {
+const REQUIRED_EXPERIENCE =
+  /\b(?:must have|requires?|at least|minimum(?: of)?) \d[^.\n]{0,80}\bexperience\b/iu;
+
+const individual = ({ role, text }: Title, description: string) => {
   for (const span of text.matchAll(SPAN)) {
     const [first, last] = [graded(span[1] ?? ""), graded(span[2] ?? "")];
     if (first && last && !named(text.slice(0, span.index))) {
       return lowerOf(first, last);
     }
   }
-  return (
-    named(text) ??
-    GRADES[(GRADE.exec(text) ?? LAST_GRADE.exec(role))?.[0] ?? ""]
-  );
+  const explicit = named(text);
+  if (explicit) {
+    return explicit;
+  }
+  const grade = GRADES[(GRADE.exec(text) ?? LAST_GRADE.exec(role))?.[0] ?? ""];
+  return grade === "junior" &&
+    describedLevel(REQUIRED_EXPERIENCE.exec(description)?.[0] ?? "") ===
+      "senior"
+    ? "senior"
+    : grade;
 };
 
 const directing = (text: string, description: string): Level => {
@@ -233,7 +242,7 @@ const stated = (title: Title, description: string) => {
         return "senior";
       }
       return (
-        individual(title) ??
+        individual(title, description) ??
         (/\bsenior\b/iu.test(remit[0]) ? "senior" : undefined)
       );
     }
@@ -252,7 +261,8 @@ const stated = (title: Title, description: string) => {
     return "manager";
   }
   return (
-    individual(title) ?? (SALES_DEVELOPMENT.test(role) ? "junior" : undefined)
+    individual(title, description) ??
+    (SALES_DEVELOPMENT.test(role) ? "junior" : undefined)
   );
 };
 

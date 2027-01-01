@@ -10,5 +10,9 @@
     "ats": "pinpoint",
     "board": "carma"
   },
-  "searched": "2026-12-26"
+  "searched": "2026-12-26",
+  "override": {
+    "status": "public",
+    "why": "Carma trades on the ASX as CMA. https://carma.com.au/investors/share-price"
+  }
 }

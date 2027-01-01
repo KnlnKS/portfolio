@@ -749,3 +749,32 @@ describe("locator", () => {
     expect(labels("Remote", "Anywhere", "Chariot HQ", "")).toStrictEqual([]);
   });
 });
+
+it("uses a shared state only for cities it contains", () => {
+  expect(labels("Portland & Rochester, NY")).toEqual([
+    "Portland, NY",
+    "Rochester, NY",
+  ]);
+  expect(labels("London & San Francisco, CA")).toEqual([
+    "London, UK",
+    "San Francisco, CA",
+  ]);
+  expect(labels("Rochester (Portland), NY")).toEqual([
+    "Rochester, NY",
+    "Portland, NY",
+  ]);
+  expect(labels("San Francisco (Perth), CA")).toEqual(["San Francisco, CA"]);
+});
+
+it("keeps practice names and department codes out of geographic matches", () => {
+  expect(
+    addressed("London & Co Oral and Facial Surgery - Austin", "Austin, TX, USA")
+  ).toEqual(["Austin, TX"]);
+  expect(addressed("London Oral Surgery", "Austin, TX, USA")).toEqual([
+    "Austin, TX",
+  ]);
+  expect(labels("1401-G-India: FF, 22B")).toEqual(["India"]);
+  expect(labels("1415-G-LONDON RISK CONSULTING: FF, 22B, Bangalore")).toEqual([
+    "Bengaluru, India",
+  ]);
+});

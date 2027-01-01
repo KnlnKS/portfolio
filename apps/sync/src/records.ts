@@ -51,6 +51,7 @@ const Override = Schema.Struct({
   fallback: Schema.optional(ListedStatus),
   description: Schema.optional(Schema.String),
   board: Schema.optional(Schema.NullOr(BoardRef)),
+  fallbackBoard: Schema.optional(BoardRef),
   aliases: Schema.optional(Schema.Array(Schema.String)),
   backedBy: Schema.optional(Schema.Array(Schema.String)),
   notBackedBy: Schema.optional(Schema.Array(Schema.String)),
@@ -157,7 +158,10 @@ export const effective = ({ override, ...record }: CompanyRecord) => {
     part: kept.join("\n"),
     place: override?.place ?? null,
   };
-  const board = override?.board;
+  const board =
+    override?.board === undefined && !record.board
+      ? override?.fallbackBoard
+      : override?.board;
   return board === undefined ? company : { ...company, board, guessed: false };
 };
 

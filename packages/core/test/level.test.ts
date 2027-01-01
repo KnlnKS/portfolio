@@ -420,3 +420,33 @@ it("uses an explicit individual remit even for management titles", () => {
     classifyLevel(title, "Coach each individual contributor on your team.")
   ).toBe("manager");
 });
+
+it.each([
+  ["Especialista Sênior", "senior"],
+  ["Analista Júnior", "junior"],
+  ["AI产品经理实习生", "intern"],
+  ["就業型インターンシップ", "intern"],
+  ["마케팅 인턴 (1년)", "intern"],
+])("reads the explicit level in %s", (title, level) => {
+  expect(classifyLevel(title)).toBe(level);
+});
+
+it.each([
+  "L&D Program Manager - Early Career Onboarding",
+  "Specialist I - Technical Revenue Recognition",
+])("uses experience when %s names a program or internal grade", (title) => {
+  expect(
+    classifyLevel(
+      title,
+      "The candidate must have 6–8 years of relevant experience."
+    )
+  ).toBe("senior");
+});
+
+it.each([
+  "5+ years of experience preferred",
+  "2.5–4 years of experience",
+  "PhD or MS with 6 years of industry experience",
+])("leaves grade I alone for %s", (description) => {
+  expect(classifyLevel("Scientist I", description)).toBe("junior");
+});

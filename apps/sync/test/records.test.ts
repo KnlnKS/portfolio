@@ -157,6 +157,16 @@ describe("effective", () => {
   const BY_HAND = { ats: "ashby" as const, board: "acme" };
   const found = { ...ACME, board: ON_LEVER, guessed: true };
 
+  it("uses a verified backup only until discovery finds an employer board", () => {
+    const override = { fallbackBoard: BY_HAND, why: "Checked" };
+    expect(effective({ ...ACME, board: null, override }).board).toEqual(
+      BY_HAND
+    );
+    expect(effective({ ...ACME, board: ON_LEVER, override }).board).toEqual(
+      ON_LEVER
+    );
+  });
+
   it("takes a person's board, name and status over what the sites said, and a fallback status only where they say none", () => {
     expect(
       [

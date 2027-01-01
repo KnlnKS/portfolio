@@ -3,7 +3,7 @@ import { formatSalary, minimumUsd } from "@portfolio/core/salary";
 import { Effect } from "effect";
 
 import { greenhouse } from "../src/ats/greenhouse.ts";
-import { memory, serving } from "./support.ts";
+import { memory, refuse, serving, web } from "./support.ts";
 
 const BOARD =
   "https://boards-api.greenhouse.io/v1/boards/acme/jobs?content=true&pay_transparency=true";
@@ -197,5 +197,82 @@ it.effect(
         "Annual Salary: OTE",
         "Annual Salary:",
       ]);
+    })
+);
+
+const stripeDetail = (id: number, fields: object, team = "Payments") =>
+  new Response(
+    `<script type="application/ld+json">${JSON.stringify({
+      "@type": "JobPosting",
+      identifier: { value: String(id) },
+      url: `https://stripe.com/careers/listing/engineer/${id}`,
+      baseSalary: {
+        currency: "USD",
+        value: { minValue: 100_000, maxValue: 140_000, unitText: "YEAR" },
+      },
+      ...fields,
+    })}</script><h3>Team</h3></dt><dd>${team}</dd>For sales roles, the range provided is OTE. Office-assigned Stripes spend at least 50% of the time in a given month in their local office.`
+  );
+
+it.effect(
+  "checks Stripe placeholders against the matching listing and separates remote pay from offices",
+  () =>
+    Effect.gen(function* stripe() {
+      const posts = ["N/A", "Remote", "LOCATION", "London", "SEA", "TOR"].map(
+        (location, index) => ({
+          ...job(index, location),
+          absolute_url: `https://stripe.com/jobs/search?gh_jid=${index}`,
+          internal_job_id: 100 + index,
+        })
+      );
+      const office = {
+        address: { addressLocality: "Toronto", addressCountry: "CA" },
+      };
+      const us = { name: "United States" };
+      const pages = [
+        stripeDetail(0, {
+          jobLocation: office,
+          jobLocationType: "TELECOMMUTE",
+          applicantLocationRequirements: us,
+        }),
+        stripeDetail(
+          1,
+          {
+            jobLocationType: "TELECOMMUTE",
+            applicantLocationRequirements: [us, { name: "Canada" }],
+          },
+          "Sales"
+        ),
+        new Response("<title>Stripe Careers | Open Roles</title>"),
+        refuse(503),
+        stripeDetail(8, { jobLocation: office }),
+      ];
+      const site = web(({ url }) =>
+        url === BOARD.replace("acme", "stripe")
+          ? Response.json({ jobs: posts })
+          : (pages[Number(new URL(url).searchParams.get("gh_jid"))] ??
+            refuse(404))
+      );
+      const ads = yield* greenhouse
+        .postings("stripe")
+        .pipe(Effect.provide([site.layer, memory().layer]));
+      expect(
+        ads.map(({ requisition, workplace, locations, pay }) => [
+          requisition,
+          workplace,
+          locations.map(({ name }) => name),
+          pay[0]?.min,
+        ])
+      ).toEqual([
+        ["100", "hybrid", ["Toronto, CA"], undefined],
+        ["100", "remote", ["United States"], 100_000],
+        ["101", "remote", ["United States"], 100_000],
+        ["101", "remote", ["Canada"], undefined],
+        ["103", null, ["London"], undefined],
+      ]);
+      expect(ads[1]?.pay[0]?.kind).toBe("yearly");
+      expect(ads[2]?.pay[0]?.kind).toBe("onTarget");
+      expect(ads[0]?.url).toBe("https://stripe.com/careers/listing/engineer/0");
+      expect(site.asked).toHaveLength(6);
     })
 );

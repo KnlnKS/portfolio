@@ -437,6 +437,12 @@ it("omits interest forms when hiring is paused but keeps regional exclusions", (
     "WE ARE NOT CURRENTLY HIRING ADDITIONAL NPs . IF YOU ARE INTERESTED IN JOINING, APPLY BELOW.",
     "We are not currently hiring for this position.",
     "Hiring for this role is currently paused.",
+    "This position is not for immediate vacancy but is intended to fill future openings.",
+    "This posting is not for a current vacancy.",
+    "This is not a live job opening.",
+    "While this is not an immediate opening, we welcome applications.",
+    "We’re not actively hiring for this role at the moment, but we welcome applications.",
+    "We are not currently hiring for this position, but we invite you to join our talent pool.",
     "We are not currently hiring in Alaska.",
   ];
   expect(
@@ -467,4 +473,54 @@ it("uses the required work site inside a broad remote region", () => {
   ).toBe("hybrid");
   expect(job?.seat).toStrictEqual([unaddressed("Scott AFB, IL")]);
   expect(job?.workplace).toBe("onsite");
+});
+
+it.each([
+  ["This is an on-site position in Grand Rapids, MI****", "Grand Rapids, MI"],
+  [
+    "This position is not remote, it is onsite located in Maplewood, NJ & Jersey City, NJ**",
+    "Maplewood, NJ & Jersey City, NJ",
+  ],
+  [
+    "This is an onsite position in Hazelwood, Missouri****",
+    "Hazelwood, Missouri",
+  ],
+])(
+  "places a region-wide posting at its required site in %s",
+  (description, city) => {
+    const [job] = prepare(
+      [posted({ description, locations: [unaddressed("East US Region")] })],
+      0
+    );
+    expect(job).toMatchObject({
+      workplace: "onsite",
+      seat: [unaddressed(city)],
+    });
+  }
+);
+
+it.each([
+  ["Engineer (Hybrid)", "This role is hybrid in Raleigh."],
+  ["Engineer Hybrid", "This is a Hybrid role based out of our office."],
+  [
+    "Engineer (Hybrid)",
+    "This role offers a hybrid work model (2 days a week in office).",
+  ],
+])("honours a hybrid title corroborated by %s %s", (title, description) => {
+  expect(
+    normalized({ title, description, workplace: "remote" })?.workplace
+  ).toBe("hybrid");
+});
+
+it("keeps a list of office options out of the required seat", () => {
+  const [job] = prepare(
+    [
+      posted({
+        description:
+          "This is an onsite position in our NYC or SF office, five days per week.",
+      }),
+    ],
+    0
+  );
+  expect(job?.seat).toEqual([]);
 });

@@ -9,11 +9,18 @@
     "first-round",
     "initialized",
     "nea",
-    "matrix"
+    "matrix",
+    "y-combinator"
   ],
   "board": {
     "ats": "greenhouse",
     "board": "goatgroup"
   },
-  "searched": "2026-12-11"
+  "searched": "2026-12-11",
+  "override": {
+    "aliases": [
+      "goatgroup.com"
+    ],
+    "why": "YC lists GOAT under its parent GOAT Group. Both recruit on the goatgroup Greenhouse board. https://www.ycombinator.com/companies/goat-group"
+  }
 }

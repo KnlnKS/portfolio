@@ -47,6 +47,10 @@ const SUBDIVIDED =
   /([^/;|•]+?)\s*\/\s*(\p{Lu}{2,4})\s*\/\s*([^/;|•]*[^/;|•\s])/gu;
 const CODE_BEFORE_DOT = /(?<=(?<!\p{L})\p{Lu}{2,3})\.(?=\p{Lu})/gu;
 const STATE_FIRST = /^(\p{Lu}{2})(?:\s*[-–]\s*|,\s*)(\p{L}[^,;|/&]*)$/u;
+const SHARED_STATE =
+  /^([\p{L} .'-]+) (?:& ([\p{L} .'-]+)|\(([^()]+)\)), ([A-Z]{2})\b/u;
+const BUSINESS =
+  /^\d+-[A-Z]-[^:]+ (?:consulting|services|management|operations):\s*|^.*?\boral (?:and facial )?surgery(?: of [^-]*)?(?:\s+-\s*|$)/iu;
 const NORTH_AMERICA = /\b(?:north america|n?amer)\b/iu;
 const REMOTE_RUN_ON = /\bREMOTE(?=\p{Lu}{2,3}\b)/gu;
 const SAYS_NO_PLACE = /\bEST\b|\b[Ee]xc(?:ept|luding)\b[^)]*/gu;
@@ -567,9 +571,36 @@ const currencyOf = ({ currencies }: Gazetteer, area: Area) => {
 const isState = ({ codes }: Gazetteer, code: string) =>
   codes.get(code)?.some(({ area }) => area.kind === "state") ?? false;
 
+const inState = (index: Gazetteer, name: string, code: string) =>
+  index.names
+    .get(searchable(name))
+    ?.some(
+      ({ area }) => area.parent?.kind === "state" && area.parent.suffix === code
+    );
+
 const separated = (index: Gazetteer, name: string) =>
   name
     .trim()
+    .replace(BUSINESS, "")
+    .replace(
+      SHARED_STATE,
+      (
+        whole,
+        first: string,
+        next: string | undefined,
+        site: string | undefined,
+        code: string
+      ) => {
+        if (!inState(index, first, code)) {
+          return whole;
+        }
+        const second = next ?? site;
+        if (second && inState(index, second, code)) {
+          return `${first}, ${code} & ${second}, ${code}`;
+        }
+        return next ? whole : `${first}, ${code}`;
+      }
+    )
     .replaceAll(SAYS_NO_PLACE, "")
     .replaceAll(REMOTE_RUN_ON, "REMOTE ")
     .replace(STATE_FIRST, (whole, code: string, town: string) =>

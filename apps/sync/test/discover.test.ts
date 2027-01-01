@@ -109,6 +109,27 @@ const southParkListing =
 
 describe("discover", () => {
   it.effect(
+    "keeps investors listing a verified alias on the company that owns the board",
+    () =>
+      Effect.gen(function* aliases() {
+        const { kept } = yield* discovered(
+          new Map([
+            [
+              "acme.com",
+              {
+                ...ACME,
+                override: { aliases: ["acmegroup.com"], why: "Checked" },
+              },
+            ],
+          ]),
+          southParkListing([{ domain: "acmegroup.com", name: "Acme Group" }])
+        );
+        expect([...kept.keys()]).toStrictEqual(["acme.com"]);
+        expect(kept.get("acme.com")?.investors).toContain("south-park-commons");
+      })
+  );
+
+  it.effect(
     "keeps every company recorded for a firm whose portfolio cannot be read",
     () =>
       Effect.gen(function* down() {

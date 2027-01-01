@@ -44,6 +44,7 @@ export const Ats = Schema.Literals([
   "ukg",
   "zoho",
   "careers",
+  "consider",
   "listings",
   "yc",
 ]);

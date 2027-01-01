@@ -4,7 +4,8 @@
   "description": "Albedo is the highest resolution satellite imagery commercially available, offering aerial quality imaging from space.",
   "describedBy": "initialized",
   "investors": [
-    "initialized"
+    "initialized",
+    "y-combinator"
   ],
   "board": {
     "ats": "greenhouse",
@@ -13,6 +14,9 @@
   "searched": "2026-12-13",
   "override": {
     "fallback": "private",
-    "why": "albedo.space forwards to albedo.com, which markets its VLEO satellite systems after it moved from imagery to satellite buses in October 2025; no sale or shutdown is reported."
+    "aliases": [
+      "albedo.com"
+    ],
+    "why": "Albedo moved to albedo.com. Initialized and YC list the same satellite company and Greenhouse board. https://www.ycombinator.com/companies/albedo"
   }
 }

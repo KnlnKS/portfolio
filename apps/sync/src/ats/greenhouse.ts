@@ -7,6 +7,7 @@ import type { SourceError } from "../http.ts";
 import { BOARD_SLUG, hiringAt, linked, unaddressed } from "./connector.ts";
 import type { AtsConnector, Pay } from "./connector.ts";
 import { annual, earningsLabel } from "./stated-pay.ts";
+import { stripeListings } from "./stripe.ts";
 
 const API = "https://boards-api.greenhouse.io/v1/boards";
 const PAGE_WITHHELD = 403;
@@ -163,6 +164,9 @@ export const greenhouse: AtsConnector = {
           url: job.absolute_url,
           workplace: workplaceOf(job),
         }))
+      ),
+      Effect.flatMap((posts) =>
+        board === "stripe" ? stripeListings(posts) : Effect.succeed(posts)
       )
     ),
 };

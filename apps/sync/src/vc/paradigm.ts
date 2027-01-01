@@ -5,6 +5,10 @@ import { investor, withBoard } from "./connector.ts";
 import type { PortfolioCompany, VcConnector } from "./connector.ts";
 import { consider } from "./consider.ts";
 
+export const paradigmBoard = {
+  origin: "https://jobs.paradigm.xyz",
+  board: "paradigm-xyz",
+};
 const SITE = "https://www.paradigm.xyz";
 const ENTRY = /^- \[(.+)\]\((.+?)\)(?: — (.+))?$/gmu;
 const TOKEN = /\s*\([A-Z]+\)$/u;
@@ -28,6 +32,6 @@ export const paradigm: VcConnector = {
   investor: investor("Paradigm", SITE),
   portfolio: withBoard(
     fetchText(`${SITE}/investments.md`).pipe(Effect.map(paradigmCompanies)),
-    consider("https://jobs.paradigm.xyz", "paradigm-xyz")
+    consider(paradigmBoard.origin, paradigmBoard.board)
   ),
 };

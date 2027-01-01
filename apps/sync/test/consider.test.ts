@@ -2,8 +2,9 @@ import { describe, expect, it } from "@effect/vitest";
 import { Effect, Fiber } from "effect";
 import { TestClock } from "effect/testing";
 
+import { connectors } from "../src/ats/registry.ts";
 import { ConsiderBoards, consider, considerHints } from "../src/vc/consider.ts";
-import { CONSIDER, refuse, signedIn, slow, web } from "./support.ts";
+import { CONSIDER, memory, refuse, signedIn, slow, web } from "./support.ts";
 
 const listedAt = (company: string) => ({
   board: "firm",
@@ -136,3 +137,49 @@ describe("considerHints", () => {
     })
   );
 });
+
+it.effect(
+  "publishes only accepting listings with a matching employer application and separates remote countries",
+  () =>
+    Effect.gen(function* accepting() {
+      const role = {
+        companyDomain: "revolut.com",
+        companyId: "Revolut",
+        jobId: "123",
+        applicationWindow: { status: "accepting" },
+        applyUrl: "https://www.revolut.com/en-US/careers/position/123/",
+        locations: ["Krakow, Poland", "Romania - Remote, Romania"],
+        departments: ["Engineering"],
+        remote: true,
+        hybrid: false,
+        title: "Software Engineer (Python)",
+        timeStamp: "2026-12-22T12:00:00Z",
+      };
+      const site = web(({ url }) =>
+        url.endsWith("/companies")
+          ? new Response('{"csrfToken":"token"}')
+          : Response.json({
+              jobs: [
+                role,
+                { ...role, applicationWindow: { status: "closed" } },
+                { ...role, companyDomain: "another.com" },
+                { ...role, applyUrl: "https://another.com/123" },
+                { ...role, applyUrl: "https://www.revolut.com/careers/" },
+              ],
+            })
+      );
+      const jobs = yield* connectors.consider
+        .postings("revolut.com")
+        .pipe(Effect.provide([site.layer, memory().layer]));
+      expect(
+        jobs.map(({ workplace, locations, requisition }) => [
+          workplace,
+          locations.map(({ name }) => name),
+          requisition,
+        ])
+      ).toEqual([
+        ["onsite", ["Krakow, Poland"], "123"],
+        ["remote", ["Romania"], "123"],
+      ]);
+    })
+);

@@ -129,14 +129,19 @@ const isBasePay = ({ kind, label = "" }: Pay) =>
   (BASE.test(label) || !EXTRA.test(label));
 
 const isOnTarget = ({ kind, label = "" }: Pay) =>
-  kind === "yearly" && ON_TARGET.test(label) && !/\bbase\b/iu.test(label);
+  kind === "yearly" &&
+  ON_TARGET.test(label) &&
+  (!/\bbase\b/iu.test(label) ||
+    /\bbase(?: pay| salary)?\s*(?:\+|plus|and) (?:commissions?|variable|bonus)\b/iu.test(
+      label
+    ));
 
 const payKind = (pay: Pay): Pay => {
   if (isOnTarget(pay)) {
     return { ...pay, kind: "onTarget" };
   }
   return pay.kind === "yearly" &&
-    /\btotal (?:earnings\b|cash compensation\b|comp(?:ensation)?(?:\s*:$|\b.*\bbase (?:plus|and|\+) bonus\b))/iu.test(
+    /\btotal (?:earnings\b|cash compensation\b|comp(?:ensation)?(?:\s*:$| (?:of|for this (?:role|position) is)\s*$|\b.*\bbase (?:plus|and|\+) bonus\b))/iu.test(
       pay.label ?? ""
     )
     ? { ...pay, kind: "total" }
@@ -238,8 +243,14 @@ const statedOrDescribed = (stated: readonly Pay[], description: string) => {
         return { ...one, min: yearly.min, max: yearly.max };
       }
     }
-    return !isOnTarget(one) &&
-      described.some((other) => isOnTarget(other) && matches(other))
+    const target =
+      /^total compensation pay range$/iu.test(one.label ?? "") &&
+      /\brange below reflects (?:the )?(?:total )?on[- ]target earnings\b/iu.test(
+        description
+      );
+    return target ||
+      (!isOnTarget(one) &&
+        described.some((other) => isOnTarget(other) && matches(other)))
       ? { ...one, label: `${one.label ?? ""} OTE` }
       : one;
   });

@@ -333,3 +333,20 @@ it("resolves conflicts between location tags and explicit attendance", () => {
   ).toBe("remote");
   expect(settledWorkplace("remote", schedule)).toBe("remote");
 });
+
+it("uses the role’s explicit arrangement over office perks and location labels", () => {
+  expect(
+    settledWorkplace("remote", "This is a fully on-site, in office role.")
+  ).toBe("onsite");
+  expect(
+    settledWorkplace(
+      null,
+      "Work Model: Remote Field Role\nThree days a week in our offices."
+    )
+  ).toBe("remote");
+  expect(settledWorkplace(null, "Work Model: Hybrid Field Role")).toBe(
+    "hybrid"
+  );
+  expect(namedWorkplace("Analista | Híbrido/SP", "São Paulo")).toBe("hybrid");
+  expect(namedWorkplace("Analista", "Remoto")).toBe("remote");
+});

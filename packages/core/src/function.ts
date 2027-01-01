@@ -78,11 +78,11 @@ const TOPICS: Rules = [
   ],
   [
     "people",
-    /\b(?:recruit\w*|talent (?:acqui\w*|advisor|attraction|brand|communit\w*|coordinator|development|experience|management|network|operations|partner|programs?|sourc\w*|specialist|strateg\w*)|(?:head|director|vp|vice president|manager|lead),? (?:of )?talent|sourcer|people (?:&|and|analytics?|analyst|business|experience|onboarding|operations|ops|partner|programs?|systems|team)|(?:chief|director|head|vice president|vp),? (?:of )?people|human resources|hr|hrbp|hris|benefits (?:&|and) payroll manager|total rewards|(?:employee|new[- ]hire) onboarding)\b/u,
+    /\b(?:recruit\w*|talent (?:acqui\w*|advisor|attraction|brand|communit\w*|coordinator|development|experience|management|network|operations|partner|programs?|sourc\w*|specialist|strateg\w*)|(?:head|director|vp|vice president|manager|lead),? (?:of )?talent|sourcer|people (?:&|and|analytics?|analyst|business|experience|onboarding|operations|ops|partner|programs?|systems|team)|(?:chief|director|head|vice president|vp),? (?:of )?people|human resources|hr|hrbp|hris|benefits (?:&|and) payroll manager|total rewards|intern(?:ship)? program manager|l&d (?:program|& onboarding)|(?:employee|new[- ]hire|early careers?) onboarding)\b/u,
   ],
   [
     "finance",
-    /\b(?:financ\w*\b(?! services)|account(?:ant|ing)|controller|tax|treasury|payroll|fp&a|audit\w*|investor relations|accounts (?:payable|receivable)|actuar\w*|bookkeep\w*|underwrit\w*)\b/u,
+    /\b(?:financ\w*\b(?! services)|account(?:ant|ing)|controller|tax|treasury|payroll|fp&a|audit\w*|investor relations|revenue recognition|accounts (?:payable|receivable)|actuar\w*|bookkeep\w*|underwrit\w*)\b/u,
   ],
   [
     "it",
@@ -193,6 +193,15 @@ const LAST_RESORTS: Rules = [
 
 const WITHOUT_A_DEPARTMENT: Rules = [
   [
+    "research",
+    /\b(?:(?:sensory|olfactory|descriptive) (?:evaluator )?panelist|scent tester)\b/u,
+  ],
+  ["engineering", /\binteractive coding\b/u],
+  ["clinical", /\bexpert: healthcare\b/u],
+  ["operations", /\borganized play\b/u],
+  ["design", /技术美术/u],
+  ["sales", /销售运营/u],
+  [
     "sales",
     /\b(?:(?:therapeutic|rare disease|oncology|prevention|field activation) specialist|(?:loan|mortgage) (?:officer|originator|broker)s?|(?:solutions?|value|domain) consult(?:ing|ants?)|solutions architects)\b/u,
   ],
@@ -219,7 +228,7 @@ const WITHOUT_A_DEPARTMENT: Rules = [
   ],
   [
     "legal",
-    /\b(?:contracts|contract (?:manager|specialist|administrator|analyst|negotiator)|court reporter|juriste?|patents?|fincrime|money laundering|government relations|licensing|corporate governance|mlros?|prudential regulation)\b|컴플라이언스|변호사/u,
+    /\b(?:contracts|contract (?:management|(?:performance )?manager|specialist|administrator|analyst|negotiator)|court reporter|juriste?|patents?|fincrime|money laundering|government relations|licensing|corporate governance|mlros?|prudential regulation)\b|컴플라이언스|변호사/u,
   ],
   [
     "people",
@@ -297,7 +306,7 @@ const WITHOUT_A_DEPARTMENT: Rules = [
   ],
   [
     "legal",
-    /\b(?:subcontracts?|contracts?|(?:external|governmental|regulatory) affairs|congressional|ballot initiatives|immigration)\b|法務|政策|ガバナンス/u,
+    /\b(?:subcontracts?|(?:external|governmental|regulatory) affairs|congressional|ballot initiatives|immigration)\b|法務|政策|ガバナンス/u,
   ],
   [
     "research",
@@ -317,7 +326,7 @@ const WITHOUT_A_DEPARTMENT: Rules = [
   ],
   [
     "sales",
-    /\b(?:telesales|televendas|cuentas|contas|bd|sellers?|deal (?:lead|manager)|strategic relationships?|relationship management|solutions? advis\w*|market expansion|(?:enterprise|critical|field) accounts|outbound|setter|admissions|enrollment|outreach|account (?:expansion|manger|rep)|industry advisor|franchising)\b|プリセールス|ソリューションコンサルタント/u,
+    /\b(?:telesales|televendas|cuentas|contas|bd|sellers?|deal (?:lead|manager)|strategic relationships?|relationship management|solutions? advis\w*|market (?:associate|expansion)|(?:enterprise|critical|field) accounts|outbound|setter|admissions|enrollment|outreach|account (?:expansion|manger|rep)|industry advisor|franchising)\b|プリセールス|ソリューションコンサルタント/u,
   ],
   [
     "marketing",

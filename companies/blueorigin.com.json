@@ -14,6 +14,9 @@
   "searched": "2026-12-10",
   "override": {
     "name": "Blue Origin",
-    "why": "An investor lists it in capitals; its own job postings write \"Blue Origin\"."
+    "backedBy": [
+      "coatue"
+    ],
+    "why": "The company writes its name as Blue Origin and names Coatue as a Series A co-lead. https://www.blueorigin.com/news/blue-origin-raises-more-than-10-billion-in-series-a"
   }
 }

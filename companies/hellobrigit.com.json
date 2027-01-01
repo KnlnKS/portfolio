@@ -10,5 +10,9 @@
     "ats": "ashby",
     "board": "brigit"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "status": "acquired",
+    "why": "Upbound closed its acquisition of Brigit on January 31, 2025. https://www.sec.gov/Archives/edgar/data/933036/000110465925009700/tm254758d1_8k.htm"
+  }
 }

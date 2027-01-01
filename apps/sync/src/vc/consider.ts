@@ -89,16 +89,23 @@ const search = Effect.fn("consider.search")(function* search<A>(
   );
 });
 
+export const considerJobs = <A>(
+  listing: ConsiderListing,
+  schema: Schema.Codec<A, unknown>,
+  size: number
+) =>
+  search(listing, "jobs", schema, {
+    query: { companies: [listing.company] },
+    size,
+  });
+
 export const considerHints = Effect.fn("considerHints")(function* hints(
   listings: readonly ConsiderListing[]
 ) {
   const found = yield* Effect.forEach(
     listings,
     (listing) =>
-      search(listing, "jobs", Jobs, {
-        query: { companies: [listing.company] },
-        size: HINTS,
-      }).pipe(
+      considerJobs(listing, Jobs, HINTS).pipe(
         Effect.map(({ jobs }) =>
           jobs.flatMap(({ applyUrl }) => applyUrl ?? [])
         ),

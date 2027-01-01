@@ -12,5 +12,12 @@
     "first-round",
     "tiger-global"
   ],
-  "searched": "2026-12-19"
+  "searched": "2026-12-19",
+  "override": {
+    "board": {
+      "ats": "oracle",
+      "board": "fa-evdi-saasfaprod1.fa.ocs.oraclecloud.com/WarbyParkerCareers"
+    },
+    "why": "Warby Parker accepts applications through its named Oracle site. https://fa-evdi-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WarbyParkerCareers"
+  }
 }

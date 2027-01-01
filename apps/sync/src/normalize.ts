@@ -34,6 +34,12 @@ const JOB_LOCATION =
 const ONSITE_AT =
   /\bwork location:\s*on[- ]?site at ([\p{L} .'-]{2,48}, [A-Z]{2})\b/iu;
 
+const CITY_STATE = String.raw`\p{Lu}[\p{L} .'-]{1,47}, \p{Lu}\p{L}+(?: \p{Lu}\p{L}+)?`;
+const MANDATORY_SITE = new RegExp(
+  String.raw`\b[Tt]his (?:is an? on[- ]?site (?:position|role|job) in|(?:position|role|job) is not remote, it is (?:on[- ]?site )?located in) (${CITY_STATE}(?: & ${CITY_STATE})?)(?=[*.\n]|$)`,
+  "u"
+);
+
 const REQUIRED_OFFICE =
   /\b(?:position|role|job) requires (?:5|five) days on[- ]?site in (?:our |the )?([\p{L} .'-]{2,48}, [A-Z]{2}) (?:headquarters|office)\b/iu;
 
@@ -124,12 +130,14 @@ const postedBy = (at: Posting["postedAt"], now: number) =>
 const HYBRID_OR_REMOTE =
   /^(\p{Lu}[\p{L} .'-]{1,45}) \([Hh]ybrid\) or (\p{Lu}[\p{L} .'-]{1,45}) \([Rr]emote\)(?= [·|–—-]|$)/mu;
 
-const HIRING_PAUSED =
-  /\bhiring for this (?:position|role|job) is (?:currently )?(?:paused|on hold)\b|\bwe(?: are|['’]re) (?:not currently|currently not) hiring(?:(?: for this (?:position|role|job))?\s*(?:[.!]|$)|,? but we(?: are|['’]re) (?:keeping|leaving) this (?:page|posting)| additional [\w -]{2,40}\s*\.\s*if you are interested in joining)/iu;
+const NO_OPENING =
+  /\bthis (?:posting |position |role |job )?is not (?:for (?:an? )?(?:immediate|current) vacancy|an? (?:live job|immediate) opening)\b|\bhiring for this (?:position|role|job) is (?:currently )?(?:paused|on hold)\b/iu;
+const NOT_HIRING =
+  /\bwe(?: are|['’]re) (?:not (?:currently|actively)|currently not) hiring(?: for this (?:position|role|job)(?: today| at the moment)?(?=\s*[,!.]|$)|\s*(?:[.!]|$)|,? but we(?: are|['’]re) (?:keeping|leaving) this (?:page|posting)| additional [\w -]{2,40}\s*\.\s*if you are interested in joining)/iu;
 
 const readPosting = (posting: Posting) => {
   const description = plainText(posting.description);
-  if (HIRING_PAUSED.test(description)) {
+  if (NO_OPENING.test(description) || NOT_HIRING.test(description)) {
     return [];
   }
   const title = oneLine(decodeHTML(posting.title)).replaceAll(COPIED, "");
@@ -158,13 +166,16 @@ export const prepare = (
     classifyLevels(read),
     ({ description, posting, title }, level) => {
       const required = REQUIRED_OFFICE.exec(description)?.[1];
-      const office = required ?? ONSITE_AT.exec(description)?.[1];
       const stated =
         posting.workplace ??
         namedWorkplace(
           title,
           posting.locations.map(({ name }) => name).join(" ")
         );
+      const office =
+        required ??
+        ONSITE_AT.exec(description)?.[1] ??
+        MANDATORY_SITE.exec(description)?.[1];
       const department = oneLine(posting.department);
       return {
         department,
@@ -186,7 +197,8 @@ export const prepare = (
           ? "onsite"
           : settledWorkplace(
               office && stated !== "hybrid" ? "onsite" : stated,
-              description
+              description,
+              title
             ),
       };
     }
