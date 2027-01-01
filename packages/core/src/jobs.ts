@@ -597,7 +597,7 @@ export const searchJobs = (
   query: JobQuery,
   hour: number
 ): JobGroups => {
-  const words = wordsIn(index, query);
+  const words = query.q ? wordsIn(index, query) : [];
   const facets = facetsOf(index, query, hour);
   const { hiring, found, compare, rows, only, without } = matched(
     index,
