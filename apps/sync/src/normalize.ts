@@ -63,13 +63,28 @@ const alternativeLocations = (description: string, place: string | null) => {
     : bare(describedCountry(description) ?? place);
 };
 
+const TITLE_CITY = /(?:, | [–—-] )(\p{Lu}[\p{L} .']{1,44})\)?$/u;
+const WORKPLACE_CITY =
+  /\((?:[Hh]ybrid|[Oo]n[- ]?site|[Rr]emote), (\p{Lu}[\p{L} .'-]{1,44})\)$/u;
+const ROLE_CITY =
+  /\b(?:[Bb]ased in |[Aa]s our [^.,\n]{1,80} in )(\p{Lu}[\p{L}'-]*(?: \p{Lu}[\p{L}'-]*){0,3})(?=[.,\s]|$)/gu;
+const confirmedCity = (title: string, description: string) => {
+  const city = TITLE_CITY.exec(title)?.[1];
+  return city &&
+    description.includes(city) &&
+    [...description.matchAll(ROLE_CITY)].some((match) => match[1] === city)
+    ? city
+    : undefined;
+};
+
 const seatIn = (title: string, description: string) => {
   const [, relocated, based] = SEAT.exec(title) ?? [];
   return bare(
     relocated ??
       based ??
       REPORTING_LOCATION.exec(description)?.[1] ??
-      JOB_LOCATION.exec(description)?.[1]
+      JOB_LOCATION.exec(description)?.[1] ??
+      confirmedCity(title, description)
   );
 };
 
@@ -127,6 +142,8 @@ const postedBy = (at: Posting["postedAt"], now: number) =>
         onSome: (made) => Math.min(now, DateTime.toEpochMillis(made)),
       });
 
+const TWO_OFFICES =
+  /\b[Bb]ased in (\p{Lu}[\p{L} .'-]{1,45}) \(or (\p{Lu}[\p{L} .'-]{1,45})\)/u;
 const HYBRID_OR_REMOTE =
   /^(\p{Lu}[\p{L} .'-]{1,45}) \([Hh]ybrid\) or (\p{Lu}[\p{L} .'-]{1,45}) \([Rr]emote\)(?= [·|–—-]|$)/mu;
 
@@ -141,14 +158,25 @@ const readPosting = (posting: Posting) => {
     return [];
   }
   const title = oneLine(decodeHTML(posting.title)).replaceAll(COPIED, "");
+  const option = (city: string, workplace = posting.workplace) => ({
+    description,
+    posting: { ...posting, locations: bare(city), workplace },
+    title,
+  });
+  if (title.includes(" or ")) {
+    const [, first, second] = TWO_OFFICES.exec(description) ?? [];
+    if (
+      first &&
+      second &&
+      first !== second &&
+      title.includes(`${first} or ${second}`)
+    ) {
+      return [option(first), option(second)];
+    }
+  }
   if (description.includes(") or ")) {
     const [, office, remote] = HYBRID_OR_REMOTE.exec(description) ?? [];
     if (office && remote && office !== remote) {
-      const option = (city: string, workplace: Workplace) => ({
-        description,
-        posting: { ...posting, locations: bare(city), workplace },
-        title,
-      });
       return [option(office, "hybrid"), option(remote, "remote")];
     }
   }
@@ -203,7 +231,10 @@ export const prepare = (
           url: posting.url,
         },
         locations: posting.locations,
-        otherwiseIn: alternativeLocations(description, place),
+        otherwiseIn: alternativeLocations(
+          description,
+          WORKPLACE_CITY.exec(title)?.[1] ?? place
+        ),
         pay: postingPay(posting, title, description),
         seat: office ? bare(office) : seatIn(title, description),
         workplace: required
