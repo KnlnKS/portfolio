@@ -1,4 +1,4 @@
-import { Effect, Layer, Schema } from "effect";
+import { Effect, Layer, Scheduler, Schema } from "effect";
 import { FetchHttpClient } from "effect/http";
 import { Router } from "effect/ui";
 import { BrowserRouter, HtmlHydrate } from "effect/ui/html";
@@ -38,6 +38,11 @@ export const hydrate = (
             Router.props(AppRoute),
             root,
             state
+          ).pipe(
+            Effect.provideService(
+              Scheduler.Scheduler,
+              new Scheduler.MixedScheduler("sync")
+            )
           );
           yield* app.adopted;
           while (app.model()?.live !== true) {
