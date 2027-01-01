@@ -137,7 +137,7 @@ input {
   width: 1em;
   height: 1em;
   background-color: currentColor;
-  mask: center / contain no-repeat;
+  mask: var(--mask) center / contain no-repeat;
 }
 
 .external .icon {

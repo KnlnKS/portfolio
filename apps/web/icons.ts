@@ -33,13 +33,14 @@ const mask = (node: IconNode, fill = "none") => {
   const body = node
     .map(([tag, props]) => {
       const attributes = Object.entries(props)
-        .map(([key, value]) => `${key}="${value}"`)
+        .map(([key, value]) => `${key}='${value}'`)
         .join(" ");
       return `<${tag} ${attributes}/>`;
     })
     .join("");
-  const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="${fill}" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">${body}</svg>`;
-  return `mask-image: url("data:image/svg+xml,${encodeURIComponent(svg)}")`;
+  const svg = `<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='${fill}' stroke='black' stroke-linecap='round' stroke-linejoin='round' stroke-width='2'>${body}</svg>`;
+  const encoded = svg.replaceAll("<", "%3C").replaceAll(">", "%3E");
+  return `--mask: url("data:image/svg+xml,${encoded}")`;
 };
 
 export const iconStyles = [
