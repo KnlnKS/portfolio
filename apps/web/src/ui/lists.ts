@@ -4,7 +4,7 @@ import { Html } from "effect/ui/html";
 
 import type { JobTarget } from "../events.ts";
 import type { Prefs } from "../prefs.ts";
-import { AppRoute } from "../routes.ts";
+import { AppRoute, postingPath } from "../routes.ts";
 import {
   ExternalLink,
   IconToggle,
@@ -64,6 +64,7 @@ export const JobRows = <M>(
     live,
     mode,
     onHide,
+    onIdentify,
     onOpen,
     onSave,
     opened,
@@ -74,6 +75,7 @@ export const JobRows = <M>(
     readonly live: boolean;
     readonly mode: "jobs" | "company" | "hidden";
     readonly onHide: (target: JobTarget) => M;
+    readonly onIdentify?: (action: { key: string; list: keyof Prefs }) => M;
     readonly onOpen: (key: string) => M;
     readonly onSave: (target: JobTarget) => M;
     readonly opened: readonly string[];
@@ -90,6 +92,10 @@ export const JobRows = <M>(
       const [row] = postings;
       const { key, title, requisition } = row;
       const target = requisition === null ? null : { key, requisition };
+      const action = (list: keyof Prefs) =>
+        target
+          ? (list === "saved" ? onSave : onHide)(target)
+          : onIdentify?.({ key, list });
       const hidden =
         target !== null && prefs.hidden.includes(target.requisition);
       if (hidden && mode === "jobs") {
@@ -105,9 +111,9 @@ export const JobRows = <M>(
       const saved = target !== null && prefs.saved.includes(target.requisition);
       return [
         h.div.class("name").children(
-          ExternalLink(h, row.url, title, "title")
-            .attr("tabindex", row.url ? undefined : "-1")
-            .ref(JobTitle.at(key)),
+          ExternalLink(h, row.url ?? postingPath(key), title, "title").ref(
+            JobTitle.at(key)
+          ),
           postings.length > 1
             ? TextButton(
                 h,
@@ -119,19 +125,18 @@ export const JobRows = <M>(
                 .class("tips", hidden && "hidden-job")
                 .attr("style", `--buttons: ${mode === "company" ? 1 : 2}`)
                 .children(
-                  live &&
-                    target !== null && [
-                      !hidden &&
-                        SaveButton(h, saved, onSave(target)).key("save"),
-                      (hidden || (!saved && mode !== "company")) &&
-                        IconToggle(
-                          h,
-                          hidden ? "Unhide" : "Hide",
-                          "hide",
-                          hidden,
-                          onHide(target)
-                        ).key("hide"),
-                    ]
+                  live && [
+                    !hidden &&
+                      SaveButton(h, saved, action("saved")).key("save"),
+                    (hidden || (!saved && mode !== "company")) &&
+                      IconToggle(
+                        h,
+                        hidden ? "Unhide" : "Hide",
+                        "hide",
+                        hidden,
+                        action("hidden")
+                      ).key("hide"),
+                  ]
                 )
         ),
         h.span

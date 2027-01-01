@@ -9,7 +9,6 @@ import {
   SORTS,
   STATUSES,
   WORKPLACES,
-  linked,
 } from "@portfolio/core/domain";
 import type { JobGroups } from "@portfolio/core/domain";
 import { ALL_JOBS, PREF_LISTS } from "@portfolio/core/jobs";
@@ -17,16 +16,15 @@ import type { Overview } from "@portfolio/core/jobs";
 import { JOB_INDEX } from "@portfolio/core/snapshot";
 import { Layer, Schema, Struct } from "effect";
 import { AsyncResult } from "effect/reactivity";
-import { Component, Head, UiSchema } from "effect/ui";
+import { Command, Component, Head, UiSchema } from "effect/ui";
 import { Html } from "effect/ui/html";
 
 import { answerable } from "../../catalog.ts";
-import { GetCompany, GetLinks, nameOf } from "../../company.ts";
+import { GetCompany, nameOf } from "../../company.ts";
 import { JobTarget, PageEvent } from "../../events.ts";
 import { GetOverview, listedIn } from "../../overview.ts";
 import { Prefs } from "../../prefs.ts";
 import {
-  AppRoute,
   JOB_FILTERS,
   JobsRoute,
   backedBy,
@@ -54,7 +52,7 @@ import {
   pickedIn,
 } from "../../ui/menu.ts";
 import { FilterBand, Results } from "../../ui/page.ts";
-import { SearchJobs, toJobQuery } from "./query.ts";
+import { IdentifyJob, SearchJobs, toJobQuery } from "./query.ts";
 
 const PAY = [
   { name: "Any salary", slug: "" },
@@ -132,14 +130,6 @@ const SORT_NAMES = {
 const tally = (found: JobGroups) =>
   `${counted(found.jobs, "job")} at ${companyCount(found.companies)}`;
 
-const unlinked = <E>(jobs: AsyncResult.AsyncResult<JobGroups, E>) => {
-  const groups = AsyncResult.isSuccess(jobs) ? jobs.value.groups : [];
-  const slugs = groups.flatMap(({ company, rows }) =>
-    rows.some(([row]) => row.url === null) ? [company.slug] : []
-  );
-  return slugs.length ? { slugs } : undefined;
-};
-
 const Held = Schema.Struct({
   keys: Schema.Array(Schema.String),
   visit: Schema.Int,
@@ -158,6 +148,8 @@ const JobsMessage = UiSchema.TaggedEnum({
   ClickedMore: { rows: Schema.Int, slug: Schema.String },
   OpenedPostings: { key: Schema.String },
   ClickedPage: { page: Schema.Int },
+  Identify: { key: Schema.String, list: Schema.Literals(PREF_LISTS) },
+  Unavailable: { visit: Schema.Int },
   ClickedSave: JobTarget.fields,
   Reached: { company: CompanyRef },
   ToggledHidden: JobTarget.fields,
@@ -175,6 +167,7 @@ const JobsPageNoDeps = Html.component({
     opened: Schema.Array(Schema.String),
     shown: Schema.Record(Schema.String, Schema.Int),
     held: Held,
+    failed: Schema.NullOr(Schema.Int),
   }),
   name: "JobsPage",
   props: Schema.Struct({
@@ -211,10 +204,6 @@ const JobsPageNoDeps = Html.component({
         ),
       query: SearchJobs,
     },
-    links: {
-      args: ({ queries: { jobs } }) => unlinked(jobs),
-      query: GetLinks,
-    },
     overview: { args: () => ({}), query: GetOverview },
   },
 }).make({
@@ -230,6 +219,7 @@ const JobsPageNoDeps = Html.component({
   init: ($) => ({
     opened: [],
     shown: {},
+    failed: null,
     held: { keys: [], visit: $.props.visit },
   }),
   update: {
@@ -242,6 +232,23 @@ const JobsPageNoDeps = Html.component({
         focus(JobTitle.at(key))
       ),
     ClickedPage: ($, { page }) => $.run(goToPage($.props.route, page)),
+    Identify: ($, { key, list: preference }) => {
+      const { visit } = $.props;
+      const apply =
+        preference === "saved"
+          ? JobsMessage.ClickedSave
+          : JobsMessage.ToggledHidden;
+      return $.evolve({ failed: null }).run(
+        IdentifyJob.make({ key }).pipe(
+          Command.map((requisition) =>
+            requisition === null
+              ? JobsMessage.Unavailable({ visit })
+              : apply({ key, requisition })
+          )
+        )
+      );
+    },
+    Unavailable: ($, { visit }) => $.evolve({ failed: visit }),
     ClickedSave: ($, { key, requisition }) =>
       ($.props.route.search.only === "saved"
         ? $.evolve({ held: holding($.model.held, $.props.visit, key) })
@@ -262,7 +269,7 @@ const JobsPageNoDeps = Html.component({
           );
     },
   },
-  view: (h, { opened }) => {
+  view: (h, { opened, failed }) => {
     const { hour, live, prefs, reached, route } = h.props;
     const { search } = route;
     const { about, jobs } = h.queries;
@@ -275,16 +282,6 @@ const JobsPageNoDeps = Html.component({
     );
     const counts = AsyncResult.isSuccess(jobs) ? jobs.value.counts : undefined;
     const choices = choicesOf(h.queries.overview, counts);
-    const links = AsyncResult.getOrElse(h.queries.links, () => null);
-    const linkOf = (slug: string) => (key: string) => {
-      const postings = links?.[slug];
-      return postings === undefined
-        ? null
-        : (postings?.[key] ?? {
-            url: AppRoute.Company.href({ params: { slug } }),
-            requisition: null,
-          });
-    };
     const menu = menusFor(h, search, set, live);
     const { fallback, orders } = sorting(SORTS, search);
     const only = (pick: keyof Prefs) => {
@@ -360,6 +357,10 @@ const JobsPageNoDeps = Html.component({
         },
         index: JOB_INDEX,
         list: (found) => [
+          failed === h.props.visit &&
+            h.p
+              .attr("role", "alert")
+              .children("Could not update this job. Reload and try again."),
           h.div.class("groups").children(
             found.groups.map(({ company, rows, total }) => {
               const more = Math.min(PAGE_SIZE, total - rows.length);
@@ -385,7 +386,8 @@ const JobsPageNoDeps = Html.component({
                     onOpen: (key) => JobsMessage.OpenedPostings({ key }),
                     onSave: JobsMessage.ClickedSave,
                     opened,
-                    rows: linked(rows, linkOf(company.slug)),
+                    onIdentify: JobsMessage.Identify,
+                    rows,
                     prefs,
                   }),
                   more > 0 &&
@@ -435,7 +437,7 @@ export const JobsPage = JobsPageNoDeps.pipe(
   Component.provide(
     Layer.mergeAll(
       GetCompany.layer,
-      GetLinks.layer,
+      IdentifyJob.layer,
       GetOverview.layer,
       SearchJobs.layer
     )

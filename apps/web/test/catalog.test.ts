@@ -104,6 +104,32 @@ describe("Catalog.layerIndex", () => {
     })
   );
 
+  it.effect(
+    "reads one employer on Save and remembers the selected posting across searches",
+    () =>
+      Effect.gen(function* save() {
+        const { asked, catalog } = yield* searching({
+          ...(yield* indexes),
+          [path]: linksFor("87", "42"),
+        });
+        const jobs = yield* catalog.jobs({ ...ALL_JOBS, q: "designer" });
+        expect(asked).toStrictEqual(["index.bin"]);
+        const key = jobs.groups[0]?.rows[0]?.[0].key ?? "";
+        const saved = yield* catalog.identify(key);
+        expect(saved).toBe("ramp:42");
+        const selected = yield* catalog.jobs({
+          ...ALL_JOBS,
+          saved: ["ramp:42"],
+          only: "saved",
+        });
+        expect(selected.groups[0]?.rows).toMatchObject([
+          [{ key, ...link("42") }],
+        ]);
+        expect(yield* catalog.identify("ramp-gone")).toBeNull();
+        expect(asked).toStrictEqual(["index.bin", path]);
+      })
+  );
+
   it.effect("skips saved companies that left the snapshot", () =>
     Effect.gen(function* closed() {
       const { asked, catalog } = yield* searching(yield* indexes);
@@ -152,6 +178,9 @@ describe("Catalog.layerIndex", () => {
             [path]: linksFor(engineer, designer),
           });
           const found = yield* catalog.jobs({ ...query, only: "saved" });
+          for (const row of found.groups.flatMap(({ rows }) => rows.flat())) {
+            expect(row.requisition).toBe("ramp:42");
+          }
           expect(
             found.groups
               .flatMap(({ rows }) => rows.flat().map(({ title }) => title))

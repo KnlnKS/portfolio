@@ -105,13 +105,13 @@ export const Logo = <M>(
 
 export const ExternalLink = <M>(
   h: Html.H<M>,
-  href: string | null,
+  href: string,
   text: string,
   ...kinds: readonly string[]
 ) =>
   h.a
     .class("external", ...kinds)
-    .attrs({ href: href ?? undefined, rel: "noopener", target: "_blank" })
+    .attrs({ href, rel: "noopener", target: "_blank" })
     .children(h.span(text), Icon(h, "external"));
 
 export const focus = <N extends HTMLElement>(ref: Renderer.Ref<N>) =>
@@ -133,8 +133,11 @@ export const TextButton = <M>(
     .on("click", message)
     .children(text);
 
-export const SaveButton = <M>(h: Html.H<M>, saved: boolean, message: M) =>
-  IconToggle(h, saved ? "Unsave" : "Save", "star", saved, message);
+export const SaveButton = <M>(
+  h: Html.H<M>,
+  saved: boolean,
+  message: M | undefined
+) => IconToggle(h, saved ? "Unsave" : "Save", "star", saved, message);
 
 type Button<M> = ReturnType<Html.H<M>["button"]["class"]>;
 

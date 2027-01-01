@@ -1,25 +1,13 @@
-import type { JobLinks } from "@portfolio/core/domain";
 import { shardPath, shardRecord } from "@portfolio/core/ids";
-import { SNAPSHOT_DIRECTORY, gunzip, linksOf } from "@portfolio/core/snapshot";
+import { SNAPSHOT_DIRECTORY, gunzip } from "@portfolio/core/snapshot";
 import type { SnapshotFile } from "@portfolio/core/snapshot";
-import {
-  Cache,
-  Context,
-  Duration,
-  Effect,
-  Exit,
-  Layer,
-  Schedule,
-  Schema,
-} from "effect";
+import { Context, Duration, Effect, Exit, Layer, Schema } from "effect";
 
 export class DataError extends Schema.TaggedError<DataError>()("DataError", {
   path: Schema.String,
 }) {}
 
 export const staleTime = "1 hour";
-
-const RETRY_AFTER = Schedule.exponential("300 millis");
 
 export const cacheSuccess = (exit: Exit.Exit<unknown, unknown>) =>
   Exit.isSuccess(exit) ? Duration.infinity : Duration.zero;
@@ -62,7 +50,6 @@ export class Data extends Context.Service<
       open: (buffer: ArrayBuffer) => A
     ) => Effect.Effect<A, DataError>;
     readonly read: <A>(file: SnapshotFile<A>) => Effect.Effect<A, DataError>;
-    readonly links: (slug: string) => Effect.Effect<JobLinks, DataError>;
     readonly record: <A>(
       key: string,
       schema: Schema.Codec<A, unknown>
@@ -91,32 +78,18 @@ export class Data extends Context.Service<
           return json === undefined ? null : yield* decode(schema)(json);
         })
       );
-    return Layer.effect(
+    return Layer.succeed(
       Data,
-      Effect.map(
-        Cache.makeWith(
-          (slug: string) =>
-            read(linksOf(slug)).pipe(
-              Effect.retry({ schedule: RETRY_AFTER, times: 2 })
-            ),
-          {
-            capacity: 256,
-            timeToLive: cacheSuccess,
-          }
-        ),
-        (links) =>
-          Data.of({
-            index: (path, open) =>
-              get(path, bytes, (zipped) =>
-                Effect.flatMap(gunzip(zipped), (buffer) =>
-                  Effect.try(() => open(buffer))
-                )
-              ),
-            read,
-            record,
-            links: (slug) => Cache.get(links, slug),
-          })
-      )
+      Data.of({
+        index: (path, open) =>
+          get(path, bytes, (zipped) =>
+            Effect.flatMap(gunzip(zipped), (buffer) =>
+              Effect.try(() => open(buffer))
+            )
+          ),
+        read,
+        record,
+      })
     );
   };
 }

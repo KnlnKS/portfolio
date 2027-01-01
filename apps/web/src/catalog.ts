@@ -1,8 +1,8 @@
 import { decodeDirectory, searchCompanies } from "@portfolio/core/companies";
 import type { CompanyQuery } from "@portfolio/core/companies";
-import { epochHour } from "@portfolio/core/domain";
-import type { CompanyList, JobGroups } from "@portfolio/core/domain";
-import { companyOfRequisition } from "@portfolio/core/ids";
+import { epochHour, linked } from "@portfolio/core/domain";
+import type { CompanyList, JobGroups, JobLinks } from "@portfolio/core/domain";
+import { companyOfKey, companyOfRequisition } from "@portfolio/core/ids";
 import { decodeJobIndex, searchJobs } from "@portfolio/core/jobs";
 import type { JobQuery } from "@portfolio/core/jobs";
 import {
@@ -10,8 +10,9 @@ import {
   FIRST_COMPANIES,
   FIRST_JOBS,
   JOB_INDEX,
+  linksOf,
 } from "@portfolio/core/snapshot";
-import { Clock, Context, Effect, Equal, Fiber, Layer } from "effect";
+import { Clock, Context, Effect, Equal, Fiber, Layer, Schedule } from "effect";
 
 import { cacheSuccess, Data, dataUrl } from "./data.ts";
 import type { DataError } from "./data.ts";
@@ -22,24 +23,38 @@ export const answerable = <Query>(
   unfiltered: Query
 ) => (live || Equal.equals(query, unfiltered) ? query : undefined);
 
-const resolvePreferences = (data: Data["Service"]) => {
-  const postings = new Map<string, Map<string, string[]>>();
+const postingLookup = (data: Data["Service"]) => {
+  const postings = new Map<
+    string,
+    { keys: Map<string, string[]>; links: JobLinks }
+  >();
+  const retry = Schedule.exponential("300 millis");
   const keys = (id: string) =>
-    postings.get(companyOfRequisition(id))?.get(id) ?? [];
+    postings.get(companyOfRequisition(id))?.keys.get(id) ?? [];
   const load = (slug: string) =>
-    data.links(slug).pipe(
-      Effect.map((links) =>
-        postings.set(
-          slug,
-          Map.groupBy(
+    data.read(linksOf(slug)).pipe(
+      Effect.retry({ schedule: retry, times: 2 }),
+      Effect.map((links) => {
+        postings.set(slug, {
+          links,
+          keys: Map.groupBy(
             Object.keys(links),
             (key) => links[key]?.requisition ?? ""
-          )
-        )
-      ),
-      Effect.ignore
+          ),
+        });
+        return links;
+      }),
+      Effect.orElseSucceed(() => null)
     );
-  return Effect.fnUntraced(function* resolve(
+  const identify = (key: string) => {
+    const slug = companyOfKey(key);
+    const file = postings.get(slug);
+    return Effect.map(
+      file ? Effect.succeed(file.links) : load(slug),
+      (links) => links?.[key]?.requisition ?? null
+    );
+  };
+  const resolve = Effect.fnUntraced(function* resolve(
     query: JobQuery,
     companies: ReadonlyMap<string, number>
   ) {
@@ -57,11 +72,22 @@ const resolvePreferences = (data: Data["Service"]) => {
       hidden: query.hidden.flatMap(keys),
     };
   });
+  const attach = (group: JobGroups["groups"][number]) => {
+    const entry = postings.get(group.company.slug);
+    return entry
+      ? {
+          ...group,
+          rows: linked(group.rows, (key) => entry.links[key] ?? null),
+        }
+      : group;
+  };
+  return { resolve, attach, identify };
 };
 
 export class Catalog extends Context.Service<
   Catalog,
   {
+    readonly identify: (key: string) => Effect.Effect<string | null>;
     readonly companies: (
       query: CompanyQuery
     ) => Effect.Effect<CompanyList, DataError>;
@@ -83,7 +109,7 @@ export class Catalog extends Context.Service<
             )
           );
         const jobs = yield* open(JOB_INDEX, decodeJobIndex);
-        const resolve = resolvePreferences(data);
+        const { resolve, attach, identify } = postingLookup(data);
         const companies = yield* open(COMPANY_DIRECTORY, decodeDirectory);
         const prepare = Effect.gen(function* prepare() {
           if (started === dataUrl(JOB_INDEX)) {
@@ -104,19 +130,23 @@ export class Catalog extends Context.Service<
           yield* prepare.pipe(Effect.ignore, Effect.forkScoped);
         }
         return Catalog.of({
+          identify,
           companies: (query) =>
             Effect.map(companies, (rows) => searchCompanies(rows, query)),
           jobs: Effect.fnUntraced(function* search(query) {
             const rows = yield* jobs;
-            const filters =
-              query.saved.length || query.hidden.length
-                ? yield* resolve(query, rows.companyIndex())
-                : query;
-            return searchJobs(
+            const preferences = query.saved.length + query.hidden.length > 0;
+            const filters = preferences
+              ? yield* resolve(query, rows.companyIndex())
+              : query;
+            const found = searchJobs(
               rows,
               filters,
               epochHour(yield* Clock.currentTimeMillis)
             );
+            return preferences
+              ? { ...found, groups: found.groups.map(attach) }
+              : found;
           }),
         });
       })
@@ -126,6 +156,7 @@ export class Catalog extends Context.Service<
     Catalog,
     Effect.map(Data, (data) =>
       Catalog.of({
+        identify: postingLookup(data).identify,
         companies: () => data.read(FIRST_COMPANIES),
         jobs: () => data.read(FIRST_JOBS),
       })

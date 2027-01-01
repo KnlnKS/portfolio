@@ -4,10 +4,10 @@ import { Array as Arr, Effect } from "effect";
 import { Router } from "effect/ui";
 import { HtmlCommand } from "effect/ui/html";
 import { HtmlLocator, HtmlScene } from "effect/ui/html/testing";
-import { Locator } from "effect/ui/testing";
 
 import { PageEvent } from "../src/events.ts";
 import { JobsPage } from "../src/features/jobs/page.ts";
+import { IdentifyJob } from "../src/features/jobs/query.ts";
 import { AppRoute } from "../src/routes.ts";
 import { KEY, found, listing } from "./support.ts";
 
@@ -56,37 +56,29 @@ describe("JobsPage", () => {
   );
 
   it.effect(
-    "lists a job at once and links it when its company's links arrive",
+    "links a search result immediately and saves it under the employer's requisition",
     () =>
-      Effect.gen(function* linking() {
+      Effect.gen(function* save() {
         const scene = yield* opened(true, unlinked(found));
-        const linked = () =>
-          scene.all(HtmlLocator.role("link", { name: "Engineer" })).length;
-        scene.expect(Locator.text("Engineer")).toExist();
-        expect(linked()).toBe(0);
-        expect(actions.flatMap((action) => scene.all(action))).toHaveLength(0);
-        scene.loaded("links", {
-          ramp: { [KEY]: { requisition: ID, url: "https://a.co/1" } },
-        });
         scene
           .expect(HtmlLocator.role("link", { name: "Engineer" }))
-          .toHaveAttribute("href", "https://a.co/1");
+          .toHaveAttribute("href", "/go/ramp-1")
+          .click(HtmlLocator.role("button", { name: "Save" }))
+          .resolve(IdentifyJob, "ramp:42")
+          .emitted(PageEvent.ToggledSaved({ requisition: "ramp:42" }));
       })
   );
 
   it.effect(
-    "opens the company of a job whose link is gone or did not load",
+    "reports an unavailable posting instead of hiding another one",
     () =>
-      Effect.gen(function* unanswered() {
+      Effect.gen(function* missing() {
         const scene = yield* opened(true, unlinked(found));
-        const toCompany = () =>
-          scene
-            .expect(HtmlLocator.role("link", { name: "Engineer" }))
-            .toHaveAttribute("href", "/companies/ramp");
-        scene.loaded("links", { ramp: {} });
-        toCompany();
-        scene.loaded("links", { ramp: null });
-        toCompany();
+        scene
+          .click(HtmlLocator.role("button", { name: "Hide" }))
+          .resolve(IdentifyJob, null)
+          .expect(HtmlLocator.role("alert"))
+          .toExist();
       })
   );
 

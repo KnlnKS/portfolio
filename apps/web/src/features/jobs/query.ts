@@ -9,8 +9,8 @@ import {
   WORKPLACES,
 } from "@portfolio/core/domain";
 import { JobQuery, PREF_LISTS } from "@portfolio/core/jobs";
-import { Effect } from "effect";
-import { Query } from "effect/ui";
+import { Effect, Schema } from "effect";
+import { Command, Query } from "effect/ui";
 
 import { Catalog } from "../../catalog.ts";
 import { DataError, staleTime } from "../../data.ts";
@@ -26,6 +26,20 @@ export class SearchJobs extends Query.Service<SearchJobs>()("SearchJobs", {
 }) {
   static readonly layer = this.toLayer(
     Effect.map(Catalog, (catalog) => catalog.jobs)
+  );
+}
+
+export class IdentifyJob extends Command.Service<IdentifyJob>()("IdentifyJob", {
+  args: { key: Schema.String },
+  success: Schema.NullOr(Schema.String),
+}) {
+  static readonly layer = this.toLayer(
+    Effect.map(
+      Catalog,
+      (catalog) =>
+        ({ key }) =>
+          catalog.identify(key)
+    )
   );
 }
 
