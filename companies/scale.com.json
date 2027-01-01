@@ -20,5 +20,11 @@
     "ats": "greenhouse",
     "board": "scaleai"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "backedBy": [
+      "thrive-capital"
+    ],
+    "why": "Scale names Thrive Capital as a returning investor in its Series F at https://scale.com/blog/scale-ai-series-f"
+  }
 }
