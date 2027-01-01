@@ -1,7 +1,7 @@
 import { describe, expect, it } from "@effect/vitest";
 import { Effect } from "effect";
 
-import { careers } from "../src/ats/careers.ts";
+import { careers, careersListings } from "../src/ats/careers.ts";
 import { listings } from "../src/ats/listings.ts";
 import { Reading } from "../src/board.ts";
 import { openBoards } from "../src/last-read.ts";
@@ -203,6 +203,54 @@ describe("listings", () => {
 });
 
 describe("careers", () => {
+  it.effect(
+    "takes corporate vacancies from open departments, never household ads or navigation links",
+    Effect.fnUntraced(function* employer() {
+      const origin = "https://www.care.com";
+      const board = `${origin}/careers`;
+      const marketplace = {
+        url: `${origin}/child-care-jobs`,
+        html: posted({ title: "Nanny", url: `${origin}/jobs/1` }),
+      };
+      const team = `${origin}/vis/careers/department/engineering`;
+      const job = `${origin}/vis/careers/job/abc`;
+      const company = site({
+        [board]: `<a href="/vis/careers/department/finance">Finance</a><a href="${team}">Engineering</a><a href="${team}">Engineering <span>2 openings</span></a>`,
+        [team]: `<a href="/vis/careers/location/austin-tx">Austin, TX</a><a href="${job}"><span>Sr. Software Engineer</span><span>Austin, TX</span></a><a href="/vis/careers/job/closed">Principal Engineer Austin, TX</a><a href="/jobs/123">Babysitting</a>`,
+        [job]: page("Sr. Software Engineer", "This is a hybrid role."),
+      });
+      const jobs = yield* careers
+        .postings(board)
+        .pipe(Effect.provide([company.layer, memory().layer]));
+      expect(jobs).toMatchObject([
+        {
+          url: job,
+          title: "Sr. Software Engineer",
+          locations: [{ name: "Austin, TX" }],
+        },
+      ]);
+      expect(careersListings([marketplace])).toEqual([]);
+    })
+  );
+
+  it.effect(
+    "rejects an unreadable department that advertises live openings",
+    Effect.fnUntraced(function* unreadable() {
+      const board = "https://www.care.com/careers";
+      const team = "https://www.care.com/vis/careers/department/engineering";
+      const result = yield* careers.postings(board).pipe(
+        Effect.provide([
+          site({
+            [board]: `<a href="${team}">Engineering 1 opening</a>`,
+            [team]: "<title>Try again later</title>",
+          }).layer,
+          memory().layer,
+        ]),
+        Effect.result
+      );
+      expect(result._tag).toBe("Failure");
+    })
+  );
   it.effect(
     "keeps inline roles with their own application controls and ignores adjacent marketing cards",
     Effect.fnUntraced(function* cards() {

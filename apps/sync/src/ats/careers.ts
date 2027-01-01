@@ -1,4 +1,5 @@
 import { isWithin } from "../url.ts";
+import { CARE_BOARD, carePostings } from "./care.ts";
 import type { AtsConnector, BoardRef, Page } from "./connector.ts";
 import { jobPages, jobsListedOn } from "./pages.ts";
 
@@ -19,6 +20,7 @@ const LISTINGS_AT_MOST = 3;
 
 export const careersListings = (pages: readonly Page[]): BoardRef[] =>
   [...new Map(pages.map((page) => [page.url, page])).values()]
+    .filter((page) => !isWithin(page.url, "care.com"))
     .map((page) => ({
       board: page.url,
       jobs: jobsListedOn([page], isJob).length,
@@ -28,10 +30,13 @@ export const careersListings = (pages: readonly Page[]): BoardRef[] =>
     .slice(0, LISTINGS_AT_MOST)
     .map(({ board }) => ({ ats: "careers", board }));
 
+const companyPages = jobPages("careers", (board) => board, isJob);
+
 export const careers: AtsConnector = {
   ats: "careers",
   backup: true,
   readWithin: "5 minutes",
   find: () => [],
-  postings: jobPages("careers", (board) => board, isJob),
+  postings: (board) =>
+    board === CARE_BOARD ? carePostings(board) : companyPages(board),
 };
