@@ -57,6 +57,27 @@ const placesOf = (title: string, ...names: readonly string[]) =>
     ).places.map((place) => place.join(" › "))
   );
 
+it.each([
+  ["JR-0105374", "JR-0105374"],
+  ["JR-0105374-2", "JR-0105374"],
+  ["JR10038178-1", "JR10038178"],
+  ["R3406-26-1", "R3406-26"],
+  ["JR_02341-2", "JR_02341"],
+  ["202612-131520-1", "202612-131520"],
+])(
+  "keeps the same Workday identity from a cached path ending %s through a refresh",
+  (suffix, requisition) => {
+    const id = `/job/Reston/Engineer_${suffix}`;
+    const url = `https://workday.wd5.myworkdayjobs.com/Workday${id}`;
+    const cached = normalized({ id, url });
+    const fresh = normalized({ id, url, requisition });
+    expect(cached?.requisition).toBe(fresh?.requisition);
+    expect(normalized({ id, url, requisition: "custom" })?.requisition).toBe(
+      "custom"
+    );
+  }
+);
+
 describe("placed", () => {
   it("pairs each city with its own arrangement when the feed names only one", () => {
     const jobs = prepare(

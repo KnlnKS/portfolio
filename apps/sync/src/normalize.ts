@@ -155,6 +155,19 @@ const readPosting = (posting: Posting) => {
   return { description, posting, title };
 };
 
+const WORKDAY_ID =
+  /_((?:JR|R\d*|REQ)_\d+|R\d{1,4}-\d{2}|[A-Z]+-\d+|[\dA-Z]+(?:-[A-Z]+)*-\d{3,}|[A-Z]*\d[\dA-Z]*(?:-JOB)?)(?:-\d+)?$/iu;
+
+const requisitionOf = ({ id, url, requisition }: Posting) => {
+  if (requisition) {
+    return requisition;
+  }
+  if (id.startsWith("/job/") && /\.myworkday(?:jobs|site)\.com\//iu.test(url)) {
+    return WORKDAY_ID.exec(id)?.[1] ?? id;
+  }
+  return id || url;
+};
+
 export const prepare = (
   postings: readonly Posting[],
   now: number,
@@ -185,7 +198,7 @@ export const prepare = (
             describedFunction(description),
           level,
           postedAtMillis: postedBy(posting.postedAt, now),
-          requisition: posting.requisition ?? (posting.id || posting.url),
+          requisition: requisitionOf(posting),
           title,
           url: posting.url,
         },
