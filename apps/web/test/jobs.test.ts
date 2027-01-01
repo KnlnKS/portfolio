@@ -28,7 +28,7 @@ const actions = ["Save", "Hide"].map((name) =>
 
 const opened = (live: boolean, jobs = found) =>
   Effect.map(HtmlScene.make(JobsPage, { ...browsing, live }), (scene) =>
-    scene.keepPending("overview").loaded("jobs", { ...jobs, without: [] })
+    scene.keepPending("overview").loaded("jobs", jobs)
   );
 
 const unlinked = (jobs: JobGroups): JobGroups => ({
@@ -127,7 +127,6 @@ describe("JobsPage", () => {
           .loaded("jobs", {
             ...found,
             counts: { ...found.counts, only: { saved: 1, hidden: 0 } },
-            without: [],
           })
           .click(HtmlLocator.role("button", { name: "Hidden (0)" }))
           .expectIgnored()
@@ -148,7 +147,7 @@ describe("JobsPage", () => {
         });
         const asked = () =>
           scene.current.queryInfo().find(({ name }) => name === "jobs")?.args;
-        scene.keepPending("overview").loaded("jobs", { ...found, without: [] });
+        scene.keepPending("overview").loaded("jobs", found);
         expect(
           scene.all(
             HtmlLocator.role("button", { name: saved ? "Hide" : "Save" })

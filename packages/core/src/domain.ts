@@ -121,12 +121,14 @@ const Counts = Schema.Record(Schema.String, Schema.Int);
 export type Counts = typeof Counts.Type;
 
 export const CompanyList = Schema.Struct({
+  without: Counts,
   ...paged(CompanyRow).fields,
   counts: Schema.Struct({ investors: Counts, status: Counts }),
 });
 export type CompanyList = typeof CompanyList.Type;
 
 export const JobGroups = Schema.Struct({
+  without: Counts,
   companies: Schema.Int,
   counts: Schema.Struct({
     days: Counts,

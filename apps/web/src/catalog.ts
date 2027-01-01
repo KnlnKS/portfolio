@@ -11,7 +11,7 @@ import {
   FIRST_JOBS,
   JOB_INDEX,
 } from "@portfolio/core/snapshot";
-import { Clock, Context, Effect, Equal, Fiber, Layer, Schema } from "effect";
+import { Clock, Context, Effect, Equal, Fiber, Layer } from "effect";
 
 import { cacheSuccess, Data, dataUrl } from "./data.ts";
 import type { DataError } from "./data.ts";
@@ -21,36 +21,6 @@ export const answerable = <Query>(
   query: Query,
   unfiltered: Query
 ) => (live || Equal.equals(query, unfiltered) ? query : undefined);
-
-export const Without = Schema.Array(
-  Schema.Struct({ filter: Schema.String, total: Schema.Int })
-);
-
-export const orWithoutEachFilter =
-  <Q extends object, A, E, R>(
-    search: (query: Q) => Effect.Effect<A, E, R>,
-    total: (found: A) => number,
-    unfiltered: Q,
-    fields: Readonly<Record<string, keyof Q>>
-  ) =>
-  (query: Q) =>
-    Effect.gen(function* alternatives() {
-      const found = yield* search(query);
-      const without: { filter: string; total: number }[] = [];
-      if (total(found) === 0) {
-        for (const [filter, field] of Object.entries(fields)) {
-          if (Equal.equals(query[field], unfiltered[field])) {
-            continue;
-          }
-          const relaxed = yield* search({
-            ...query,
-            [field]: unfiltered[field],
-          });
-          without.push({ filter, total: total(relaxed) });
-        }
-      }
-      return { ...found, without };
-    });
 
 const resolvePreferences = (data: Data["Service"]) => {
   const postings = new Map<string, Map<string, string[]>>();

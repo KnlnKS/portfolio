@@ -40,3 +40,18 @@ export const tallied = <A extends number | string, Row>(
   Object.fromEntries(
     values.map((value) => [value, rows.filter((row) => has(row, value)).length])
   );
+
+export const withoutEach = <Q extends object>(
+  matching: (query: Q) => readonly unknown[],
+  query: Q,
+  all: Q,
+  fields: readonly (keyof Q)[]
+) =>
+  matching(query).length
+    ? {}
+    : Object.fromEntries(
+        fields.flatMap((field) => {
+          const total = matching({ ...query, [field]: all[field] }).length;
+          return total ? [[field === "minSalary" ? "pay" : field, total]] : [];
+        })
+      );

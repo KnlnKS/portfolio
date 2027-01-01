@@ -349,8 +349,6 @@ const rowAt = (
   };
 };
 
-type Check = (at: number, owner: number) => boolean;
-
 const facetsOf = (index: JobIndex, query: JobQuery, hour: number) => ({
   ofCompanies: {
     investors: backedBy(
@@ -406,20 +404,6 @@ const wordsIn = (index: JobIndex, query: JobQuery) =>
   });
 type Words = ReturnType<typeof wordsIn>;
 
-const checksFor = (index: JobIndex, query: JobQuery, words: Words): Check[] => {
-  const checks: Check[] = words.map(
-    ({ names, titles }) =>
-      (at, owner) =>
-        titles[at] !== 0 || names[owner] !== 0
-  );
-
-  if (query.company) {
-    const company = index.companyIndex().get(query.company);
-    checks.push((_, owner) => owner === company);
-  }
-  return checks;
-};
-
 type Score = (at: number) => number;
 
 const RANK = 2 ** 20;
@@ -452,31 +436,53 @@ const scoreFor = (
 const filterLists = (
   index: JobIndex,
   query: JobQuery,
-  checks: readonly Check[],
+  words: Words,
   facets: readonly Facet[]
 ) => {
-  const matches = (at: number) =>
-    checks.every((check) => check(at, index.company[at] ?? 0));
+  const owner = query.company
+    ? index.companyIndex().get(query.company)
+    : undefined;
+  const company = query.company
+    ? (at: number) => index.company[at] === owner
+    : undefined;
+  const q = words.length
+    ? (at: number) => {
+        const employer = index.company[at] ?? 0;
+        for (const { names, titles } of words) {
+          if (!titles[at] && !names[employer]) {
+            return false;
+          }
+        }
+        return true;
+      }
+    : undefined;
   const saved = rowsFor(index, query.saved);
   const hidden = rowsFor(index, query.hidden);
   const held = rowsFor(index, query.held);
   const selected = query.only ? { saved, hidden }[query.only] : undefined;
-  const included = (at: number) =>
-    held.has(at) || (selected ? selected.has(at) : !hidden.has(at));
+  const included = selected
+    ? (at: number) => selected.has(at) || held.has(at)
+    : undefined;
   const count = (rows: Set<number>) => {
     let total = 0;
     for (const at of rows) {
-      if (matches(at) && facets.every((facet) => passes(facet, at))) {
+      if (
+        (!q || q(at)) &&
+        (!company || company(at)) &&
+        facets.every((facet) => passes(facet, at))
+      ) {
         total += 1;
       }
     }
     return total;
   };
   return {
+    filters: { q, company, only: included },
     keeps:
-      selected || hidden.size > 0
-        ? (at: number) => matches(at) && included(at)
-        : matches,
+      hidden.size > 0
+        ? (at: number) =>
+            !hidden.has(at) || (included ? included(at) : held.has(at))
+        : undefined,
     only: { saved: count(saved), hidden: count(hidden) },
   };
 };
@@ -484,7 +490,7 @@ const filterLists = (
 const matched = (
   index: JobIndex,
   query: JobQuery,
-  checks: readonly Check[],
+  words: Words,
   { ofCompanies, ofJobs }: ReturnType<typeof facetsOf>
 ) => {
   const perJob = Object.values(ofJobs);
@@ -494,21 +500,26 @@ const matched = (
   const newest = new Uint32Array(index.companySlug.count);
   const totals = new Uint32Array(index.companySlug.count);
   const facets = [...perJob, ...perCompany];
-  const { keeps, only } = filterLists(index, query, checks, facets);
+  const { keeps, only, filters } = filterLists(index, query, words, facets);
   let found = 0;
-  sift(index.count, keeps, facets, (at) => {
-    const owner = index.company[at] ?? 0;
-    hits[found] = at;
-    found += 1;
-    if (totals[owner] === 0) {
-      hiring.push(owner);
-      newest[owner] = at;
-    }
-    totals[owner] = (totals[owner] ?? 0) + 1;
-    for (const facet of perJob) {
-      tally(facet, at);
-    }
-  });
+  const without = sift(
+    index.count,
+    { ...ofJobs, ...ofCompanies, ...filters },
+    (at) => {
+      const owner = index.company[at] ?? 0;
+      hits[found] = at;
+      found += 1;
+      if (totals[owner] === 0) {
+        hiring.push(owner);
+        newest[owner] = at;
+      }
+      totals[owner] = (totals[owner] ?? 0) + 1;
+      for (const facet of perJob) {
+        tally(facet, at);
+      }
+    },
+    keeps
+  );
   for (const { counts } of perCompany) {
     for (const [owner, total] of totals.entries()) {
       counts[owner] = (counts[owner] ?? 0) + total;
@@ -519,6 +530,7 @@ const matched = (
     hits: hits.subarray(0, found),
     newest,
     totals,
+    without,
     only,
   };
 };
@@ -589,10 +601,10 @@ export const searchJobs = (
 ): JobGroups => {
   const words = wordsIn(index, query);
   const facets = facetsOf(index, query, hour);
-  const { hiring, hits, newest, totals, only } = matched(
+  const { hiring, hits, newest, totals, only, without } = matched(
     index,
     query,
-    checksFor(index, query, words),
+    words,
     facets
   );
   const score = scoreFor(index, query, words);
@@ -635,5 +647,6 @@ export const searchJobs = (
       };
     }),
     jobs: hits.length,
+    without,
   };
 };

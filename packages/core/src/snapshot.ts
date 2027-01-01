@@ -4,7 +4,7 @@ import { Effect } from "effect";
 import { CompanyList, JobGroups } from "./domain.ts";
 import { Overview } from "./jobs.ts";
 
-const FORMAT = 7;
+const FORMAT = 8;
 
 export const DATA_DIRECTORY = "data";
 export const SNAPSHOT_DIRECTORY = `${DATA_DIRECTORY}/${FORMAT}`;

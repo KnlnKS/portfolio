@@ -39,6 +39,7 @@ import {
   upTo,
   wordsOf,
   tallied,
+  withoutEach,
 } from "./support.ts";
 
 const DAY = 86_400_000;
@@ -373,6 +374,19 @@ const groupedBy = (
       };
     }),
     jobs: expected.length,
+    without: withoutEach(matching, query, ALL_JOBS, [
+      "company",
+      "days",
+      "fn",
+      "investors",
+      "level",
+      "minSalary",
+      "only",
+      "places",
+      "q",
+      "status",
+      "workplace",
+    ]),
   };
 };
 

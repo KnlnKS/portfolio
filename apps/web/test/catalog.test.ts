@@ -7,7 +7,7 @@ import { gzip } from "@portfolio/core/snapshot";
 import { Context, Deferred, Effect, Fiber, Layer } from "effect";
 import { TestClock } from "effect/testing";
 
-import { Catalog, answerable, orWithoutEachFilter } from "../src/catalog.ts";
+import { Catalog, answerable } from "../src/catalog.ts";
 import { dataUrl } from "../src/data.ts";
 import { site } from "./support.ts";
 
@@ -207,57 +207,4 @@ describe("answerable", () => {
     expect(answerable(false, filtered, ALL_JOBS)).toBeUndefined();
     expect(answerable(true, filtered, ALL_JOBS)).toBe(filtered);
   });
-});
-
-describe("orWithoutEachFilter", () => {
-  const ROLES = [
-    { pay: 100, place: "remote", title: "designer" },
-    { pay: 200, place: "remote", title: "engineer" },
-    { pay: 300, place: "onsite", title: "designer" },
-  ];
-  const ANY = { floor: 0, places: [] as readonly string[], q: "" };
-  const search = orWithoutEachFilter(
-    ({ floor, places, q }: typeof ANY) =>
-      Effect.succeed({
-        roles: ROLES.filter(
-          ({ pay, place, title }) =>
-            pay >= floor &&
-            title.includes(q) &&
-            (places.length === 0 || places.includes(place))
-        ).length,
-      }),
-    ({ roles }) => roles,
-    ANY,
-    { loc: "places", pay: "floor", q: "q" }
-  );
-
-  it.effect(
-    "counts what dropping each filter in use would find, and only when nothing matched",
-    () =>
-      Effect.gen(function* costs() {
-        expect(yield* search({ ...ANY, q: "designer" })).toStrictEqual({
-          roles: 2,
-          without: [],
-        });
-        expect(
-          yield* search({ floor: 200, places: ["remote"], q: "designer" })
-        ).toStrictEqual({
-          roles: 0,
-          without: [
-            { filter: "loc", total: 1 },
-            { filter: "pay", total: 1 },
-            { filter: "q", total: 1 },
-          ],
-        });
-        expect(
-          yield* search({ floor: 400, places: [], q: "designer" })
-        ).toStrictEqual({
-          roles: 0,
-          without: [
-            { filter: "pay", total: 2 },
-            { filter: "q", total: 0 },
-          ],
-        });
-      })
-  );
 });

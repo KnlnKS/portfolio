@@ -137,13 +137,18 @@ export const searchCompanies = (
     status: oneOf(directory.status, STATUSES, query.status),
   };
   const found = new Uint8Array(count);
-  sift(
+  const without = sift(
     count,
-    (at) =>
-      words.every(
-        ({ names, descriptions }) => names[at] !== 0 || descriptions[at] !== 0
-      ),
-    Object.values(facets),
+    {
+      ...facets,
+      q: words.length
+        ? (at) =>
+            words.every(
+              ({ names, descriptions }) =>
+                names[at] !== 0 || descriptions[at] !== 0
+            )
+        : undefined,
+    },
     (at) => {
       found[at] = 1;
       tally(facets.investors, at);
@@ -165,6 +170,7 @@ export const searchCompanies = (
   const first = Math.max(0, query.page - 1) * PAGE_SIZE;
   return {
     counts: countsIn(facets),
+    without,
     rows: ordered
       .slice(first, first + PAGE_SIZE)
       .map((at) => rowAt(directory, at)),
