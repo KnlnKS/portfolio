@@ -26,7 +26,7 @@ const overview = {
 
 const answered = Effect.fnUntraced(function* answered(url: string) {
   const served = site({
-    [shardPath("companies", "nobody")]: yield* gzip(new Uint8Array()),
+    [shardPath("nobody")]: yield* gzip(new Uint8Array()),
     "jobs.json": JSON.stringify(found),
     "overview.json": JSON.stringify(overview),
   });

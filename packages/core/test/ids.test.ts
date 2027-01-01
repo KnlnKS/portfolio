@@ -42,14 +42,14 @@ describe("shards", () => {
   );
 
   const paths = new Set(
-    Array.from({ length: SHARDS }, (_, at) => shardFile("links", at))
+    Array.from({ length: SHARDS }, (_, at) => shardFile(at))
   );
 
   it.prop(
     "have a fixed set of paths that every key falls into",
     { key: Schema.String },
     ({ key }) => {
-      expect(paths).toContain(shardPath("links", key));
+      expect(paths).toContain(shardPath(key));
     }
   );
 });

@@ -1,7 +1,5 @@
 export const SHARDS = 2048;
 
-export type ShardFolder = "companies" | "links";
-
 export const hash32 = (value: string) => {
   let hash = 0x81_1c_9d_c5;
   for (let index = 0; index < value.length; index += 1) {
@@ -19,13 +17,12 @@ export const companyOfRequisition = (key: string) =>
 
 export const companyOfKey = (key: string) => key.slice(0, key.lastIndexOf("-"));
 
-export const shardFile = (folder: ShardFolder, shard: number) =>
-  `${folder}/${shard.toString(16).padStart(4, "0")}.bin`;
+export const shardFile = (shard: number) =>
+  `companies/${shard.toString(16).padStart(4, "0")}.bin`;
 
 export const shardNumber = (key: string) => hash32(key) % SHARDS;
 
-export const shardPath = (folder: ShardFolder, key: string) =>
-  shardFile(folder, shardNumber(key));
+export const shardPath = (key: string) => shardFile(shardNumber(key));
 
 export const shardLine = (key: string, record: unknown) =>
   `\n${key}\t${JSON.stringify(record)}`;

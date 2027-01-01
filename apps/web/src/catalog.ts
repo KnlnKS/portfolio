@@ -32,18 +32,21 @@ const resolvePreferences = (data: Data["Service"]) => {
         postings.set(
           slug,
           Map.groupBy(
-            Object.keys(links ?? {}),
-            (key) => links?.[key]?.requisition ?? ""
+            Object.keys(links),
+            (key) => links[key]?.requisition ?? ""
           )
         )
       ),
       Effect.ignore
     );
-  return Effect.fnUntraced(function* resolve(query: JobQuery) {
+  return Effect.fnUntraced(function* resolve(
+    query: JobQuery,
+    companies: ReadonlyMap<string, number>
+  ) {
     const missing = new Set(
       [...query.saved, ...query.hidden]
         .map(companyOfRequisition)
-        .filter((slug) => !postings.has(slug))
+        .filter((slug) => companies.has(slug) && !postings.has(slug))
     );
     if (missing.size) {
       yield* Effect.forEach(missing, load, { concurrency: 6, discard: true });
@@ -103,15 +106,18 @@ export class Catalog extends Context.Service<
         return Catalog.of({
           companies: (query) =>
             Effect.map(companies, (rows) => searchCompanies(rows, query)),
-          jobs: (query) =>
-            Effect.zipWith(
+          jobs: Effect.fnUntraced(function* search(query) {
+            const rows = yield* jobs;
+            const filters =
               query.saved.length || query.hidden.length
-                ? Effect.zip(jobs, resolve(query), { concurrent: true })
-                : Effect.map(jobs, (rows) => [rows, query] as const),
-              Clock.currentTimeMillis,
-              ([rows, filters], now) =>
-                searchJobs(rows, filters, epochHour(now))
-            ),
+                ? yield* resolve(query, rows.companyIndex())
+                : query;
+            return searchJobs(
+              rows,
+              filters,
+              epochHour(yield* Clock.currentTimeMillis)
+            );
+          }),
         });
       })
     );

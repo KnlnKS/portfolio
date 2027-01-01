@@ -1,7 +1,6 @@
-import { JobLinks } from "@portfolio/core/domain";
+import type { JobLinks } from "@portfolio/core/domain";
 import { shardPath, shardRecord } from "@portfolio/core/ids";
-import type { ShardFolder } from "@portfolio/core/ids";
-import { SNAPSHOT_DIRECTORY, gunzip } from "@portfolio/core/snapshot";
+import { SNAPSHOT_DIRECTORY, gunzip, linksOf } from "@portfolio/core/snapshot";
 import type { SnapshotFile } from "@portfolio/core/snapshot";
 import {
   Cache,
@@ -63,9 +62,8 @@ export class Data extends Context.Service<
       open: (buffer: ArrayBuffer) => A
     ) => Effect.Effect<A, DataError>;
     readonly read: <A>(file: SnapshotFile<A>) => Effect.Effect<A, DataError>;
-    readonly links: (slug: string) => Effect.Effect<JobLinks | null, DataError>;
+    readonly links: (slug: string) => Effect.Effect<JobLinks, DataError>;
     readonly record: <A>(
-      folder: ShardFolder,
       key: string,
       schema: Schema.Codec<A, unknown>
     ) => Effect.Effect<A | null, DataError>;
@@ -81,9 +79,11 @@ export class Data extends Context.Service<
         Effect.flatMap(use),
         Effect.mapError(() => new DataError({ path }))
       );
-    const record: Data["Service"]["record"] = (folder, key, schema) =>
+    const read: Data["Service"]["read"] = ({ path, schema }) =>
+      get(path, (response) => response.text(), decode(schema));
+    const record: Data["Service"]["record"] = (key, schema) =>
       get(
-        shardPath(folder, key),
+        shardPath(key),
         bytes,
         Effect.fnUntraced(function* readRecord(zipped) {
           const shard = decoder.decode(yield* gunzip(zipped));
@@ -96,7 +96,7 @@ export class Data extends Context.Service<
       Effect.map(
         Cache.makeWith(
           (slug: string) =>
-            record("links", slug, JobLinks).pipe(
+            read(linksOf(slug)).pipe(
               Effect.retry({ schedule: RETRY_AFTER, times: 2 })
             ),
           {
@@ -112,8 +112,7 @@ export class Data extends Context.Service<
                   Effect.try(() => open(buffer))
                 )
               ),
-            read: ({ path, schema }) =>
-              get(path, (response) => response.text(), decode(schema)),
+            read,
             record,
             links: (slug) => Cache.get(links, slug),
           })

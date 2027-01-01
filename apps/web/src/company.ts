@@ -16,7 +16,7 @@ export class GetCompany extends Query.Service<GetCompany>()("GetCompany", {
       Data,
       (data) =>
         ({ slug }) =>
-          data.record("companies", slug, CompanyDetail)
+          data.record(slug, CompanyDetail)
     )
   );
 }

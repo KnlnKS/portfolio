@@ -1,9 +1,8 @@
 import { describe, expect, it } from "@effect/vitest";
 import { ALL_COMPANIES, encodeDirectory } from "@portfolio/core/companies";
-import { shardLine, shardPath } from "@portfolio/core/ids";
 import { ALL_JOBS, encodeJobIndex, keyOfJob } from "@portfolio/core/jobs";
 import type { IndexedJob } from "@portfolio/core/jobs";
-import { gzip } from "@portfolio/core/snapshot";
+import { gzip, linksOf } from "@portfolio/core/snapshot";
 import { Context, Effect, Fiber, Layer } from "effect";
 import { TestClock } from "effect/testing";
 
@@ -69,21 +68,17 @@ const searching = (
   );
 };
 
-const path = shardPath("links", ramp.slug);
+const { path } = linksOf(ramp.slug);
 const query = { ...ALL_JOBS, saved: ["ramp:42"], hidden: ["ramp:87"] };
 const link = (id: string) => ({
   url: `https://a.co/${id}`,
   requisition: `ramp:${id}`,
 });
 const linksFor = (engineer: string, designer: string) =>
-  gzip(
-    new TextEncoder().encode(
-      shardLine(ramp.slug, {
-        [keyOfJob(ramp.slug, job(0, "Engineer"))]: link(engineer),
-        [keyOfJob(ramp.slug, job(0, "Designer"))]: link(designer),
-      })
-    )
-  );
+  JSON.stringify({
+    [keyOfJob(ramp.slug, job(0, "Engineer"))]: link(engineer),
+    [keyOfJob(ramp.slug, job(0, "Designer"))]: link(designer),
+  });
 
 describe("Catalog.layerIndex", () => {
   it.effect("downloads an index on the first search, and only then", () =>
@@ -109,13 +104,27 @@ describe("Catalog.layerIndex", () => {
     })
   );
 
+  it.effect("skips saved companies that left the snapshot", () =>
+    Effect.gen(function* closed() {
+      const { asked, catalog } = yield* searching(yield* indexes);
+      const found = yield* catalog.jobs({
+        ...ALL_JOBS,
+        only: "saved",
+        saved: ["closed:42"],
+      });
+      expect(found.jobs).toBe(0);
+      expect(asked).toStrictEqual(["index.bin"]);
+    })
+  );
+
   it.effect("retries a lost link file and reuses it on the next search", () =>
     Effect.gen(function* preferences() {
       const files: Record<string, BodyInit> = { ...(yield* indexes) };
       const { asked, catalog } = yield* searching(files);
+      yield* catalog.jobs(ALL_JOBS);
       const first = yield* Effect.forkChild(catalog.jobs(query));
       yield* TestClock.adjust("1 millis");
-      files[path] = yield* linksFor("87", "42");
+      files[path] = linksFor("87", "42");
       yield* TestClock.adjust("1 second");
       expect((yield* Fiber.join(first)).counts.only).toStrictEqual({
         saved: 1,
@@ -140,7 +149,7 @@ describe("Catalog.layerIndex", () => {
         ] as const) {
           const { catalog } = yield* searching({
             ...(yield* indexes),
-            [path]: yield* linksFor(engineer, designer),
+            [path]: linksFor(engineer, designer),
           });
           const found = yield* catalog.jobs({ ...query, only: "saved" });
           expect(

@@ -1,10 +1,10 @@
 import type { Schema } from "effect";
 import { Effect } from "effect";
 
-import { CompanyList, JobGroups } from "./domain.ts";
+import { CompanyList, JobGroups, JobLinks } from "./domain.ts";
 import { Overview } from "./jobs.ts";
 
-const FORMAT = 8;
+const FORMAT = 9;
 
 export const DATA_DIRECTORY = "data";
 export const SNAPSHOT_DIRECTORY = `${DATA_DIRECTORY}/${FORMAT}`;
@@ -19,6 +19,11 @@ export interface SnapshotFile<A> {
   readonly path: string;
   readonly schema: Schema.Codec<A, unknown>;
 }
+
+export const linksOf = (slug: string) => ({
+  path: `links/${encodeURIComponent(slug)}.json`,
+  schema: JobLinks,
+});
 
 export const FIRST_JOBS = { path: "jobs.json", schema: JobGroups };
 export const FIRST_COMPANIES = { path: "companies.json", schema: CompanyList };
