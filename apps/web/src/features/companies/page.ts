@@ -125,27 +125,21 @@ const CompaniesPageNoDeps = Html.component({
         names: { ...TITLES, q: `“${search.q}”` },
         index: COMPANY_DIRECTORY,
         list: (found) => [
-          Rows(
-            h,
-            "company",
-            found.rows,
-            (row) => row.slug,
-            (row) => [
-              Logo(h, row, 32, reached?.slug === row.slug),
-              h.a
-                .class("title")
-                .on("focus", CompaniesMessage.Reached({ company: row }))
-                .on("pointerdown", CompaniesMessage.Reached({ company: row }))
-                .attr(
-                  "href",
-                  AppRoute.Company.href({ params: { slug: row.slug } })
-                )
-                .children(row.name),
-              h.span.class("about", "soft").children(row.description),
-              h.span.class("status", "soft").children(titled(row.status)),
-              h.span.class("end").children(counted(row.jobs, "role")),
-            ]
-          ),
+          Rows(h, "company", found.rows, (row) => [
+            Logo(h, row, 32, reached?.slug === row.slug).key(row.slug),
+            h.a
+              .class("title")
+              .on("focus", CompaniesMessage.Reached({ company: row }))
+              .on("pointerdown", CompaniesMessage.Reached({ company: row }))
+              .attr(
+                "href",
+                AppRoute.Company.href({ params: { slug: row.slug } })
+              )
+              .children(row.name),
+            h.span.class("about", "soft").children(row.description),
+            h.span.class("status", "soft").children(titled(row.status)),
+            h.span.class("end").children(counted(row.jobs, "role")),
+          ]),
           Pager(h, search.page, found.total, PAGE_SIZE, companyCount, (page) =>
             CompaniesMessage.ClickedPage({ page })
           ),

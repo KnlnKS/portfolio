@@ -36,15 +36,12 @@ export const Rows = <M, A, C extends View.Children<M>>(
   h: Html.H<M>,
   kind: "company" | "job",
   rows: readonly A[],
-  key: (row: A) => string,
   cells: (row: A) => C
 ) =>
   h.ol
     .class("rows")
     .children(
-      rows.map((row) =>
-        h.li.key(key(row)).class("row", `${kind}-row`).children(cells(row))
-      )
+      rows.map((row) => h.li.class("row", `${kind}-row`).children(cells(row)))
     );
 
 export const JobTitle = Html.ref("JobTitle", "a");
@@ -83,72 +80,64 @@ export const JobRows = <M>(
     readonly rows: readonly Postings[];
   }
 ) =>
-  Rows(
-    h,
-    "job",
-    unfolded(rows, opened),
-    ([row]) => row.key,
-    (postings) => {
-      const [row] = postings;
-      const { key, title, requisition } = row;
-      const target = requisition === null ? null : { key, requisition };
-      const action = (list: keyof Prefs) =>
-        target
-          ? (list === "saved" ? onSave : onHide)(target)
-          : onIdentify?.({ key, list });
-      const hidden =
-        target !== null && prefs.hidden.includes(target.requisition);
-      if (hidden && mode === "jobs") {
-        return [
-          h.p
-            .class("undo", "soft")
-            .children(
-              h.span(`Hidden: ${title}`),
-              TextButton(h, "Undo", onHide(target)).ref(JobUndo.at(key))
-            ),
-        ];
-      }
-      const saved = target !== null && prefs.saved.includes(target.requisition);
+  Rows(h, "job", unfolded(rows, opened), (postings) => {
+    const [row] = postings;
+    const { key, title, requisition } = row;
+    const target = requisition === null ? null : { key, requisition };
+    const action = (list: keyof Prefs) =>
+      target
+        ? (list === "saved" ? onSave : onHide)(target)
+        : onIdentify?.({ key, list });
+    const hidden = target !== null && prefs.hidden.includes(target.requisition);
+    if (hidden && mode === "jobs") {
       return [
-        h.div.class("name").children(
-          ExternalLink(h, row.url ?? postingPath(key), title, "title").ref(
-            JobTitle.at(key)
-          ),
-          postings.length > 1
-            ? TextButton(
-                h,
-                `View ${count(postings.length)} postings`,
-                onOpen(key),
-                "postings"
-              )
-            : h.span
-                .class("tips", hidden && "hidden-job")
-                .attr("style", `--buttons: ${mode === "company" ? 1 : 2}`)
-                .children(
-                  live && [
-                    !hidden &&
-                      SaveButton(h, saved, action("saved")).key("save"),
-                    (hidden || (!saved && mode !== "company")) &&
-                      IconToggle(
-                        h,
-                        hidden ? "Unhide" : "Hide",
-                        "hide",
-                        hidden,
-                        action("hidden")
-                      ).key("hide"),
-                  ]
-                )
-        ),
-        h.span
-          .class("where", "soft")
+        h.p
+          .class("undo", "soft")
           .children(
-            [titled(row.workplace), row.location].filter(Boolean).join(" · ")
+            h.span(`Hidden: ${title}`),
+            TextButton(h, "Undo", onHide(target)).ref(JobUndo.at(key))
           ),
-        h.span.class("pay").children(row.salary),
-        h.span.class("age", "soft", "end").children(ago(row.posted, hour)),
       ];
     }
-  );
+    const saved = target !== null && prefs.saved.includes(target.requisition);
+    return [
+      h.div.class("name").children(
+        ExternalLink(h, row.url ?? postingPath(key), title, "title").ref(
+          JobTitle.at(key)
+        ),
+        postings.length > 1
+          ? TextButton(
+              h,
+              `View ${count(postings.length)} postings`,
+              onOpen(key),
+              "postings"
+            )
+          : h.span
+              .class("tips", hidden && "hidden-job")
+              .attr("style", `--buttons: ${mode === "company" ? 1 : 2}`)
+              .children(
+                live && [
+                  !hidden && SaveButton(h, saved, action("saved")).key("save"),
+                  (hidden || (!saved && mode !== "company")) &&
+                    IconToggle(
+                      h,
+                      hidden ? "Unhide" : "Hide",
+                      "hide",
+                      hidden,
+                      action("hidden")
+                    ).key("hide"),
+                ]
+              )
+      ),
+      h.span
+        .class("where", "soft")
+        .children(
+          [titled(row.workplace), row.location].filter(Boolean).join(" · ")
+        ),
+      h.span.class("pay").children(row.salary),
+      h.span.class("age", "soft", "end").children(ago(row.posted, hour)),
+    ];
+  });
 
 export const CompanyGroup = <M, C extends View.Children<M>>(
   h: Html.H<M>,
@@ -169,11 +158,11 @@ export const CompanyGroup = <M, C extends View.Children<M>>(
   },
   children: C
 ) =>
-  h.section
-    .key(company.slug)
-    .class("group")
-    .children(
-      h.header.class("group-head").children(
+  h.section.class("group").children(
+    h.header
+      .key(company.slug)
+      .class("group-head")
+      .children(
         h.h2.class("tips").children(
           h.a
             .attrs({
@@ -191,5 +180,5 @@ export const CompanyGroup = <M, C extends View.Children<M>>(
           "flush"
         )
       ),
-      children
-    );
+    children
+  );
