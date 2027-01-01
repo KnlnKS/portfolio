@@ -32,10 +32,12 @@
 - A menu's filter box takes focus on open only where the pointer is fine, since on a phone it raises the keyboard over the list.
 - A choice nothing matches stays in its menu, dimmed, so the menu keeps its shape as filters change: for senior engineers at $200k and up, 61 of 174 locations are empty, and a menu without them would answer a search for one with "Nothing matches".
 - The result count is a line above the results, which is also the live status: in the search placeholder it vanished on the first keystroke, just when it changes. The sort and toggles share that line, so the filter row has the window's width: at 393px three filters show whole where one and a half did.
-- A tab outlives a deploy, so a posting can be present in the index and absent from the company's newer links. The company page has its own copy.
+- Fetching posting files after a 150 ms pause left titles without links for 383 to 450 ms on the live site. Fetching them on every keystroke instead started 235 requests while typing `software engineer` 55 ms apart with a 130 ms wait for each file. With `/go/<key>` the same input starts none. A tab outlives a deploy, so a redirect whose posting disappeared opens the company. Save and Hide need the requisition, which can survive edits to the title or location.
 - A company chip takes its name from the company's shard: the search names a company only while one of its jobs matches.
 - A company's description reaches the jobs list only when its name or logo is hovered, from its shard (4.6 KB gzip on average): carried in the index, the 3,368 hiring companies' descriptions were 134 KB gzip on a 2.9 MB download, and 1.2 KB brotli on the first page's 4.7 KB. The fetch waits 150 ms, so a sweep down the list asks for the shard of the company the pointer stops on, not of every company it crosses.
-- A keystroke reaches the page in 5 to 11 ms with the index loaded (73,866 jobs), so the list is rendered whole without memoising.
+- For end-to-end timing in Chromium, start at the input or filter click. Wait for the new count, links and controls, decode every result image, then take the task after the next animation frame as the paint estimate. Repeat the same inputs to separate the cost of the first visit to a result from a return.
+- On localhost with a production build and 143,334 jobs, typing `e` 1.7 seconds after load took 66 ms on desktop and 154 ms at 4× CPU (393 × 850). Immediately at load it took 206 and 581 ms. The slowest repeat over 13 text inputs and nine filter changes was 66 ms at 4× CPU.
+- Keeping the page local and serving only logos from production, Remote at 4× CPU had links after 98 ms, decoded images after 160 ms and a paint estimate of 178 ms. In another run, adding Senior to Remote and Engineering had links at 65 ms but images at 306 ms. The 25 groups can ask for logos the browser has never seen.
 
 ## Styles and assets (`ui/`)
 
