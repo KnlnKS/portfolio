@@ -124,6 +124,7 @@ const agreeing = (pay: readonly Pay[]) => {
 
 const isBasePay = ({ kind, label = "" }: Pay) =>
   kind !== "baseOrTarget" &&
+  kind !== "onTarget" &&
   !ON_TARGET.test(label) &&
   !TOTAL.test(label) &&
   (BASE.test(label) || !EXTRA.test(label));
@@ -141,7 +142,7 @@ const payKind = (pay: Pay): Pay => {
     return { ...pay, kind: "onTarget" };
   }
   return pay.kind === "yearly" &&
-    /\btotal (?:earnings\b|cash compensation\b|comp(?:ensation)?(?:\s*:$| (?:of|for this (?:role|position) is)\s*$|\b.*\bbase (?:plus|and|\+) bonus\b))/iu.test(
+    /\btotal (?:earnings\b|cash compensation\b|comp(?:ensation)?(?:\s*:$| (?:is|of|for this (?:role|position) is)\s*$|\b.*\bbase (?:plus|and|\+) bonus\b))/iu.test(
       pay.label ?? ""
     )
     ? { ...pay, kind: "total" }
@@ -166,7 +167,11 @@ const namesIn = (place: Place, depth: number) => {
     .map(wordsOf);
 };
 
-const payAt = (pay: readonly Pay[], place: Place) => {
+const payAt = (
+  pay: readonly Pay[],
+  place: Place,
+  fallback: readonly Pay[] = pay
+) => {
   for (const depth of [DEPTH.city, DEPTH.state, DEPTH.country]) {
     const names = namesIn(place, depth);
     const here = pay.filter(({ label = "" }) => {
@@ -177,7 +182,7 @@ const payAt = (pay: readonly Pay[], place: Place) => {
       return here;
     }
   }
-  return pay;
+  return fallback;
 };
 
 const spanning = (pay: readonly Pay[]): Salary | null => {
@@ -272,16 +277,32 @@ export const postingPay = (
   { pay, casual }: Pick<Posting, "pay" | "casual">,
   title: string,
   description: string
-): readonly Pay[] =>
-  statedOrDescribed(pay, description).map((one) =>
-    one.kind === "hourly" &&
-    (casual ||
-      NAMED_CASUAL.test(title) ||
-      NAMED_CASUAL.test(one.label ?? "") ||
-      DESCRIBED_CASUAL.test(description))
+): readonly Pay[] => {
+  const ranges = statedOrDescribed(pay, description);
+  const includesIncentive =
+    ranges.length > 0 &&
+    /\bsalary range includes (?:the )?on[- ]target incentive compensation\b/iu.test(
+      description
+    );
+  return ranges.map((one) => {
+    if (
+      includesIncentive &&
+      one.kind === "yearly" &&
+      !/\bbase\b(?!\s*\/\s*variable\b)/iu.test(one.label ?? "")
+    ) {
+      return { ...one, kind: "onTarget" };
+    }
+    return one.kind === "hourly" &&
+      (casual ||
+        NAMED_CASUAL.test(title) ||
+        NAMED_CASUAL.test(one.label ?? "") ||
+        DESCRIBED_CASUAL.test(description))
       ? { ...one, kind: "casual" }
-      : one
-  );
+      : one;
+  });
+};
+
+const isTargetRange = (band: Pay) => band.kind === "onTarget";
 
 export const salaryOf = (
   stated: readonly Pay[],
@@ -303,10 +324,21 @@ export const salaryOf = (
       .filter(isAYearsPay)
       .map(payKind)
   );
-  const base = preferring(
-    preferring(pay, ({ currency }) => currencies.includes(currency)),
-    isBasePay
+  const local = preferring(pay, ({ currency }) =>
+    currencies.includes(currency)
   );
+  if (
+    local.length > 1 &&
+    local.some(isTargetRange) &&
+    local.some(
+      (band) => isBasePay(band) && /\bbased hires\b/iu.test(band.label ?? "")
+    )
+  ) {
+    const markets = places.map((place) => payAt(local, place, []));
+    const covered = markets.every((bands) => bands.some(isBasePay));
+    return spanning(markets.flat().filter(covered ? isBasePay : isTargetRange));
+  }
+  const base = preferring(local, isBasePay);
   return spanning(
     base.length > 1 && places.length > 0
       ? places.flatMap((place) => payAt(base, place))
