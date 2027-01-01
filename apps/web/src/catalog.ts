@@ -65,7 +65,7 @@ export class Catalog extends Context.Service<
     readonly jobs: (query: JobQuery) => Effect.Effect<JobGroups, DataError>;
   }
 >()("web/Catalog") {
-  static readonly layerIndex = (started: Effect.Effect<string>) =>
+  static readonly layerIndex = (started?: string) =>
     Layer.effect(
       Catalog,
       Effect.gen(function* layerIndex() {
@@ -82,13 +82,24 @@ export class Catalog extends Context.Service<
         const jobs = yield* open(JOB_INDEX, decodeJobIndex);
         const resolve = resolvePreferences(data);
         const companies = yield* open(COMPANY_DIRECTORY, decodeDirectory);
-        yield* started.pipe(
-          Effect.flatMap((url): Effect.Effect<unknown, DataError> =>
-            url === dataUrl(JOB_INDEX) ? jobs : companies
-          ),
-          Effect.ignore,
-          Effect.forkScoped
-        );
+        const prepare = Effect.gen(function* prepare() {
+          if (started === dataUrl(JOB_INDEX)) {
+            const index = yield* jobs;
+            index.payFloor();
+            index.postedWithin(epochHour(yield* Clock.currentTimeMillis));
+            index.places.reached();
+            yield* Effect.yieldNow;
+            index.companyNameFolded();
+            index.titleFolded();
+          } else {
+            const directory = yield* companies;
+            directory.nameFolded();
+            directory.descriptionFolded();
+          }
+        });
+        if (started) {
+          yield* prepare.pipe(Effect.ignore, Effect.forkScoped);
+        }
         return Catalog.of({
           companies: (query) =>
             Effect.map(companies, (rows) => searchCompanies(rows, query)),

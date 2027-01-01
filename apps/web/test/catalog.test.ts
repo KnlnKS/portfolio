@@ -4,7 +4,7 @@ import { shardLine, shardPath } from "@portfolio/core/ids";
 import { ALL_JOBS, encodeJobIndex, keyOfJob } from "@portfolio/core/jobs";
 import type { IndexedJob } from "@portfolio/core/jobs";
 import { gzip } from "@portfolio/core/snapshot";
-import { Context, Deferred, Effect, Fiber, Layer } from "effect";
+import { Context, Effect, Fiber, Layer } from "effect";
 import { TestClock } from "effect/testing";
 
 import { Catalog, answerable } from "../src/catalog.ts";
@@ -60,7 +60,7 @@ const indexes = Effect.all({
 
 const searching = (
   files: Readonly<Record<string, BodyInit>>,
-  started: Effect.Effect<string> = Effect.never
+  started?: string
 ) => {
   const served = site(files);
   return Effect.map(
@@ -155,15 +155,10 @@ describe("Catalog.layerIndex", () => {
 
   it.effect("opens an index once the loader has started it", () =>
     Effect.gen(function* early() {
-      const started = yield* Deferred.make<string>();
       const { asked, catalog } = yield* searching(
         yield* indexes,
-        Deferred.await(started)
+        dataUrl("companies.bin")
       );
-      yield* Effect.yieldNow;
-      expect(asked).toStrictEqual([]);
-
-      yield* Deferred.succeed(started, dataUrl("companies.bin"));
       yield* Effect.yieldNow;
       expect(asked).toStrictEqual(["companies.bin"]);
 

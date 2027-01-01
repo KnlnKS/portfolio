@@ -13,7 +13,7 @@ const app = (): Plugin => ({
         this.environment.mode === "dev"
           ? JSON.stringify(HYDRATE)
           : `import.meta.ROLLUP_FILE_URL_${this.emitFile({ id: HYDRATE, preserveSignature: "exports-only", type: "chunk" })}`;
-      return `export const url = ${url};\nexport const load = () => import(/* @vite-ignore */ url);`;
+      return `const url = ${url};\nexport const load = () => import(/* @vite-ignore */ url);`;
     },
   },
   name: "app",

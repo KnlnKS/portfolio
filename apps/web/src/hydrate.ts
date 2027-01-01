@@ -23,7 +23,6 @@ const inATaskOfItsOwn = Effect.yieldNow;
 
 export const hydrate = (
   awake: () => void,
-  indexStarted: Promise<string>,
   started: Map<string, Promise<Response>>
 ) => {
   const root = document.querySelector("#app");
@@ -48,7 +47,7 @@ export const hydrate = (
           awake();
         })
       ).pipe(
-        Layer.provide(Catalog.layerIndex(Effect.promise(() => indexStarted))),
+        Layer.provide(Catalog.layerIndex(started.keys().next().value)),
         Layer.provide(Data.layer(startedOr(started, FetchHttpClient.Fetch))),
         Layer.provide(BrowserRouter.layer({ routes: AppRoute })),
         Layer.launch,
