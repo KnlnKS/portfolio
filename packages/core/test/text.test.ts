@@ -45,7 +45,10 @@ describe("markWords", () => {
   it.prop(
     "grades each row by its own text as a whole word, the start of one or, for a word that starts none in any row, a part of one",
     {
-      query: oneTo(3, Schema.Literals(["a", "b", "ab", "ba", "aab", "b2"])),
+      query: oneTo(
+        3,
+        Schema.Literals(["a", "b", "ab", "ba", "aab", "b2", "2", "3a"])
+      ),
       rows: upTo(
         30,
         Schema.Literals([
@@ -57,6 +60,8 @@ describe("markWords", () => {
           "aa b",
           "bab",
           "b2/ab",
+          "3ab aaab",
+          "x2b ab2",
           "(ab)",
         ])
       ),

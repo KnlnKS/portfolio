@@ -1,4 +1,4 @@
-import { load, url } from "virtual:app";
+import { load } from "virtual:app";
 
 const INPUT = [
   "click",
@@ -41,32 +41,11 @@ const answer = () => {
   unanswered?.click();
 };
 
-const touched = new AbortController();
-const touch = () => {
-  touched.abort();
-};
-for (const type of INPUT) {
-  addEventListener(type, touch, {
-    capture: true,
-    passive: true,
-    signal: touched.signal,
-  });
-}
-
-const started = new Map<string, Promise<Response>>();
-const { promise: indexStarted, resolve: announce } =
-  Promise.withResolvers<string>();
 const results = document.querySelector<HTMLElement>("[data-index]");
-const startIndex = () => {
-  const index = results?.dataset.index;
-  if (index) {
-    // @effect-diagnostics-next-line globalFetch:off -- the loader runs before Effect is downloaded
-    const download = fetch(index);
-    started.set(index, download);
-    download.catch(() => started.delete(index));
-    announce(index);
-  }
-};
+const index =
+  results?.ariaBusy === "true" || !navigator.connection?.saveData
+    ? results?.dataset.index
+    : undefined;
 
 const failAsThisScriptWould = () => {
   document
@@ -74,35 +53,23 @@ const failAsThisScriptWould = () => {
     ?.dispatchEvent(new Event("error"));
 };
 
+const pending = new AbortController();
 const hydrate = () => {
-  const loading = load();
-  void loading.then((app) => app.hydrate(answer, indexStarted, started));
-  loading.catch(failAsThisScriptWould);
-};
-
-const link = (to: Partial<HTMLLinkElement>) =>
-  Object.assign(document.createElement("link"), to);
-
-const prefetch = () => {
+  pending.abort();
+  const started = new Map<string, Promise<Response>>();
   const state = document.querySelector<HTMLElement>("#state")?.dataset.src;
-  for (const href of state ? [url, state] : [url]) {
-    document.head.append(link({ href, rel: "prefetch" }));
+  for (const path of [index, state]) {
+    if (!path) {
+      continue;
+    }
+    // @effect-diagnostics-next-line globalFetch:off -- the loader runs before Effect is downloaded
+    const download = fetch(path, { priority: path === index ? "low" : "auto" });
+    started.set(path, download);
+    download.catch(() => started.delete(path));
   }
-};
-
-const preload = () => {
-  document.head.append(
-    link({ as: "script", crossOrigin: "anonymous", href: url, rel: "preload" })
-  );
-};
-
-const hydrateOnInput = () => {
-  touched.signal.addEventListener("abort", hydrate);
-  if (link({}).relList.supports("prefetch")) {
-    requestIdleCallback(prefetch);
-  } else {
-    addEventListener("load", preload);
-  }
+  const loading = load();
+  void loading.then((app) => app.hydrate(answer, index, started));
+  loading.catch(failAsThisScriptWould);
 };
 
 const remembersJobs = () => {
@@ -113,14 +80,14 @@ const remembersJobs = () => {
   }
 };
 
-if (results?.ariaBusy === "true") {
-  startIndex();
-} else if (!navigator.connection?.saveData) {
-  touched.signal.addEventListener("abort", startIndex);
-}
-
-if (location.search || remembersJobs()) {
+if (index || location.search || remembersJobs()) {
   hydrate();
 } else {
-  hydrateOnInput();
+  for (const type of INPUT) {
+    addEventListener(type, hydrate, {
+      capture: true,
+      passive: true,
+      signal: pending.signal,
+    });
+  }
 }

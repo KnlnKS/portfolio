@@ -36,6 +36,7 @@ export const listing = (
   ...others: readonly string[]
 ): JobGroups => ({
   companies: 1,
+  without: {},
   counts: {
     days: {},
     fn: {},

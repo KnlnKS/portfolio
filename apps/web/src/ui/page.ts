@@ -1,10 +1,10 @@
+import type { Counts } from "@portfolio/core/domain";
 import { Schema } from "effect";
 import { AsyncResult } from "effect/reactivity";
 import { Head, UiSchema } from "effect/ui";
 import type { View } from "effect/ui";
 import { Html, HtmlHead, HtmlKeyboard, HtmlSubscription } from "effect/ui/html";
 
-import type { Without } from "../catalog.ts";
 import { dataUrl } from "../data.ts";
 import {
   AppRoute,
@@ -184,9 +184,15 @@ export const FilterBand = Html.component({
   },
 });
 
+const parameters: Readonly<Record<string, string>> = {
+  investors: "inv",
+  places: "loc",
+  workplace: "wp",
+};
+
 export const Results = <
   M,
-  A extends { readonly without: typeof Without.Type },
+  A extends { readonly without: Counts },
   E,
   C extends View.Children<M>,
   S extends View.Children<M>,
@@ -208,8 +214,8 @@ export const Results = <
   const searching = `Searching all ${options.things}…`;
   const loaded = AsyncResult.isSuccess(result) ? result.value : undefined;
   const found = loaded && options.total(loaded) > 0 ? loaded : undefined;
-  const ways = (loaded?.without ?? [])
-    .filter(({ total }) => total > 0)
+  const ways = Object.entries(loaded?.without ?? {})
+    .map(([field, total]) => ({ filter: parameters[field] ?? field, total }))
     .toSorted((one, other) => other.total - one.total);
   const { route } = options;
   const list = AppRoute[route._tag];
@@ -237,7 +243,8 @@ export const Results = <
       ),
       found && options.list(found),
       loaded &&
-        loaded.without.length > 0 &&
+        !found &&
+        filtered(route) &&
         !result.waiting &&
         h.div.class("ways-out").children(
           ways.map(({ filter, total }) =>

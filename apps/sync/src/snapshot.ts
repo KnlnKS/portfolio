@@ -32,6 +32,7 @@ import {
   SNAPSHOT_DIRECTORY,
   gzip,
   logoPath,
+  linksOf,
 } from "@portfolio/core/snapshot";
 import type { SnapshotFile } from "@portfolio/core/snapshot";
 import { byName } from "@portfolio/core/text";
@@ -114,10 +115,6 @@ export const writeSnapshot = Effect.fn("writeSnapshot")(function* writeSnapshot(
   const shards = Map.groupBy(companies, ({ company }) =>
     shardNumber(company.slug)
   );
-  const writeShard = (file: string, lines: string[]) =>
-    gzip(encoder.encode(lines.join(""))).pipe(
-      Effect.flatMap((zipped) => fs.writeFile(path.join(data, file), zipped))
-    );
 
   yield* Effect.forEach(
     [path.join(root, DATA_DIRECTORY), logos],
@@ -131,9 +128,8 @@ export const writeSnapshot = Effect.fn("writeSnapshot")(function* writeSnapshot(
   );
   yield* Effect.forEach(
     Arr.range(0, SHARDS - 1),
-    Effect.fnUntraced(function* writePair(shard) {
+    Effect.fnUntraced(function* writeCompanies(shard) {
       const details: string[] = [];
-      const links: string[] = [];
       const entries = shards.get(shard) ?? [];
       for (const { company, describedBy, first, postings } of entries) {
         const { slug } = company;
@@ -166,10 +162,12 @@ export const writeSnapshot = Effect.fn("writeSnapshot")(function* writeSnapshot(
           jobs: { rows: linked(rows, linkOf), total },
         };
         details.push(shardLine(slug, detail));
-        links.push(shardLine(slug, byKey));
+        yield* writeJson(linksOf(slug), byKey);
       }
-      yield* writeShard(shardFile("companies", shard), details);
-      yield* writeShard(shardFile("links", shard), links);
+      yield* fs.writeFile(
+        path.join(data, shardFile(shard)),
+        yield* gzip(encoder.encode(details.join("")))
+      );
     }),
     { concurrency: FILES_AT_ONCE, discard: true }
   );

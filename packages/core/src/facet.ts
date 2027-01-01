@@ -112,28 +112,56 @@ export const countsIn = <Name extends string>(
 export const passes = ({ passing, codes }: Facet, at: number) =>
   passing === undefined || passing[codes[at] ?? 0] === 1;
 
+type Check = (at: number) => boolean;
+
 export const sift = (
   count: number,
-  keeps: (at: number) => boolean,
-  facets: readonly Facet[],
-  found: (at: number) => void
-) => {
-  const narrowing = facets.filter(({ passing }) => passing !== undefined);
+  filters: Readonly<Record<string, Facet | Check | undefined>>,
+  found: (at: number) => void,
+  keeps?: Check
+): Counts => {
+  const active = Object.entries(filters).flatMap(([name, filter]) => {
+    if (
+      filter === undefined ||
+      (typeof filter !== "function" && !filter.passing)
+    ) {
+      return [];
+    }
+    return [{ name, filter, total: 0 }];
+  });
+  let any = false;
   for (let at = 0; at < count; at += 1) {
-    if (keeps(at)) {
-      let missed: Facet | undefined;
-      let misses = 0;
-      for (const facet of narrowing) {
-        if (!passes(facet, at)) {
-          missed = facet;
-          misses += 1;
-        }
+    if (keeps && !keeps(at)) {
+      continue;
+    }
+    let missed: (typeof active)[number] | undefined;
+    let multiple = false;
+    for (const entry of active) {
+      const { filter } = entry;
+      if (typeof filter === "function" ? filter(at) : passes(filter, at)) {
+        continue;
       }
-      if (misses === 0) {
-        found(at);
-      } else if (misses === 1 && missed) {
-        tally(missed, at);
+      if (missed) {
+        multiple = true;
+        break;
+      }
+      missed = entry;
+    }
+    if (!missed) {
+      any = true;
+      found(at);
+    } else if (!multiple) {
+      missed.total += 1;
+      if (typeof missed.filter !== "function") {
+        tally(missed.filter, at);
       }
     }
   }
+  return any
+    ? {}
+    : Object.fromEntries(
+        active
+          .filter(({ total }) => total > 0)
+          .map(({ name, total }) => [name, total])
+      );
 };

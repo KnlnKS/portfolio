@@ -1,8 +1,8 @@
 import { decodeDirectory, searchCompanies } from "@portfolio/core/companies";
 import type { CompanyQuery } from "@portfolio/core/companies";
-import { epochHour } from "@portfolio/core/domain";
-import type { CompanyList, JobGroups } from "@portfolio/core/domain";
-import { companyOfRequisition } from "@portfolio/core/ids";
+import { epochHour, linked } from "@portfolio/core/domain";
+import type { CompanyList, JobGroups, JobLinks } from "@portfolio/core/domain";
+import { companyOfKey, companyOfRequisition } from "@portfolio/core/ids";
 import { decodeJobIndex, searchJobs } from "@portfolio/core/jobs";
 import type { JobQuery } from "@portfolio/core/jobs";
 import {
@@ -10,8 +10,9 @@ import {
   FIRST_COMPANIES,
   FIRST_JOBS,
   JOB_INDEX,
+  linksOf,
 } from "@portfolio/core/snapshot";
-import { Clock, Context, Effect, Equal, Fiber, Layer, Schema } from "effect";
+import { Clock, Context, Effect, Equal, Fiber, Layer, Schedule } from "effect";
 
 import { cacheSuccess, Data, dataUrl } from "./data.ts";
 import type { DataError } from "./data.ts";
@@ -22,58 +23,45 @@ export const answerable = <Query>(
   unfiltered: Query
 ) => (live || Equal.equals(query, unfiltered) ? query : undefined);
 
-export const Without = Schema.Array(
-  Schema.Struct({ filter: Schema.String, total: Schema.Int })
-);
-
-export const orWithoutEachFilter =
-  <Q extends object, A, E, R>(
-    search: (query: Q) => Effect.Effect<A, E, R>,
-    total: (found: A) => number,
-    unfiltered: Q,
-    fields: Readonly<Record<string, keyof Q>>
-  ) =>
-  (query: Q) =>
-    Effect.gen(function* alternatives() {
-      const found = yield* search(query);
-      const without: { filter: string; total: number }[] = [];
-      if (total(found) === 0) {
-        for (const [filter, field] of Object.entries(fields)) {
-          if (Equal.equals(query[field], unfiltered[field])) {
-            continue;
-          }
-          const relaxed = yield* search({
-            ...query,
-            [field]: unfiltered[field],
-          });
-          without.push({ filter, total: total(relaxed) });
-        }
-      }
-      return { ...found, without };
-    });
-
-const resolvePreferences = (data: Data["Service"]) => {
-  const postings = new Map<string, Map<string, string[]>>();
+const postingLookup = (data: Data["Service"]) => {
+  const postings = new Map<
+    string,
+    { keys: Map<string, string[]>; links: JobLinks }
+  >();
+  const retry = Schedule.exponential("300 millis");
   const keys = (id: string) =>
-    postings.get(companyOfRequisition(id))?.get(id) ?? [];
+    postings.get(companyOfRequisition(id))?.keys.get(id) ?? [];
   const load = (slug: string) =>
-    data.links(slug).pipe(
-      Effect.map((links) =>
-        postings.set(
-          slug,
-          Map.groupBy(
-            Object.keys(links ?? {}),
-            (key) => links?.[key]?.requisition ?? ""
-          )
-        )
-      ),
-      Effect.ignore
+    data.read(linksOf(slug)).pipe(
+      Effect.retry({ schedule: retry, times: 2 }),
+      Effect.map((links) => {
+        postings.set(slug, {
+          links,
+          keys: Map.groupBy(
+            Object.keys(links),
+            (key) => links[key]?.requisition ?? ""
+          ),
+        });
+        return links;
+      }),
+      Effect.orElseSucceed(() => null)
     );
-  return Effect.fnUntraced(function* resolve(query: JobQuery) {
+  const identify = (key: string) => {
+    const slug = companyOfKey(key);
+    const file = postings.get(slug);
+    return Effect.map(
+      file ? Effect.succeed(file.links) : load(slug),
+      (links) => links?.[key]?.requisition ?? null
+    );
+  };
+  const resolve = Effect.fnUntraced(function* resolve(
+    query: JobQuery,
+    companies: ReadonlyMap<string, number>
+  ) {
     const missing = new Set(
       [...query.saved, ...query.hidden]
         .map(companyOfRequisition)
-        .filter((slug) => !postings.has(slug))
+        .filter((slug) => companies.has(slug) && !postings.has(slug))
     );
     if (missing.size) {
       yield* Effect.forEach(missing, load, { concurrency: 6, discard: true });
@@ -84,18 +72,29 @@ const resolvePreferences = (data: Data["Service"]) => {
       hidden: query.hidden.flatMap(keys),
     };
   });
+  const attach = (group: JobGroups["groups"][number]) => {
+    const entry = postings.get(group.company.slug);
+    return entry
+      ? {
+          ...group,
+          rows: linked(group.rows, (key) => entry.links[key] ?? null),
+        }
+      : group;
+  };
+  return { resolve, attach, identify };
 };
 
 export class Catalog extends Context.Service<
   Catalog,
   {
+    readonly identify: (key: string) => Effect.Effect<string | null>;
     readonly companies: (
       query: CompanyQuery
     ) => Effect.Effect<CompanyList, DataError>;
     readonly jobs: (query: JobQuery) => Effect.Effect<JobGroups, DataError>;
   }
 >()("web/Catalog") {
-  static readonly layerIndex = (started: Effect.Effect<string>) =>
+  static readonly layerIndex = (started?: string) =>
     Layer.effect(
       Catalog,
       Effect.gen(function* layerIndex() {
@@ -110,27 +109,45 @@ export class Catalog extends Context.Service<
             )
           );
         const jobs = yield* open(JOB_INDEX, decodeJobIndex);
-        const resolve = resolvePreferences(data);
+        const { resolve, attach, identify } = postingLookup(data);
         const companies = yield* open(COMPANY_DIRECTORY, decodeDirectory);
-        yield* started.pipe(
-          Effect.flatMap((url): Effect.Effect<unknown, DataError> =>
-            url === dataUrl(JOB_INDEX) ? jobs : companies
-          ),
-          Effect.ignore,
-          Effect.forkScoped
-        );
+        const prepare = Effect.gen(function* prepare() {
+          if (started === dataUrl(JOB_INDEX)) {
+            const index = yield* jobs;
+            index.payFloor();
+            index.postedWithin(epochHour(yield* Clock.currentTimeMillis));
+            index.places.reached();
+            yield* Effect.yieldNow;
+            index.companyNameFolded();
+            index.titleFolded();
+          } else {
+            const directory = yield* companies;
+            directory.nameFolded();
+            directory.descriptionFolded();
+          }
+        });
+        if (started) {
+          yield* prepare.pipe(Effect.ignore, Effect.forkScoped);
+        }
         return Catalog.of({
+          identify,
           companies: (query) =>
             Effect.map(companies, (rows) => searchCompanies(rows, query)),
-          jobs: (query) =>
-            Effect.zipWith(
-              query.saved.length || query.hidden.length
-                ? Effect.zip(jobs, resolve(query), { concurrent: true })
-                : Effect.map(jobs, (rows) => [rows, query] as const),
-              Clock.currentTimeMillis,
-              ([rows, filters], now) =>
-                searchJobs(rows, filters, epochHour(now))
-            ),
+          jobs: Effect.fnUntraced(function* search(query) {
+            const rows = yield* jobs;
+            const preferences = query.saved.length + query.hidden.length > 0;
+            const filters = preferences
+              ? yield* resolve(query, rows.companyIndex())
+              : query;
+            const found = searchJobs(
+              rows,
+              filters,
+              epochHour(yield* Clock.currentTimeMillis)
+            );
+            return preferences
+              ? { ...found, groups: found.groups.map(attach) }
+              : found;
+          }),
         });
       })
     );
@@ -139,6 +156,7 @@ export class Catalog extends Context.Service<
     Catalog,
     Effect.map(Data, (data) =>
       Catalog.of({
+        identify: postingLookup(data).identify,
         companies: () => data.read(FIRST_COMPANIES),
         jobs: () => data.read(FIRST_JOBS),
       })

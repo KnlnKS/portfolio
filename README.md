@@ -19,11 +19,11 @@ There is no database. `discover` keeps one record per company in `companies/` (n
 | `jobs.json`, `companies.json` | The unfiltered first pages, for server rendering |
 | `overview.json` | Filter options |
 | `companies/*.bin` | Company records, sharded by slug |
-| `links/*.bin` | Where each company's jobs are posted, sharded the same way |
+| `links/<company>.json` | Posting URLs and requisition IDs for one company |
 
-The Worker renders first pages and company pages from those files and never opens an index. In the browser each index is downloaded once and every search and filter runs locally; the links of the jobs on a page follow, a small file for each company.
+The Worker renders first pages and company pages from those files and never opens an index. The browser downloads the current list’s index once and runs every search and filter locally.
 
-A job links straight to its posting on the company's board; a company lives at `/companies/<company>`.
+A job in search results opens through `/go/<key>`. The Worker reads that employer’s links and redirects to the posting or, if it has closed, to `/companies/<company>`. The browser looks up requisition IDs for Save and Hide so preferences follow the job through edits.
 
 ## Commands
 

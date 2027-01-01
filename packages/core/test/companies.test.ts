@@ -26,6 +26,7 @@ import {
   upTo,
   wordsOf,
   tallied,
+  withoutEach,
 } from "./support.ts";
 
 const Company = Schema.Struct({
@@ -137,6 +138,11 @@ describe("searchCompanies", () => {
         },
         rows: expected.slice(first, first + PAGE_SIZE),
         total: expected.length,
+        without: withoutEach(matching, query, ALL_COMPANIES, [
+          "investors",
+          "q",
+          "status",
+        ]),
       });
     },
     { arbitrary: { runs: 300, size: 130 } }

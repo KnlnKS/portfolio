@@ -1,9 +1,9 @@
-import { ALL_COMPANIES, CompanyQuery } from "@portfolio/core/companies";
+import { CompanyQuery } from "@portfolio/core/companies";
 import { COMPANY_SORTS, CompanyList, STATUSES } from "@portfolio/core/domain";
-import { Effect, Schema } from "effect";
+import { Effect } from "effect";
 import { Query } from "effect/ui";
 
-import { Catalog, Without, orWithoutEachFilter } from "../../catalog.ts";
+import { Catalog } from "../../catalog.ts";
 import { DataError, staleTime } from "../../data.ts";
 import { among, list, sorting } from "../../routes.ts";
 import type { CompaniesRoute } from "../../routes.ts";
@@ -14,17 +14,11 @@ export class SearchCompanies extends Query.Service<SearchCompanies>()(
     args: CompanyQuery.fields,
     error: DataError,
     staleTime,
-    success: Schema.Struct({ ...CompanyList.fields, without: Without }),
+    success: CompanyList,
   }
 ) {
   static readonly layer = this.toLayer(
-    Effect.map(Catalog, ({ companies }) =>
-      orWithoutEachFilter(companies, (found) => found.total, ALL_COMPANIES, {
-        inv: "investors",
-        q: "q",
-        status: "status",
-      })
-    )
+    Effect.map(Catalog, (catalog) => catalog.companies)
   );
 }
 

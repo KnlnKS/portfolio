@@ -30,6 +30,8 @@ const jobFilters = {
 export const COMPANY_FILTERS = Struct.keys(companyFilters);
 export const JOB_FILTERS = Struct.keys(jobFilters);
 
+export const postingPath = (key: string) => `/go/${key}` as const;
+
 export const SITE = "https://portfolio.kunalan-k-subagaran.workers.dev";
 
 export const AppRoute = Route.union({

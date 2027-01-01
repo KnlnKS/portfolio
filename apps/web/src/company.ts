@@ -1,4 +1,4 @@
-import { CompanyDetail, JobLinks } from "@portfolio/core/domain";
+import { CompanyDetail } from "@portfolio/core/domain";
 import { Effect, Schema } from "effect";
 import { AsyncResult } from "effect/reactivity";
 import { Query } from "effect/ui";
@@ -16,23 +16,7 @@ export class GetCompany extends Query.Service<GetCompany>()("GetCompany", {
       Data,
       (data) =>
         ({ slug }) =>
-          data.record("companies", slug, CompanyDetail)
-    )
-  );
-}
-
-export class GetLinks extends Query.Service<GetLinks>()("GetLinks", {
-  args: { slug: Schema.String },
-  error: DataError,
-  staleTime,
-  success: Schema.NullOr(JobLinks),
-}) {
-  static readonly layer = this.toLayer(
-    Effect.map(
-      Data,
-      (data) =>
-        ({ slug }) =>
-          data.links(slug)
+          data.record(slug, CompanyDetail)
     )
   );
 }

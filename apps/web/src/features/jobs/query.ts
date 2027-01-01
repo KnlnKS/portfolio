@@ -8,11 +8,11 @@ import {
   STATUSES,
   WORKPLACES,
 } from "@portfolio/core/domain";
-import { ALL_JOBS, JobQuery, PREF_LISTS } from "@portfolio/core/jobs";
+import { JobQuery, PREF_LISTS } from "@portfolio/core/jobs";
 import { Effect, Schema } from "effect";
-import { Query } from "effect/ui";
+import { Command, Query } from "effect/ui";
 
-import { Catalog, Without, orWithoutEachFilter } from "../../catalog.ts";
+import { Catalog } from "../../catalog.ts";
 import { DataError, staleTime } from "../../data.ts";
 import type { Prefs } from "../../prefs.ts";
 import { among, list, sorting } from "../../routes.ts";
@@ -22,23 +22,23 @@ export class SearchJobs extends Query.Service<SearchJobs>()("SearchJobs", {
   args: JobQuery.fields,
   error: DataError,
   staleTime,
-  success: Schema.Struct({ ...JobGroups.fields, without: Without }),
+  success: JobGroups,
 }) {
   static readonly layer = this.toLayer(
-    Effect.map(Catalog, ({ jobs }) =>
-      orWithoutEachFilter(jobs, (found) => found.jobs, ALL_JOBS, {
-        inv: "investors",
-        q: "q",
-        status: "status",
-        company: "company",
-        days: "days",
-        fn: "fn",
-        level: "level",
-        loc: "places",
-        only: "only",
-        pay: "minSalary",
-        wp: "workplace",
-      })
+    Effect.map(Catalog, (catalog) => catalog.jobs)
+  );
+}
+
+export class IdentifyJob extends Command.Service<IdentifyJob>()("IdentifyJob", {
+  args: { key: Schema.String },
+  success: Schema.NullOr(Schema.String),
+}) {
+  static readonly layer = this.toLayer(
+    Effect.map(
+      Catalog,
+      (catalog) =>
+        ({ key }) =>
+          catalog.identify(key)
     )
   );
 }

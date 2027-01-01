@@ -1,4 +1,4 @@
-import { Effect, Layer, Schema } from "effect";
+import { Effect, Layer, Scheduler, Schema } from "effect";
 import { FetchHttpClient } from "effect/http";
 import { Router } from "effect/ui";
 import { BrowserRouter, HtmlHydrate } from "effect/ui/html";
@@ -12,26 +12,24 @@ const decodeState = Schema.decodeEffect(
   Schema.fromJsonString(Schema.Record(Schema.String, Schema.Unknown))
 );
 
-const readState = (script: HTMLElement) =>
-  script.dataset.src
-    ? download(FetchHttpClient.Fetch, script.dataset.src, (response) =>
-        response.text()
-      )
-    : Effect.succeed(script.textContent);
-
 const inATaskOfItsOwn = Effect.yieldNow;
 
 export const hydrate = (
   awake: () => void,
-  indexStarted: Promise<string>,
+  index: string | undefined,
   started: Map<string, Promise<Response>>
 ) => {
   const root = document.querySelector("#app");
   const script = document.querySelector<HTMLElement>("#state");
+  const send = startedOr(started, FetchHttpClient.Fetch);
   return root && script
     ? Layer.effectDiscard(
         Effect.gen(function* adopt() {
-          const json = yield* readState(script);
+          const json = script.dataset.src
+            ? yield* download(send, script.dataset.src, (response) =>
+                response.text()
+              )
+            : script.textContent;
           const state = yield* decodeState(json);
           yield* inATaskOfItsOwn;
           const app = yield* HtmlHydrate.hydrateEffect(
@@ -39,6 +37,11 @@ export const hydrate = (
             Router.props(AppRoute),
             root,
             state
+          ).pipe(
+            Effect.provideService(
+              Scheduler.Scheduler,
+              new Scheduler.MixedScheduler("sync")
+            )
           );
           yield* app.adopted;
           while (app.model()?.live !== true) {
@@ -48,8 +51,8 @@ export const hydrate = (
           awake();
         })
       ).pipe(
-        Layer.provide(Catalog.layerIndex(Effect.promise(() => indexStarted))),
-        Layer.provide(Data.layer(startedOr(started, FetchHttpClient.Fetch))),
+        Layer.provide(Catalog.layerIndex(index)),
+        Layer.provide(Data.layer(send)),
         Layer.provide(BrowserRouter.layer({ routes: AppRoute })),
         Layer.launch,
         Effect.runFork

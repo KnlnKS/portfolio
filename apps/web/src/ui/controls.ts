@@ -4,65 +4,14 @@ import { Component } from "effect/ui";
 import type { Renderer, View } from "effect/ui";
 import type { Html } from "effect/ui/html";
 import { HtmlCommand } from "effect/ui/html";
-import {
-  ArrowDownUp,
-  ChevronDown,
-  Circle,
-  CircleDot,
-  ExternalLink as ExternalIcon,
-  Eye,
-  EyeOff,
-  Square,
-  SquareCheck,
-  SquareMinus,
-  Star,
-  X,
-} from "lucide";
-import type { IconNode, SVGProps } from "lucide";
 
+import type { ICONS } from "../../icons.ts";
 import { count } from "./format.ts";
-
-const written = (attrs: SVGProps): Record<string, string> =>
-  Object.fromEntries(
-    Object.entries(attrs).flatMap(([name, value]) =>
-      value === undefined ? [] : [[name, `${value}`]]
-    )
-  );
-
-const ICONS = {
-  check: SquareCheck,
-  chevron: ChevronDown,
-  circle: Circle,
-  dot: CircleDot,
-  external: ExternalIcon,
-  eye: Eye,
-  hide: EyeOff,
-  mixed: SquareMinus,
-  sort: ArrowDownUp,
-  star: Star,
-  unchecked: Square,
-  x: X,
-} satisfies Record<string, IconNode>;
 
 type IconName = keyof typeof ICONS;
 
-export const IconSprite = <M>(h: Html.H<M>) =>
-  h.svg
-    .class("sprite")
-    .attr("aria-hidden", "true")
-    .children(
-      Object.entries(ICONS).map(([name, node]) =>
-        h.symbol
-          .attrs({ id: `icon-${name}`, viewBox: "0 0 24 24" })
-          .children(node.map(([tag, attrs]) => h.el(tag).attrs(written(attrs))))
-      )
-    );
-
 export const Icon = <M>(h: Html.H<M>, name: IconName) =>
-  h.svg
-    .class("icon")
-    .attr("aria-hidden", "true")
-    .children(h.use.attr("href", `#icon-${name}`));
+  h.i.class("icon", `icon-${name}`).attr("aria-hidden", "true").children();
 
 export const IconToggle = <M>(
   h: Html.H<M>,
@@ -94,7 +43,7 @@ export const Logo = <M>(
         decoding: "async",
         fetchpriority: "low",
         height: `${size}`,
-        loading: "lazy",
+        loading: size === 24 ? "lazy" : undefined,
         src: `/${logoPath(domain)}`,
         width: `${size}`,
       })
@@ -105,13 +54,13 @@ export const Logo = <M>(
 
 export const ExternalLink = <M>(
   h: Html.H<M>,
-  href: string | null,
+  href: string,
   text: string,
   ...kinds: readonly string[]
 ) =>
   h.a
     .class("external", ...kinds)
-    .attrs({ href: href ?? undefined, rel: "noopener", target: "_blank" })
+    .attrs({ href, rel: "noopener", target: "_blank" })
     .children(h.span(text), Icon(h, "external"));
 
 export const focus = <N extends HTMLElement>(ref: Renderer.Ref<N>) =>
@@ -133,8 +82,11 @@ export const TextButton = <M>(
     .on("click", message)
     .children(text);
 
-export const SaveButton = <M>(h: Html.H<M>, saved: boolean, message: M) =>
-  IconToggle(h, saved ? "Unsave" : "Save", "star", saved, message);
+export const SaveButton = <M>(
+  h: Html.H<M>,
+  saved: boolean,
+  message: M | undefined
+) => IconToggle(h, saved ? "Unsave" : "Save", "star", saved, message);
 
 type Button<M> = ReturnType<Html.H<M>["button"]["class"]>;
 

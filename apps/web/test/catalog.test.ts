@@ -1,13 +1,12 @@
 import { describe, expect, it } from "@effect/vitest";
 import { ALL_COMPANIES, encodeDirectory } from "@portfolio/core/companies";
-import { shardLine, shardPath } from "@portfolio/core/ids";
 import { ALL_JOBS, encodeJobIndex, keyOfJob } from "@portfolio/core/jobs";
 import type { IndexedJob } from "@portfolio/core/jobs";
-import { gzip } from "@portfolio/core/snapshot";
-import { Context, Deferred, Effect, Fiber, Layer } from "effect";
+import { gzip, linksOf } from "@portfolio/core/snapshot";
+import { Context, Effect, Fiber, Layer } from "effect";
 import { TestClock } from "effect/testing";
 
-import { Catalog, answerable, orWithoutEachFilter } from "../src/catalog.ts";
+import { Catalog, answerable } from "../src/catalog.ts";
 import { dataUrl } from "../src/data.ts";
 import { site } from "./support.ts";
 
@@ -60,7 +59,7 @@ const indexes = Effect.all({
 
 const searching = (
   files: Readonly<Record<string, BodyInit>>,
-  started: Effect.Effect<string> = Effect.never
+  started?: string
 ) => {
   const served = site(files);
   return Effect.map(
@@ -69,21 +68,17 @@ const searching = (
   );
 };
 
-const path = shardPath("links", ramp.slug);
+const { path } = linksOf(ramp.slug);
 const query = { ...ALL_JOBS, saved: ["ramp:42"], hidden: ["ramp:87"] };
 const link = (id: string) => ({
   url: `https://a.co/${id}`,
   requisition: `ramp:${id}`,
 });
 const linksFor = (engineer: string, designer: string) =>
-  gzip(
-    new TextEncoder().encode(
-      shardLine(ramp.slug, {
-        [keyOfJob(ramp.slug, job(0, "Engineer"))]: link(engineer),
-        [keyOfJob(ramp.slug, job(0, "Designer"))]: link(designer),
-      })
-    )
-  );
+  JSON.stringify({
+    [keyOfJob(ramp.slug, job(0, "Engineer"))]: link(engineer),
+    [keyOfJob(ramp.slug, job(0, "Designer"))]: link(designer),
+  });
 
 describe("Catalog.layerIndex", () => {
   it.effect("downloads an index on the first search, and only then", () =>
@@ -109,13 +104,53 @@ describe("Catalog.layerIndex", () => {
     })
   );
 
+  it.effect(
+    "reads one employer on Save and remembers the selected posting across searches",
+    () =>
+      Effect.gen(function* save() {
+        const { asked, catalog } = yield* searching({
+          ...(yield* indexes),
+          [path]: linksFor("87", "42"),
+        });
+        const jobs = yield* catalog.jobs({ ...ALL_JOBS, q: "designer" });
+        expect(asked).toStrictEqual(["index.bin"]);
+        const key = jobs.groups[0]?.rows[0]?.[0].key ?? "";
+        const saved = yield* catalog.identify(key);
+        expect(saved).toBe("ramp:42");
+        const selected = yield* catalog.jobs({
+          ...ALL_JOBS,
+          saved: ["ramp:42"],
+          only: "saved",
+        });
+        expect(selected.groups[0]?.rows).toMatchObject([
+          [{ key, ...link("42") }],
+        ]);
+        expect(yield* catalog.identify("ramp-gone")).toBeNull();
+        expect(asked).toStrictEqual(["index.bin", path]);
+      })
+  );
+
+  it.effect("skips saved companies that left the snapshot", () =>
+    Effect.gen(function* closed() {
+      const { asked, catalog } = yield* searching(yield* indexes);
+      const found = yield* catalog.jobs({
+        ...ALL_JOBS,
+        only: "saved",
+        saved: ["closed:42"],
+      });
+      expect(found.jobs).toBe(0);
+      expect(asked).toStrictEqual(["index.bin"]);
+    })
+  );
+
   it.effect("retries a lost link file and reuses it on the next search", () =>
     Effect.gen(function* preferences() {
       const files: Record<string, BodyInit> = { ...(yield* indexes) };
       const { asked, catalog } = yield* searching(files);
+      yield* catalog.jobs(ALL_JOBS);
       const first = yield* Effect.forkChild(catalog.jobs(query));
       yield* TestClock.adjust("1 millis");
-      files[path] = yield* linksFor("87", "42");
+      files[path] = linksFor("87", "42");
       yield* TestClock.adjust("1 second");
       expect((yield* Fiber.join(first)).counts.only).toStrictEqual({
         saved: 1,
@@ -140,9 +175,12 @@ describe("Catalog.layerIndex", () => {
         ] as const) {
           const { catalog } = yield* searching({
             ...(yield* indexes),
-            [path]: yield* linksFor(engineer, designer),
+            [path]: linksFor(engineer, designer),
           });
           const found = yield* catalog.jobs({ ...query, only: "saved" });
+          for (const row of found.groups.flatMap(({ rows }) => rows.flat())) {
+            expect(row.requisition).toBe("ramp:42");
+          }
           expect(
             found.groups
               .flatMap(({ rows }) => rows.flat().map(({ title }) => title))
@@ -155,15 +193,10 @@ describe("Catalog.layerIndex", () => {
 
   it.effect("opens an index once the loader has started it", () =>
     Effect.gen(function* early() {
-      const started = yield* Deferred.make<string>();
       const { asked, catalog } = yield* searching(
         yield* indexes,
-        Deferred.await(started)
+        dataUrl("companies.bin")
       );
-      yield* Effect.yieldNow;
-      expect(asked).toStrictEqual([]);
-
-      yield* Deferred.succeed(started, dataUrl("companies.bin"));
       yield* Effect.yieldNow;
       expect(asked).toStrictEqual(["companies.bin"]);
 
@@ -207,57 +240,4 @@ describe("answerable", () => {
     expect(answerable(false, filtered, ALL_JOBS)).toBeUndefined();
     expect(answerable(true, filtered, ALL_JOBS)).toBe(filtered);
   });
-});
-
-describe("orWithoutEachFilter", () => {
-  const ROLES = [
-    { pay: 100, place: "remote", title: "designer" },
-    { pay: 200, place: "remote", title: "engineer" },
-    { pay: 300, place: "onsite", title: "designer" },
-  ];
-  const ANY = { floor: 0, places: [] as readonly string[], q: "" };
-  const search = orWithoutEachFilter(
-    ({ floor, places, q }: typeof ANY) =>
-      Effect.succeed({
-        roles: ROLES.filter(
-          ({ pay, place, title }) =>
-            pay >= floor &&
-            title.includes(q) &&
-            (places.length === 0 || places.includes(place))
-        ).length,
-      }),
-    ({ roles }) => roles,
-    ANY,
-    { loc: "places", pay: "floor", q: "q" }
-  );
-
-  it.effect(
-    "counts what dropping each filter in use would find, and only when nothing matched",
-    () =>
-      Effect.gen(function* costs() {
-        expect(yield* search({ ...ANY, q: "designer" })).toStrictEqual({
-          roles: 2,
-          without: [],
-        });
-        expect(
-          yield* search({ floor: 200, places: ["remote"], q: "designer" })
-        ).toStrictEqual({
-          roles: 0,
-          without: [
-            { filter: "loc", total: 1 },
-            { filter: "pay", total: 1 },
-            { filter: "q", total: 1 },
-          ],
-        });
-        expect(
-          yield* search({ floor: 400, places: [], q: "designer" })
-        ).toStrictEqual({
-          roles: 0,
-          without: [
-            { filter: "pay", total: 2 },
-            { filter: "q", total: 0 },
-          ],
-        });
-      })
-  );
 });

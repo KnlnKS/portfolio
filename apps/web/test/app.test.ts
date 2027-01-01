@@ -45,7 +45,7 @@ const sharedAs = Effect.fnUntraced(function* sharedAs(company: typeof RAMP) {
     Effect.map(Data, (reads) =>
       Data.of({
         ...reads,
-        record: (_folder, _key, schema) =>
+        record: (_key, schema) =>
           Schema.decodeEffect(schema)(detail).pipe(Effect.orDie),
       })
     )

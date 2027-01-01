@@ -8,10 +8,10 @@ import { site } from "./support.ts";
 
 const Pet = Schema.Struct({ name: Schema.String });
 const PETS = { path: "pets.json", schema: Pet };
-const SHARD = shardPath("companies", "acme-10");
+const SHARD = shardPath("acme-10");
 const NEIGHBOUR =
   Array.from({ length: 2 ** 16 }, (_, n) => `acme-${n}`).find(
-    (key) => key !== "acme-10" && shardPath("companies", key) === SHARD
+    (key) => key !== "acme-10" && shardPath(key) === SHARD
   ) ?? "";
 
 const textOf = (bytes: ArrayBuffer) => new TextDecoder().decode(bytes);
@@ -19,7 +19,7 @@ const textOf = (bytes: ArrayBuffer) => new TextDecoder().decode(bytes);
 const zipped = (text: string) => gzip(new TextEncoder().encode(text));
 
 const pet = (files: Readonly<Record<string, BodyInit>>, key: string) =>
-  Effect.flatMap(Data, (data) => data.record("companies", key, Pet)).pipe(
+  Effect.flatMap(Data, (data) => data.record(key, Pet)).pipe(
     Effect.provide(site(files).layer)
   );
 
