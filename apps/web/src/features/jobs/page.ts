@@ -160,6 +160,28 @@ const set =
   ({ value }: { readonly value: string }) =>
     JobsMessage.ChangedFilter({ name, value });
 
+const jobsAtCompany = (
+  h: Html.H<typeof JobsMessage.Type>,
+  rows: JobGroups["groups"][number]["rows"],
+  hour: number | null,
+  live: boolean,
+  hidden: boolean,
+  opened: readonly string[],
+  prefs: Prefs
+) =>
+  JobRows(h, {
+    hour,
+    live,
+    mode: hidden ? "hidden" : "jobs",
+    onHide: JobsMessage.ToggledHidden,
+    onOpen: (key) => JobsMessage.OpenedPostings({ key }),
+    onSave: JobsMessage.ClickedSave,
+    onIdentify: JobsMessage.Identify,
+    opened,
+    rows,
+    prefs,
+  });
+
 const JobsPageNoDeps = Html.component({
   events: PageEvent,
   message: JobsMessage,
@@ -378,18 +400,15 @@ const JobsPageNoDeps = Html.component({
                   reached: reached?.slug === company.slug,
                 },
                 [
-                  JobRows(h, {
+                  h.lazy(
+                    jobsAtCompany,
+                    rows,
                     hour,
                     live,
-                    mode: search.only === "hidden" ? "hidden" : "jobs",
-                    onHide: JobsMessage.ToggledHidden,
-                    onOpen: (key) => JobsMessage.OpenedPostings({ key }),
-                    onSave: JobsMessage.ClickedSave,
+                    search.only === "hidden",
                     opened,
-                    onIdentify: JobsMessage.Identify,
-                    rows,
-                    prefs,
-                  }),
+                    prefs
+                  ),
                   more > 0 &&
                     TextButton(
                       h,
