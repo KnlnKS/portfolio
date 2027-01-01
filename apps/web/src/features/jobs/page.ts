@@ -131,15 +131,19 @@ const tally = (found: JobGroups) =>
   `${counted(found.jobs, "job")} at ${companyCount(found.companies)}`;
 
 const Held = Schema.Struct({
-  keys: Schema.Array(Schema.String),
+  jobs: Schema.Record(Schema.String, Schema.String),
   visit: Schema.Int,
 });
 
-const heldOn = ({ keys, visit }: typeof Held.Type, now: number) =>
-  visit === now ? keys : [];
+const heldOn = ({ jobs, visit }: typeof Held.Type, now: number) =>
+  visit === now ? jobs : undefined;
 
-const holding = (held: typeof Held.Type, visit: number, key: string) => ({
-  keys: [...new Set([...heldOn(held, visit), key])],
+const holding = (
+  held: typeof Held.Type,
+  visit: number,
+  { key, requisition }: JobTarget
+) => ({
+  jobs: { ...heldOn(held, visit), [key]: requisition },
   visit,
 });
 
@@ -166,12 +170,14 @@ const jobsAtCompany = (
   hour: number | null,
   live: boolean,
   hidden: boolean,
+  held: typeof Held.Type.jobs | undefined,
   opened: readonly string[],
   prefs: Prefs
 ) =>
   JobRows(h, {
     hour,
     live,
+    held,
     mode: hidden ? "hidden" : "jobs",
     onHide: JobsMessage.ToggledHidden,
     onOpen: (key) => JobsMessage.OpenedPostings({ key }),
@@ -220,7 +226,7 @@ const JobsPageNoDeps = Html.component({
             route.search,
             prefs,
             model.shown,
-            heldOn(model.held, visit)
+            Object.keys(heldOn(model.held, visit) ?? {})
           ),
           ALL_JOBS
         ),
@@ -242,7 +248,7 @@ const JobsPageNoDeps = Html.component({
     opened: [],
     shown: {},
     failed: null,
-    held: { keys: [], visit: $.props.visit },
+    held: { jobs: {}, visit: $.props.visit },
   }),
   update: {
     ChangedFilter: ($, { name, value }) =>
@@ -271,16 +277,17 @@ const JobsPageNoDeps = Html.component({
       );
     },
     Unavailable: ($, { visit }) => $.evolve({ failed: visit }),
-    ClickedSave: ($, { key, requisition }) =>
+    ClickedSave: ($, target) =>
       ($.props.route.search.only === "saved"
-        ? $.evolve({ held: holding($.model.held, $.props.visit, key) })
+        ? $.evolve({ held: holding($.model.held, $.props.visit, target) })
         : $
-      ).emit(PageEvent.ToggledSaved({ requisition })),
+      ).emit(PageEvent.ToggledSaved({ requisition: target.requisition })),
     Reached: ($, { company }) => $.emit(PageEvent.ReachedCompany({ company })),
-    ToggledHidden: ($, { key, requisition }) => {
+    ToggledHidden: ($, target) => {
+      const { key, requisition } = target;
       const { prefs, route, visit } = $.props;
       const toggled = $.evolve({
-        held: holding($.model.held, visit, key),
+        held: holding($.model.held, visit, target),
       }).emit(PageEvent.ToggledHidden({ requisition }));
       return route.search.only === "hidden"
         ? toggled
@@ -291,7 +298,7 @@ const JobsPageNoDeps = Html.component({
           );
     },
   },
-  view: (h, { opened, failed }) => {
+  view: (h, { opened, failed, held }) => {
     const { hour, live, prefs, reached, route } = h.props;
     const { search } = route;
     const { about, jobs } = h.queries;
@@ -406,6 +413,7 @@ const JobsPageNoDeps = Html.component({
                     hour,
                     live,
                     search.only === "hidden",
+                    heldOn(held, h.props.visit),
                     opened,
                     prefs
                   ),

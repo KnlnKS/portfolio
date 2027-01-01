@@ -161,13 +161,14 @@ describe("JobsPage", () => {
     "keeps a job hidden a moment ago in the list, with an Undo, until the address changes",
     () =>
       Effect.gen(function* undone() {
-        const scene = yield* opened(true);
+        const scene = yield* opened(true, unlinked(found));
         const hidden = () =>
           scene.current
             .queryInfo()
             .flatMap(({ args, name }) => (name === "jobs" ? [args] : []));
         scene
           .click(HtmlLocator.role("button", { name: "Hide" }))
+          .resolve(IdentifyJob, ID)
           .emitted(PageEvent.ToggledHidden({ requisition: ID }))
           .resolve(HtmlCommand.Focus, { found: true })
           .props((props) => ({

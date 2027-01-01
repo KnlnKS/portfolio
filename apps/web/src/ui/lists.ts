@@ -57,6 +57,7 @@ const unfolded = (rows: readonly Postings[], opened: readonly string[]) =>
 export const JobRows = <M>(
   h: Html.H<M>,
   {
+    held,
     hour,
     live,
     mode,
@@ -68,6 +69,7 @@ export const JobRows = <M>(
     prefs,
     rows,
   }: {
+    readonly held?: Readonly<Record<string, string>> | undefined;
     readonly hour: number | null;
     readonly live: boolean;
     readonly mode: "jobs" | "company" | "hidden";
@@ -82,7 +84,8 @@ export const JobRows = <M>(
 ) =>
   Rows(h, "job", unfolded(rows, opened), (postings) => {
     const [row] = postings;
-    const { key, title, requisition } = row;
+    const { key, title } = row;
+    const requisition = row.requisition ?? held?.[key] ?? null;
     const target = requisition === null ? null : { key, requisition };
     const action = (list: keyof Prefs) =>
       target
