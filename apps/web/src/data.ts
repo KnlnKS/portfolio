@@ -22,7 +22,7 @@ type Send = (url: string, init: RequestInit) => Promise<Response>;
 export const download = <A>(
   sender: Effect.Effect<Send>,
   url: string,
-  read: (response: Response) => Promise<A>
+  read: (response: Response) => A | Promise<A>
 ) =>
   Effect.flatMap(sender, (send) =>
     Effect.tryPromise((signal) => send(url, { signal }).then(read))
@@ -40,7 +40,7 @@ export const startedOr = (
 
 export const dataUrl = (path: string) => `/${SNAPSHOT_DIRECTORY}/${path}`;
 
-const bytes = (response: Response) => response.arrayBuffer();
+const bytes = (response: Response) => response.body ?? new Blob().stream();
 
 export class Data extends Context.Service<
   Data,
@@ -59,7 +59,7 @@ export class Data extends Context.Service<
   static readonly layer = (sender: Effect.Effect<Send>) => {
     const get = <A, B, E>(
       path: string,
-      read: (response: Response) => Promise<A>,
+      read: (response: Response) => A | Promise<A>,
       use: (body: A) => Effect.Effect<B, E>
     ) =>
       download(sender, dataUrl(path), read).pipe(

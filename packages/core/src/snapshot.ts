@@ -30,14 +30,23 @@ export const FIRST_COMPANIES = { path: "companies.json", schema: CompanyList };
 export const OVERVIEW = { path: "overview.json", schema: Overview };
 
 export const piped = (
-  bytes: ArrayBuffer | Uint8Array<ArrayBuffer>,
+  bytes:
+    | ArrayBuffer
+    | Uint8Array<ArrayBuffer>
+    | ReadableStream<Uint8Array<ArrayBuffer>>,
   through: CompressionStream | DecompressionStream
-) => new Response(new Blob([bytes]).stream().pipeThrough(through));
+) => {
+  const source =
+    bytes instanceof ReadableStream ? bytes : new Blob([bytes]).stream();
+  return new Response(source.pipeThrough(through));
+};
 
 export const gzip = (bytes: Uint8Array<ArrayBuffer>) =>
   Effect.promise(() => piped(bytes, new CompressionStream("gzip")).bytes());
 
-export const gunzip = (bytes: ArrayBuffer) =>
+export const gunzip = (
+  bytes: ArrayBuffer | ReadableStream<Uint8Array<ArrayBuffer>>
+) =>
   Effect.tryPromise(() =>
     piped(bytes, new DecompressionStream("gzip")).arrayBuffer()
   );
