@@ -57,14 +57,18 @@ const pending = new AbortController();
 const hydrate = () => {
   pending.abort();
   const started = new Map<string, Promise<Response>>();
-  if (index) {
+  const state = document.querySelector<HTMLElement>("#state")?.dataset.src;
+  for (const path of [index, state]) {
+    if (!path) {
+      continue;
+    }
     // @effect-diagnostics-next-line globalFetch:off -- the loader runs before Effect is downloaded
-    const download = fetch(index);
-    started.set(index, download);
-    download.catch(() => started.delete(index));
+    const download = fetch(path, { priority: path === index ? "low" : "auto" });
+    started.set(path, download);
+    download.catch(() => started.delete(path));
   }
   const loading = load();
-  void loading.then((app) => app.hydrate(answer, started));
+  void loading.then((app) => app.hydrate(answer, index, started));
   loading.catch(failAsThisScriptWould);
 };
 
@@ -76,12 +80,12 @@ const remembersJobs = () => {
   }
 };
 
-if (location.search || remembersJobs()) {
+if (index || location.search || remembersJobs()) {
   hydrate();
 } else {
-  for (const type of index ? [...INPUT, "load"] : INPUT) {
+  for (const type of INPUT) {
     addEventListener(type, hydrate, {
-      capture: type !== "load",
+      capture: true,
       passive: true,
       signal: pending.signal,
     });

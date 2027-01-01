@@ -12,25 +12,24 @@ const decodeState = Schema.decodeEffect(
   Schema.fromJsonString(Schema.Record(Schema.String, Schema.Unknown))
 );
 
-const readState = (script: HTMLElement) =>
-  script.dataset.src
-    ? download(FetchHttpClient.Fetch, script.dataset.src, (response) =>
-        response.text()
-      )
-    : Effect.succeed(script.textContent);
-
 const inATaskOfItsOwn = Effect.yieldNow;
 
 export const hydrate = (
   awake: () => void,
+  index: string | undefined,
   started: Map<string, Promise<Response>>
 ) => {
   const root = document.querySelector("#app");
   const script = document.querySelector<HTMLElement>("#state");
+  const send = startedOr(started, FetchHttpClient.Fetch);
   return root && script
     ? Layer.effectDiscard(
         Effect.gen(function* adopt() {
-          const json = yield* readState(script);
+          const json = script.dataset.src
+            ? yield* download(send, script.dataset.src, (response) =>
+                response.text()
+              )
+            : script.textContent;
           const state = yield* decodeState(json);
           yield* inATaskOfItsOwn;
           const app = yield* HtmlHydrate.hydrateEffect(
@@ -52,8 +51,8 @@ export const hydrate = (
           awake();
         })
       ).pipe(
-        Layer.provide(Catalog.layerIndex(started.keys().next().value)),
-        Layer.provide(Data.layer(startedOr(started, FetchHttpClient.Fetch))),
+        Layer.provide(Catalog.layerIndex(index)),
+        Layer.provide(Data.layer(send)),
         Layer.provide(BrowserRouter.layer({ routes: AppRoute })),
         Layer.launch,
         Effect.runFork
