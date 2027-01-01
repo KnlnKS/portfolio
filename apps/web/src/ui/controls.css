@@ -498,10 +498,6 @@ main:has(.options:popover-open) > .body {
   transform: scale(0.95);
 }
 
-.save[aria-pressed="true"] .icon {
-  fill: currentColor;
-}
-
 @property --tip {
   syntax: "<number>";
   inherits: true;

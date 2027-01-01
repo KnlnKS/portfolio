@@ -12,7 +12,6 @@ import { JobsPage } from "./features/jobs/page.ts";
 import { CurrentHour, RereadHour, hourLayer } from "./hour.ts";
 import { LoadPrefs, NO_PREFS, Prefs, StorePrefs } from "./prefs.ts";
 import { AppRoute, SITE, toggled } from "./routes.ts";
-import { IconSprite } from "./ui/controls.ts";
 import { Missing } from "./ui/page.ts";
 
 const AppMessage = UiSchema.TaggedEnum({
@@ -131,7 +130,6 @@ const AppNoDeps = Html.component({
     const hour = AsyncResult.getOrElse(h.queries.hour, () => null);
 
     return h.div(
-      IconSprite(h),
       h.header
         .class("top")
         .children(

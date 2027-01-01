@@ -2,6 +2,8 @@ import { plugin } from "effect/ui/html/HtmlServerVite";
 import { defineConfig } from "vite";
 import type { Plugin } from "vite";
 
+import { iconStyles } from "./icons.ts";
+
 const APP = "virtual:app";
 const HYDRATE = "/src/hydrate.ts";
 
@@ -20,6 +22,15 @@ const app = (): Plugin => ({
   resolveId: {
     filter: { id: new RegExp(`^${APP}$`, "u") },
     handler: () => `\0${APP}`,
+  },
+});
+
+const icons = (): Plugin => ({
+  name: "icons",
+  enforce: "pre",
+  transform: {
+    filter: { id: /\/src\/styles\.css$/u },
+    handler: (css) => `${css}\n${iconStyles}`,
   },
 });
 
@@ -48,6 +59,7 @@ export default defineConfig({
   build: { modulePreload: false, outDir: "dist/client" },
   plugins: [
     app(),
+    icons(),
     inlineCss(),
     plugin({ entry: "/src/entry.server.ts", serverOutDir: "dist/server" }),
   ],
