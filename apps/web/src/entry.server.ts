@@ -6,6 +6,7 @@ import { document } from "virtual:effect/ui/document";
 import { App } from "./app.ts";
 import { Catalog } from "./catalog.ts";
 import { Data } from "./data.ts";
+import { Posting } from "./posting.ts";
 import { AppRoute } from "./routes.ts";
 import { statusOf } from "./ui/page.ts";
 
@@ -18,12 +19,14 @@ const fromRequestedSite = Effect.zipWith(
   }
 );
 
-export default layerHttp(App, {
+const pages = layerHttp(App, {
   budget: "3 seconds",
   document,
   routes: AppRoute,
   status: (_, rendered) => statusOf(rendered),
-}).pipe(
+});
+
+export default Layer.merge(pages, Posting).pipe(
   Layer.provide(Catalog.layerFirstPage),
   Layer.provide(Data.layer(fromRequestedSite)),
   Layer.provide(HttpRouter.disableLogger)
