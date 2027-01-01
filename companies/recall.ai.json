@@ -1,7 +1,7 @@
 {
   "name": "Recall AI",
   "status": "private",
-  "description": "The API to get recordings, transcripts, and metadata from meetings",
+  "description": "API that turns human conversation into data AI can use",
   "describedBy": "y-combinator",
   "investors": [
     "bessemer",

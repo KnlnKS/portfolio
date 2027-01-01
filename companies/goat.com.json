@@ -1,16 +1,16 @@
 {
   "name": "GOAT",
   "status": "private",
-  "description": "GOAT is a sneaker and modern apparel marketplace.",
-  "describedBy": "initialized",
+  "description": "Platform for the greatest products from the past, present and future.",
+  "describedBy": "y-combinator",
   "investors": [
     "index-ventures",
+    "y-combinator",
     "accel",
     "first-round",
     "initialized",
     "nea",
-    "matrix",
-    "y-combinator"
+    "matrix"
   ],
   "board": {
     "ats": "greenhouse",

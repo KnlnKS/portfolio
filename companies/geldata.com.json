@@ -4,7 +4,8 @@
   "description": "Gel is an open-source database designed to address ergonomic limitations of SQL and relational modeling, without sacrificing type safety or performance.",
   "describedBy": "geldata.com",
   "investors": [
-    "accel"
+    "accel",
+    "pear-vc"
   ],
   "searched": "2026-12-21",
   "override": {

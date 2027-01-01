@@ -5,7 +5,11 @@
   "investors": [
     "redpoint"
   ],
-  "searched": "2026-12-18",
+  "board": {
+    "ats": "careers",
+    "board": "https://www.dragonflydb.io/careers"
+  },
+  "searched": "2027-01-01",
   "override": {
     "fallback": "private",
     "why": "Its site is live as an independent Redis-compatible data store with no acquisition mentioned."

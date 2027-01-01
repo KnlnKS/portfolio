@@ -12,7 +12,6 @@
     "first-round",
     "tiger-global"
   ],
-  "searched": "2026-12-19",
   "override": {
     "board": {
       "ats": "oracle",

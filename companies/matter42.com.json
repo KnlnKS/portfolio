@@ -5,7 +5,11 @@
   "investors": [
     "south-park-commons"
   ],
-  "searched": "2026-12-24",
+  "board": {
+    "ats": "careers",
+    "board": "https://www.matter42.com/careers"
+  },
+  "searched": "2027-01-01",
   "override": {
     "fallback": "private",
     "why": "Its site is live with a 2026 footer and a careers page, and no sale or shutdown is reported."

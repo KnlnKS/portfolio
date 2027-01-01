@@ -1,8 +1,8 @@
 {
   "name": "Million",
   "status": "private",
-  "description": "Million is a research lab that evaluates models on their ability to create.",
-  "describedBy": "million.dev",
+  "description": "Research and data to advance frontier models at creative work",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

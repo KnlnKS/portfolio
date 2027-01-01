@@ -8,5 +8,9 @@
     "y-combinator",
     "coatue"
   ],
-  "searched": "2026-12-18"
+  "board": {
+    "ats": "yc",
+    "board": "onetext"
+  },
+  "searched": "2027-01-01"
 }

@@ -1,8 +1,11 @@
 {
   "name": "Rocket Money",
-  "description": "Rocket Money (formerly Truebill) is a leading personal finance app with the mission to empower people to live their best financial lives. The company offers its members a unique understanding of their finances and a suite of valuable services that save them time and money – ultimately giving their members a leg up on their financial journey. Members can manage subscriptions, lower their bills, build budgets, and automatically set aside money to reach their savings goals.",
+  "status": "acquired",
+  "description": "Personal finance tracker, budget planner and bill reminder app.",
   "describedBy": "accel",
   "investors": [
+    "bessemer",
+    "y-combinator",
     "accel"
   ],
   "searched": "2026-12-21",

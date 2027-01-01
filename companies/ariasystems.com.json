@@ -5,7 +5,11 @@
   "investors": [
     "bain-capital-ventures"
   ],
-  "searched": "2026-12-18",
+  "board": {
+    "ats": "hosted",
+    "board": "careers.jobscore.com/careers/ariasystems"
+  },
+  "searched": "2027-01-01",
   "override": {
     "fallback": "private",
     "why": "Aria announced record Q4 2025 results in 2026, and no sale is reported."

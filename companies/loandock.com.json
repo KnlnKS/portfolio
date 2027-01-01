@@ -1,0 +1,10 @@
+{
+  "name": "Loandock",
+  "status": "private",
+  "description": "Loandock is an AI loan processor. Clara builds and pre-underwrites the file, submits it, works the conditions that come back, and keeps the loan moving 24/7.",
+  "describedBy": "loandock.com",
+  "investors": [
+    "y-combinator"
+  ],
+  "searched": "2027-01-01"
+}

@@ -1,11 +1,12 @@
 {
   "name": "Albedo",
   "slug": "albedo-space",
+  "status": "private",
   "description": "Albedo is the highest resolution satellite imagery commercially available, offering aerial quality imaging from space.",
   "describedBy": "initialized",
   "investors": [
-    "initialized",
-    "y-combinator"
+    "y-combinator",
+    "initialized"
   ],
   "board": {
     "ats": "greenhouse",
