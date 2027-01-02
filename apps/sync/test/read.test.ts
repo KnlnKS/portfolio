@@ -3,6 +3,7 @@ import { Effect, Exit, Fiber, Schema } from "effect";
 import { TestClock } from "effect/testing";
 
 import { Reading } from "../src/board.ts";
+import { Prepared } from "../src/normalize.ts";
 import { Batch, readCompanies } from "../src/read.ts";
 import type { Company } from "../src/read.ts";
 import { combine } from "../src/sync.ts";
@@ -25,6 +26,24 @@ const owner = (name: string, board = "shared"): Company => ({
 });
 
 describe("board readers", () => {
+  it.effect.prop(
+    "keeps unclassified jobs and omits companies with only retail, trades or clinical jobs",
+    { postings: Schema.Array(Prepared) },
+    Effect.fnUntraced(function* publish({ postings }) {
+      const hidden = new Set(["retail", "trades", "clinical"]);
+      const visible = postings.filter(
+        ({ job }) => job.fn === null || !hidden.has(job.fn)
+      );
+      const rows = yield* combine(
+        [owner("one")],
+        [{ asked: [], jobs: { "one.com": postings } }]
+      );
+      expect(rows.map(({ jobs }) => jobs)).toStrictEqual(
+        visible.length ? [visible] : []
+      );
+    })
+  );
+
   it.effect("each hiring system starts even when the others are busy", () =>
     Effect.gen(function* independent() {
       const site = slow(() => Response.json([]));

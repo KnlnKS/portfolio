@@ -26,6 +26,10 @@ export const FUNCTIONS = [
 export const JobFunction = Schema.Literals(FUNCTIONS);
 export type JobFunction = typeof JobFunction.Type;
 
+export const isVisibleFunction = (fn: JobFunction | null) =>
+  fn !== "retail" && fn !== "trades" && fn !== "clinical";
+export const VISIBLE_FUNCTIONS = FUNCTIONS.filter(isVisibleFunction);
+
 export const LEVELS = [
   "intern",
   "junior",

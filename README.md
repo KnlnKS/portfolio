@@ -1,6 +1,6 @@
 # Portfolio
 
-A job board for venture-backed companies. It reads the portfolios of 62 venture firms, finds each company's own job board, and indexes every open role into one fast, searchable list.
+A job board for venture-backed companies. It reads the portfolios of 62 venture firms, finds each company's own job board, and combines open roles into one searchable list.
 
 ## How it works
 
@@ -75,6 +75,8 @@ Workday has two readers, one for wd5 and one for all other clusters. Each runs u
 - **Places**: [GeoNames](https://www.geonames.org/) (CC BY 4.0). `apps/sync/src/places.ts` reads each job's free-text location against it, so every spelling of a city is one place, filed under its state, country and region.
 
 Companies are merged by website domain. An investor lists each as `private`, `public`, `acquired` or `inactive` (shut down), or says nothing. The site lists a company only while it is private, public or acquired and has open jobs; one no investor labels stays off until a person checks it and records a `fallback`. A correction checked by hand goes in the company's record under `override`, which discovery never changes.
+
+Set `override.excluded` to `true` to keep a company out of sync while discovery maintains its record. Other companies sharing its board remain eligible. Sync drops jobs classified as Retail, Trades or Clinical before building the snapshot. Unclassified jobs stay visible. Companies with no remaining jobs disappear from the directory.
 
 A company's page is addressed by its name, or by its domain when another company already has that name. Discovery gives the address once and keeps it through a new name or domain, since job links and saved jobs are built on it too. The record holds it under `slug` when it is not simply the name.
 

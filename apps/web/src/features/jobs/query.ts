@@ -1,11 +1,11 @@
 import {
-  FUNCTIONS,
   JobGroups,
   LEVELS,
   PAY_FLOORS,
   POSTED_DAYS,
   SORTS,
   STATUSES,
+  VISIBLE_FUNCTIONS,
   WORKPLACES,
 } from "@portfolio/core/domain";
 import { JobQuery, PREF_LISTS } from "@portfolio/core/jobs";
@@ -56,7 +56,7 @@ export const toJobQuery = (
 ): JobQuery => ({
   company: search.company ?? "",
   days: stepOf(POSTED_DAYS, search.days),
-  fn: among(FUNCTIONS, search.fn),
+  fn: among(VISIBLE_FUNCTIONS, search.fn),
   held,
   ...prefs,
   investors: list(search.inv),

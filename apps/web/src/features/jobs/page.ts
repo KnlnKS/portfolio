@@ -1,6 +1,5 @@
 import {
   CompanyRef,
-  FUNCTIONS,
   GROUPS_PER_PAGE,
   LEVELS,
   PAGE_SIZE,
@@ -8,6 +7,7 @@ import {
   POSTED_DAYS,
   SORTS,
   STATUSES,
+  VISIBLE_FUNCTIONS,
   WORKPLACES,
 } from "@portfolio/core/domain";
 import type { JobGroups } from "@portfolio/core/domain";
@@ -87,7 +87,7 @@ const choicesOf = <E>(
     counts?.investors
   ),
   wp: named(WORKPLACES, counts?.workplace),
-  fn: named(FUNCTIONS, counts?.fn),
+  fn: named(VISIBLE_FUNCTIONS, counts?.fn),
   level: named(LEVELS, counts?.level),
   pay: flat(PAY, counts?.pay),
   days: flat(POSTED, counts?.days),

@@ -17,7 +17,7 @@ describe("toJobQuery", () => {
         {
           company: "ramp",
           days: "5",
-          fn: "design,astrology,engineering",
+          fn: "design,retail,astrology,clinical,engineering,trades",
           inv: "sequoia,,gv",
           level: "",
           loc: "new-york-ny,,london-uk",

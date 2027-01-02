@@ -1,4 +1,4 @@
-import { epochHour } from "@portfolio/core/domain";
+import { epochHour, isVisibleFunction } from "@portfolio/core/domain";
 import { Clock, Effect } from "effect";
 
 import { countByAts } from "./board.ts";
@@ -33,7 +33,9 @@ export const combine = Effect.fnUntraced(function* combine(
     searched,
     ...company
   } of companies) {
-    const jobs = byDomain.get(company.domain);
+    const jobs = byDomain
+      .get(company.domain)
+      ?.filter(({ job }) => isVisibleFunction(job.fn));
     if (!jobs) {
       return yield* Effect.die(
         `Missing board for ${company.domain}. The snapshot would be incomplete. Fix: rerun the board readers.`
