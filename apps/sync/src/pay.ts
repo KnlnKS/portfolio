@@ -4,7 +4,6 @@ import { usdRate } from "@portfolio/core/salary";
 import type { Salary } from "@portfolio/core/salary";
 
 import type { Pay, Posting } from "./ats/connector.ts";
-import { EARNINGS } from "./ats/stated-pay.ts";
 import { describedPay, explicitBase, SOME_DOLLAR } from "./described-pay.ts";
 import type { Located } from "./places.ts";
 
@@ -33,11 +32,11 @@ const MOST_ALIKE_DIFFER = 2;
 const DOLLARS = ["USD", "CAD", "AUD", "NZD", "SGD", "HKD"];
 const PESO = "MXN";
 const FEWEST_PESOS_A_YEAR = 250_000;
-const FEWEST_THAT_ARE_NO_DOLLARS = 1_000_000;
+const MILLION = 1_000_000;
 const ON_TARGET =
   /\b(?:on[- ]target|ote|target(?:ed)? (?:cash|earnings|variable))\b/iu;
 const TOTAL =
-  /\b(?:ttcc?|total (?:annual|cash|comp\w*|earnings|on|pay|target))\b/iu;
+  /\b(?:tc|ttcc?|total (?:annual|cash|comp\w*|earnings|on|pay|target))\b/iu;
 const EXTRA = /\b(?:bonus|commissions?|equity|sign-?on|variable)\b/iu;
 const BASE = /\b(?:base|salary)\b/iu;
 const NOT_ALL_YEAR = String.raw`(?:part[- ]?time|per[- ]diem|prn|1099|contract(?:or)?(?! (?:manag|admin|specialist|manufact))|seasonal|temp(?:orary)?|on[- ]call|casual|fixed[- ]term|freelance|locums?|substitute)\b`;
@@ -125,6 +124,7 @@ const agreeing = (pay: readonly Pay[]) => {
 const isBasePay = ({ kind, label = "" }: Pay) =>
   kind !== "baseOrTarget" &&
   kind !== "onTarget" &&
+  kind !== "total" &&
   !ON_TARGET.test(label) &&
   !TOTAL.test(label) &&
   (BASE.test(label) || !EXTRA.test(label));
@@ -133,7 +133,7 @@ const isOnTarget = ({ kind, label = "" }: Pay) =>
   kind === "yearly" &&
   ON_TARGET.test(label) &&
   (!/\bbase\b/iu.test(label) ||
-    /\bbase(?: pay| salary)?\s*(?:\+|plus|and) (?:commissions?|variable|bonus)\b/iu.test(
+    /\bbase(?: pay| salary)?\s*(?:\+|plus|and) (?:(?:target |uncapped )?commissions?|variable|bonus)\b/iu.test(
       label
     ));
 
@@ -142,7 +142,7 @@ const payKind = (pay: Pay): Pay => {
     return { ...pay, kind: "onTarget" };
   }
   return pay.kind === "yearly" &&
-    /\btotal (?:earnings\b|cash compensation\b|comp(?:ensation)?(?:\s*:$| (?:is|of|for this (?:role|position) is)\s*$|\b.*\bbase (?:plus|and|\+) bonus\b))/iu.test(
+    /\btc\s*:$|\btotal (?:earnings\b|cash compensation\b|comp(?:ensation)?(?:\s*:$| (?:for this (?:role|position) )?(?:is|of)\s*(?:$|\()|\b.*\bbase (?:plus|and|\+) bonus\b))/iu.test(
       pay.label ?? ""
     )
     ? { ...pay, kind: "total" }
@@ -213,33 +213,55 @@ const moneyOf = (pay: Pay, currencies: readonly string[]) => {
   if (pay.currency === SOME_DOLLAR) {
     return dollarOf(pay, currencies);
   }
+  const [local] = currencies;
+  const koruna =
+    local === "CZK" &&
+    pay.currency === "EUR" &&
+    pay.kind === "yearly" &&
+    pay.min >= MILLION;
+  if (
+    local &&
+    (koruna || pay.describedCurrency === local) &&
+    currencies.every((currency) => currency === local)
+  ) {
+    return local;
+  }
   const isTheirOwn =
-    pay.currency === "USD" &&
-    pay.max >= FEWEST_THAT_ARE_NO_DOLLARS &&
-    !currencies.includes("USD");
-  return (isTheirOwn && currencies[0]) || pay.currency;
+    pay.currency === "USD" && pay.max >= MILLION && !currencies.includes("USD");
+  return (isTheirOwn && local) || pay.currency;
 };
 
 const sameCurrency = (stated: Pay, described: Pay) =>
   stated.currency === described.currency ||
   (described.currency === SOME_DOLLAR && DOLLARS.includes(stated.currency));
 
+const sameAmounts = (stated: Pay, described: Pay, times = 1) =>
+  described.min * times === stated.min && described.max * times === stated.max;
+
 const statedOrDescribed = (stated: readonly Pay[], description: string) => {
-  if (stated.length === 0) {
-    return describedPay(description);
+  const described = describedPay(description);
+  const [band] = stated;
+  if (!band) {
+    return described;
+  }
+  const [written] = described;
+  if (
+    stated.length === 1 &&
+    described.length === 1 &&
+    written &&
+    written.currency !== SOME_DOLLAR &&
+    written.currency !== band.currency &&
+    written.kind === band.kind &&
+    sameAmounts(band, written)
+  ) {
+    return [{ ...band, describedCurrency: written.currency }];
   }
   const annual = /\b(?:brut annuel|annual gross|gross annual)\b/iu.test(
     description
   );
-  if (!annual && !EARNINGS.test(description) && !stated.every(isOnTarget)) {
-    return stated;
-  }
-  const described = describedPay(description);
   const pay = stated.map((one) => {
     const matches = (other: Pay, times = 1) =>
-      other.min * times === one.min &&
-      other.max * times === one.max &&
-      sameCurrency(one, other);
+      sameAmounts(one, other, times) && sameCurrency(one, other);
     if (annual && one.kind === "yearly") {
       const yearly = described.find(
         (other) => other.kind === "yearly" && matches(other, MONTHS_A_YEAR)
@@ -281,7 +303,7 @@ export const postingPay = (
   const ranges = statedOrDescribed(pay, description);
   const includesIncentive =
     ranges.length > 0 &&
-    /\bsalary range includes (?:the )?on[- ]target incentive compensation\b/iu.test(
+    /\b(?:salary range includes (?:the )?on[- ]target incentive compensation|range is indicative of on[- ]target earnings)\b/iu.test(
       description
     );
   return ranges.map((one) => {

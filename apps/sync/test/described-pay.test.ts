@@ -102,6 +102,15 @@ describe("describedPay", () => {
     ]);
   });
 
+  it("distinguishes a yuan range from yen by the code before the shared symbol", () => {
+    expect(
+      ranges(
+        "Base Salary Range: CNY ¥341,000- ¥1,247,000 gross",
+        "Salary: JPY ¥8,000,000 - ¥10,000,000"
+      )
+    ).toStrictEqual(["CNY 341000-1247000", "JPY 8000000-10000000"]);
+  });
+
   it("tells base pay from what commission brings it to, on whichever side of the range it is named", () => {
     expect(
       [

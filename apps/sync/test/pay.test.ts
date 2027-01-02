@@ -1,6 +1,6 @@
 import { describe, expect, it } from "@effect/vitest";
 import type { Place } from "@portfolio/core/places";
-import { formatSalary } from "@portfolio/core/salary";
+import { formatSalary, minimumUsd } from "@portfolio/core/salary";
 import type { Salary } from "@portfolio/core/salary";
 import { Schema } from "effect";
 
@@ -283,6 +283,21 @@ describe("salaryOf", () => {
     expect(shown([{ ...million, max: 999_000 }], "INR")).toBe("$999k–1M");
   });
 
+  it("ranks a seven-figure Czech salary mislabelled as euros in koruna", () => {
+    const pay = postingPay(
+      { pay: [] },
+      "Senior DevOps Engineer",
+      "The base salary range for this position is 1 300 000 - 1 630 000 EUR."
+    );
+    const salary = salaryOf(pay, { currencies: ["CZK"], places: [] });
+    expect(formatSalary(salary)).toBe("CZK 1.3–1.6M");
+    expect(minimumUsd(salary)).toBe(minimumUsd(flat(1_300_000, "CZK")));
+    expect(shown(pay, "CZK", "EUR")).toBe("€1.3–1.6M");
+    expect(shown(pay, "CZK", "PLN")).toBe("€1.3–1.6M");
+    expect(shown(pay)).toBe("€1.3–1.6M");
+    expect(shown([flat(95_000, "EUR")], "CZK")).toBe("€95k");
+  });
+
   it("shows no pay when what a board states in one currency is worth many times what it states in another", () => {
     expect(shown([flat(500_000), flat(100_000, "EUR")])).toBe("$500k");
     expect(shown([flat(800_000), flat(100_000, "EUR")])).toBe("");
@@ -341,6 +356,78 @@ it("keeps the hiring range separate from future earnings and non-guaranteed rate
 });
 
 describe("postingPay", () => {
+  it.each([
+    [
+      "USD",
+      "SGD",
+      200,
+      400,
+      "Salary: S$200,000 to S$400,000 annually",
+      "SGD 200–400k",
+    ],
+    [
+      "EUR",
+      "GBP",
+      96,
+      102,
+      "The base salary is £96,000 – £102,000.",
+      "£96–102k",
+    ],
+    [
+      "USD",
+      "INR",
+      400,
+      600,
+      "4L-6L fixed annual salary + 6 Lakhs of annual incentives",
+      "₹400–600k",
+    ],
+    ["USD", "EUR", 18, 18, "Salary: 1500€/month", "€18k"],
+  ] as const)(
+    "uses the local currency in %s postings that repeat the same range in %s",
+    (currency, local, low, high, description, expected) => {
+      const band = { ...labelled("", low, high), currency };
+      const pay = postingPay({ pay: [band] }, "", description);
+      expect(shown(pay, local, local)).toBe(expected);
+      expect(shown(pay, local, currency)).toBe(shown([band]));
+      expect(shown(pay)).toBe(shown([band]));
+    }
+  );
+
+  it("keeps the stated basis when correcting a currency and requires both endpoints", () => {
+    const band = { ...labelled("OTE", 800, 900), currency: "MXV" };
+    const pay = (range: string) =>
+      postingPay({ pay: [band] }, "", `Compensation Range: ${range}`);
+    expect(shown(pay("MXN 800,000 - MXN 900,000"), "MXN")).toBe(
+      "MXN 800–900k OTE"
+    );
+    expect(shown(pay("MXN 800,000 - MXN 950,000"), "MXN")).toBe(
+      "MXV 800–900k OTE"
+    );
+    expect(shown(pay("MXN 750,000 - MXN 900,000"), "MXN")).toBe(
+      "MXV 800–900k OTE"
+    );
+    expect(shown(pay("$800,000 - $900,000"), "MXN")).toBe("MXV 800–900k OTE");
+  });
+
+  it("keeps both markets when the text repeats one range in another currency", () => {
+    const band = labelled("USA", 120, 160);
+    const canada = { ...labelled("Canada", 150, 190), currency: "CAD" };
+    const pay = postingPay(
+      { pay: [band, canada] },
+      "",
+      "Base salary: CA$120,000–CA$160,000"
+    );
+    expect(shown(pay, "USD")).toBe("$120–160k");
+    expect(shown(pay, "CAD")).toBe("CA$150–190k");
+  });
+
+  it("keeps the city with a range labelled as total compensation", () => {
+    const pay = driverPay(
+      "New York: $190k–$220k total compensation\nDenver: $150k–$180k total compensation"
+    );
+    expect(shownAt(pay, [DENVER], "USD")).toBe("$150–180k total");
+  });
+
   it.each([
     [
       "Base salary and uncapped commission for an expected OTE of $94,500 - $105,000.",
@@ -431,6 +518,28 @@ describe("postingPay", () => {
 });
 
 it.each([
+  [
+    "Annual OTE: $440,000–$500,000 (base salary + target commissions), plus RSUs.",
+    "$440–500k OTE",
+  ],
+  [
+    "Pay range: $420,800 - $476,000\n* Range is indicative of On Target Earnings (OTE) and includes both base pay and commission.",
+    "$420–476k OTE",
+  ],
+  ["£360k+ total compensation, split between cash and equity.", "£360k total"],
+  [
+    "Total compensation for this role of £360k+ (choose your cash and equity split)",
+    "£360k total",
+  ],
+  [
+    "The total compensation range in Palo Alto is roughly $450k to $725k USD, comprised of both base salary and equity.",
+    "$450–725k total",
+  ],
+  ["Compensation\nTC: $400k-$1m+", "$400k–1M total"],
+  [
+    "Total compensation for this role is market competitive, including a target base annual salary range of $100,000-$150,000, plus bonus.",
+    "$100–150k",
+  ],
   [
     "High income potential with total earnings ranging from $450,000 - $950,000 annually",
     "$450–950k total",

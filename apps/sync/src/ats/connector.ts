@@ -85,6 +85,7 @@ export const locatedAt = (
 
 export const Pay = Schema.Struct({
   ...Salary.fields,
+  describedCurrency: Schema.optionalKey(Schema.String),
   label: Schema.optionalKey(Schema.String),
 });
 export type Pay = typeof Pay.Type;

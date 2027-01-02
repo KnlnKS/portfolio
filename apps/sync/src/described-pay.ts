@@ -6,7 +6,7 @@ import { EARNINGS, written } from "./ats/stated-pay.ts";
 export const SOME_DOLLAR = "$";
 
 const CODES = CONVERTIBLE.join("|");
-const SIGN = String.raw`(?:(?:USD|CAD|AUD|NZD|SGD|MXN)\s?\$|(?:US|CA|AU|C|A|S)?\$|[€£₹¥₩₡]|zł|kr|(?:${CODES})\b)`;
+const SIGN = String.raw`(?:(?:USD|CAD|AUD|NZD|SGD|MXN)\s?\$|(?:CNY|JPY)\s?¥|(?:US|CA|AU|C|A|S)?\$|[€£₹¥₩₡]|zł|kr|(?:${CODES})\b)`;
 const SIGN_AFTER = String.raw`(?:(?:${CODES})\b|[€£]|zł|\$(?!\s?\d))`;
 const PERIOD =
   "[Hh]our|[Hh]r|[Dd]ay|[Ww]eek|[Mm]onth|[Yy]ear|[Yy]r|[Aa]nnum|[Aa]nnual";
@@ -41,7 +41,7 @@ const FIGURE = new RegExp(
   ].join(""),
   "gu"
 );
-const DOLLAR_CODE = /^[A-Z]{3}(?=\s?\$)/u;
+const CODE_BEFORE_SYMBOL = /^[A-Z]{3}(?=\s?[$¥])/u;
 const CODE = /^[A-Z]{3}$/u;
 
 const OF_PAY =
@@ -112,13 +112,10 @@ const signed = ({
 
 const codeOf = ({ code, sign = "" }: Groups, lastCode: string | undefined) =>
   code ??
-  DOLLAR_CODE.exec(sign)?.[0] ??
+  CODE_BEFORE_SYMBOL.exec(sign)?.[0] ??
   (sign === SOME_DOLLAR ? lastCode : undefined);
 
 const labelled = (named: string, rest: string) => {
-  if (/^\.\s+(?:the|this) range represents total compensation\b/iu.test(rest)) {
-    return "Total compensation:";
-  }
   if (/\bcommission for (?:an? )?(?:expected )?ote of\s*$/iu.test(named)) {
     return "OTE";
   }
@@ -141,7 +138,15 @@ const withBasis = (pay: Pay, named: string, rest: string): Pay => {
       };
     }
   }
-  return { ...pay, label: labelled(named, rest) };
+  const label = labelled(named, rest);
+  const total =
+    /\btotal compensation$/iu.test(named) ||
+    /^(?:\.\s+(?:the|this) range represents total compensation|, comprised of (?:both )?base salary and equity)\b/iu.test(
+      rest
+    );
+  return pay.kind === "yearly" && total
+    ? { ...pay, kind: "total", label }
+    : { ...pay, label };
 };
 
 const read = (groups: Groups, code: string | undefined, label: string) => {
@@ -252,7 +257,16 @@ export const explicitBase = ({ label = "" }: Pay) =>
   /\b(?:annual salary|base (?:pay|salary))\b/iu.test(label) &&
   !EARNINGS.test(label);
 
-export const describedPay = (description: string) => {
+const LAKH = 100_000;
+const FIXED_IN_LAKHS =
+  /\b(\d+(?:\.\d+)?)L\s*[-–]\s*(\d+(?:\.\d+)?)L fixed annual salary\b/giu;
+
+export const describedPay = (text: string) => {
+  const description = text.replaceAll(
+    FIXED_IN_LAKHS,
+    (_, low: string, high: string) =>
+      `Fixed annual salary: INR ${Number(low) * LAKH}–${Number(high) * LAKH}`
+  );
   if (!HAS_MONEY.test(description)) {
     return [];
   }
