@@ -20,7 +20,14 @@ import {
   strings,
   uncode,
 } from "./table.ts";
-import { byName, foldable, foldedRows, lazy, markWords } from "./text.ts";
+import {
+  byName,
+  foldable,
+  foldedRows,
+  latest,
+  lazy,
+  markWords,
+} from "./text.ts";
 
 export const CompanyQuery = Schema.Struct({
   investors: Schema.Array(Schema.String),
@@ -76,6 +83,8 @@ export const decodeDirectory = (buffer: ArrayBuffer) => {
   const table = decodeTable(buffer, DirectoryMeta);
   const name = strings(table, "name");
   const description = strings(table, "description");
+  const nameFolded = foldedRows(name);
+  const descriptionFolded = foldedRows(description);
   const newestHour = numbers(table, "newestHour");
   const inOrder = (compare: (a: number, b: number) => number) =>
     lazy(() =>
@@ -85,13 +94,13 @@ export const decodeDirectory = (buffer: ArrayBuffer) => {
     backers: listsFrom(table, "investors"),
     count: name.count,
     description,
-    descriptionFolded: foldedRows(description),
+    descriptionFolded,
     domain: strings(table, "domain"),
     jobs: numbers(table, "jobs"),
     logo: numbers(table, "logo"),
     meta: table.meta,
     name,
-    nameFolded: foldedRows(name),
+    nameFolded,
     newestHour,
     orders: {
       jobs: inOrder((a, b) => a - b),
@@ -100,6 +109,14 @@ export const decodeDirectory = (buffer: ArrayBuffer) => {
     },
     slug: strings(table, "slug"),
     status: numbers(table, "status"),
+    words: latest((q: string) =>
+      q
+        ? markWords(q, {
+            names: nameFolded(),
+            descriptions: descriptionFolded(),
+          })
+        : []
+    ),
   };
 };
 
@@ -120,12 +137,7 @@ export const searchCompanies = (
   directory: Directory,
   query: CompanyQuery
 ): CompanyList => {
-  const words = query.q
-    ? markWords(query.q, {
-        names: directory.nameFolded(),
-        descriptions: directory.descriptionFolded(),
-      })
-    : [];
+  const words = directory.words(query.q);
   const { backers, count, meta, orders } = directory;
   const facets = {
     investors: backedBy(

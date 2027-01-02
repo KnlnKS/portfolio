@@ -421,6 +421,27 @@ const expectSearched = (
 };
 
 describe("searchJobs", () => {
+  it("reuses only the current text matches across sorts and filters", () => {
+    const jobs = [
+      { ...placedJob([]), title: "Product Designer" },
+      { ...placedJob([]), title: "Engineer" },
+    ];
+    const index = decodeJobIndex(
+      encodeJobIndex({ companies, investors, jobs }).buffer
+    );
+    const query = { ...ALL_JOBS, q: "product designer" };
+    const cached = index.matches(query.q);
+    const phrase = cached.phrase();
+    expect(searchJobs(index, { ...query, sort: "relevance" }, 0).jobs).toBe(1);
+    expect(searchJobs(index, { ...query, workplace: ["remote"] }, 0).jobs).toBe(
+      0
+    );
+    expect(index.matches(query.q).words).toBe(cached.words);
+    expect(index.matches(query.q).phrase()).toBe(phrase);
+    expect(searchJobs(index, ALL_JOBS, 0).jobs).toBe(2);
+    expect(index.matches(query.q).words).not.toBe(cached.words);
+  });
+
   it.prop(
     "answers any query as a plain filter over the jobs would, grouped by company in the order asked for, counting what each menu choice would leave",
     {

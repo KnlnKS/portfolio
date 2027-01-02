@@ -245,6 +245,8 @@ export const decodeJobIndex = (buffer: ArrayBuffer) => {
   const table = decodeTable(buffer, Overview);
   const title = strings(table, "title");
   const companyName = strings(table, "companyName");
+  const companyNameFolded = foldedRows(companyName);
+  const titleFolded = foldedRows(title);
   const companySlug = strings(table, "companySlug");
   const salary = numbers(table, "salary");
   const minima = numbers(table, "salaryMinimum");
@@ -271,7 +273,7 @@ export const decodeJobIndex = (buffer: ArrayBuffer) => {
     ),
     backers: listsFrom(table, "investors"),
     companyName,
-    companyNameFolded: foldedRows(companyName),
+    companyNameFolded,
     companyLogo: numbers(table, "companyLogo"),
     companySlug,
     companyStatus: numbers(table, "companyStatus"),
@@ -279,6 +281,17 @@ export const decodeJobIndex = (buffer: ArrayBuffer) => {
     fn: numbers(table, "fn"),
     level: numbers(table, "level"),
     location: numbers(table, "location"),
+    matches: latest((q: string) => {
+      const words = q
+        ? markWords(q, { names: companyNameFolded(), titles: titleFolded() })
+        : [];
+      return {
+        words,
+        phrase: lazy(() =>
+          words.length > 1 ? markPhrase(titleFolded(), q) : undefined
+        ),
+      };
+    }),
     meta: table.meta,
     payFloor: lazy(() => {
       const reached = new Uint8Array(salary.length);
@@ -299,7 +312,7 @@ export const decodeJobIndex = (buffer: ArrayBuffer) => {
     salary,
     salaryLabel: strings(table, "salaryLabel"),
     title,
-    titleFolded: foldedRows(title),
+    titleFolded,
     variant: numbers(table, "variant"),
     workplace: numbers(table, "workplace"),
   };
@@ -397,12 +410,7 @@ const rowsFor = (index: JobIndex, keys: readonly string[]) => {
   return rows;
 };
 
-const wordsIn = (index: JobIndex, query: JobQuery) =>
-  markWords(query.q, {
-    names: index.companyNameFolded(),
-    titles: index.titleFolded(),
-  });
-type Words = ReturnType<typeof wordsIn>;
+type Matches = ReturnType<JobIndex["matches"]>;
 
 type Score = (at: number) => number;
 
@@ -411,17 +419,17 @@ const RANK = 2 ** 20;
 const scoreFor = (
   index: JobIndex,
   query: JobQuery,
-  words: Words
+  matches: Matches
 ): Score | undefined => {
   if (query.sort === "salary") {
     return index.minimum;
   }
+  const { words } = matches;
   if (query.sort === "newest" || words.length === 0) {
     return undefined;
   }
   const { offsets } = index.title;
-  const phrase =
-    words.length > 1 ? markPhrase(index.titleFolded(), query.q) : undefined;
+  const phrase = matches.phrase();
   return (at) => {
     let whole = 1;
     for (const { titles } of words) {
@@ -441,7 +449,7 @@ const scoreFor = (
 const filterLists = (
   index: JobIndex,
   query: JobQuery,
-  words: Words,
+  words: Matches["words"],
   facets: readonly Facet[]
 ) => {
   const owner = query.company
@@ -495,7 +503,7 @@ const filterLists = (
 const matched = (
   index: JobIndex,
   query: JobQuery,
-  words: Words,
+  matches: Matches,
   { ofCompanies, ofJobs }: ReturnType<typeof facetsOf>
 ) => {
   const perJob = Object.values(ofJobs);
@@ -507,9 +515,14 @@ const matched = (
   const totals = new Uint32Array(companies);
   const best = new Uint32Array(companies);
   const highest = new Float64Array(companies);
-  const score = scoreFor(index, query, words);
+  const score = scoreFor(index, query, matches);
   const facets = [...perJob, ...perCompany];
-  const { keeps, only, filters } = filterLists(index, query, words, facets);
+  const { keeps, only, filters } = filterLists(
+    index,
+    query,
+    matches.words,
+    facets
+  );
   let found = 0;
   const without = sift(
     index.count,
@@ -597,12 +610,11 @@ export const searchJobs = (
   query: JobQuery,
   hour: number
 ): JobGroups => {
-  const words = query.q ? wordsIn(index, query) : [];
   const facets = facetsOf(index, query, hour);
   const { hiring, found, compare, rows, only, without } = matched(
     index,
     query,
-    words,
+    index.matches(query.q),
     facets
   );
   const first = Math.max(0, query.page - 1) * GROUPS_PER_PAGE;

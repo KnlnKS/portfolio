@@ -79,6 +79,33 @@ const matches = (company: CompanyRow, query: CompanyQuery) => {
 };
 
 describe("searchCompanies", () => {
+  it("reuses only the current text matches across status changes", () => {
+    const row = listed(
+      {
+        backers: [],
+        description: "Spend management",
+        jobs: 1,
+        logo: false,
+        newestHour: 0,
+        status: "private",
+        words: ["Ramp"],
+      },
+      0
+    );
+    const directory = decodeDirectory(encodeDirectory(investors, [row]).buffer);
+    const query = { ...ALL_COMPANIES, q: "ramp spend" };
+    const words = directory.words(query.q);
+    expect(searchCompanies(directory, query).rows).toHaveLength(1);
+    expect(
+      searchCompanies(directory, { ...query, status: ["public"] }).rows
+    ).toHaveLength(0);
+    expect(directory.words(query.q)).toBe(words);
+    expect(
+      searchCompanies(directory, { ...query, q: "analytics" }).rows
+    ).toHaveLength(0);
+    expect(directory.words(query.q)).not.toBe(words);
+  });
+
   it.prop(
     "matches words across names and descriptions, ranking names first unless sorted explicitly and counting each filter",
     {

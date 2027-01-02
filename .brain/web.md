@@ -26,6 +26,7 @@
 
 ## Lists (`features/jobs/page.ts`, `ui/`)
 
+- Each decoded index keeps matches for the last search text. Filters, sort, counts and pagination still run for each query. In Chromium at 4× CPU on 127,761 jobs on 2 January 2027, varying those controls took 14.65 ms per search against 18.20 for “engineer”, 5.33 against 9.47 for “product designer” and 7.33 against 21.67 for “senior software engineer”. Changing the text each time took 12.46 against 12.59 ms. Company searches took 0.61 against 0.72 ms. These are medians across three runs of nine timed batches after three warmups.
 - Until the app is live a row has no Save or Hide button and a menu no choices. This cut the first jobs page from 1,846 elements to 974. `--buttons` reserves the width so the titles stay put.
 - A menu opened before it has choices stays hidden until they arrive: empty, its panel flashed for the 0.2 s a mid-range phone takes to wake.
 - Hiding a job leaves an Undo line in its place and holds every row still until the address changes: one mis-click used to cost the row.
