@@ -249,7 +249,6 @@
   }
 }
 
-.settings .on > .icon-button,
 .settings .icon-button[aria-pressed="true"] {
   background: var(--blue);
   color: var(--on-blue);

@@ -124,7 +124,7 @@ const TITLES = {
 const SORT_NAMES = {
   newest: "Newest first",
   relevance: "Most relevant first",
-  salary: "Highest minimum salary",
+  salary: "Highest min salary",
 } as const;
 
 const tally = (found: JobGroups) =>
