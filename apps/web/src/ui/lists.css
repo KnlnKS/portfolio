@@ -238,7 +238,7 @@
 }
 
 .name .hidden-job {
-  justify-content: flex-end;
+  min-width: var(--icon);
 }
 
 .row [aria-pressed="true"],
@@ -270,7 +270,7 @@
     --gap: var(--space-4);
   }
 
-  .name .tips,
+  .name .tips:not(.hidden-job),
   .name .postings {
     margin-left: auto;
   }
