@@ -25,7 +25,7 @@ const attended = (days: string) =>
 const NOT_A_MIX = String.raw`(?!,?:? (?:(?:that|which) (?:blend|bridge|combine|mix|sit|span)|(?:blend|bridg|combin|spann)ing|at the (?:seam|intersection)|across|equal|half|part |split))`;
 
 const ELSEWHERE = String.raw`(?:fully |100% )?(?:remote|hybrid)`;
-const EITHER = String.raw`${ELSEWHERE}(?:(?:,? (?:or|nor|and|&) | ?/ ?)${ELSEWHERE})?`;
+const EITHER = String.raw`${ELSEWHERE}(?:(?:,? (?:or|nor|and(?:/or)?|&) | ?/ ?)${ELSEWHERE})?`;
 const NOT_THIS_JOB = new RegExp(
   [
     String.raw`\b(?:not|never|no|non)[- ](?:a |an |considering |eligible for |offer(?:ing)? )?${EITHER}\b`,
@@ -70,6 +70,7 @@ const SAID: Phrases = [
     "onsite",
     [
       String.raw`#li[-_ ]?onsite\b`,
+      String.raw`\b${ROLE} requires ${SITE} work\b`,
       String.raw`\b${SITE} ${ROLE}\b`,
       String.raw`\b(?:five|5|full[- ]time) days (?:a|per|each) week\b`,
       String.raw`\b5 days ?/ ?week\b`,

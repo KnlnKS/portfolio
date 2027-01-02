@@ -57,7 +57,84 @@ const placesOf = (title: string, ...names: readonly string[]) =>
     ).places.map((place) => place.join(" › "))
   );
 
+it.each([
+  ["JR-0105374", "JR-0105374"],
+  ["JR-0105374-2", "JR-0105374"],
+  ["JR10038178-1", "JR10038178"],
+  ["R3406-26-1", "R3406-26"],
+  ["JR_02341-2", "JR_02341"],
+  ["202612-131520-1", "202612-131520"],
+])(
+  "keeps the same Workday identity from a cached path ending %s through a refresh",
+  (suffix, requisition) => {
+    const id = `/job/Reston/Engineer_${suffix}`;
+    const url = `https://workday.wd5.myworkdayjobs.com/Workday${id}`;
+    const cached = normalized({ id, url });
+    const fresh = normalized({ id, url, requisition });
+    expect(cached?.requisition).toBe(fresh?.requisition);
+    expect(normalized({ id, url, requisition: "custom" })?.requisition).toBe(
+      "custom"
+    );
+  }
+);
+
 describe("placed", () => {
+  it.each([
+    [
+      "Major Account Executive, Toronto",
+      "A seller based in Toronto with established relationships.",
+      "Toronto",
+    ],
+    [
+      "Account Executive (Financial Services - Toronto)",
+      "As our Executive for Financial Services in Toronto, you'll launch our market.",
+      "Toronto",
+    ],
+    [
+      "APAC Vendor Lead, Ads - Sydney",
+      "This role is based in Sydney.",
+      "Sydney",
+    ],
+    ["Sales Manager - London", "Our headquarters are in London.", undefined],
+  ])(
+    "only replaces a conflicting feed when the job confirms its title location in %s",
+    (title, description, city) => {
+      expect(
+        prepare(
+          [
+            posted({
+              title,
+              description,
+              locations: [unaddressed("United States")],
+            }),
+          ],
+          0
+        )[0]?.seat
+      ).toEqual(city ? [unaddressed(city)] : []);
+    }
+  );
+  it("uses a workplace-qualified city when the board omits it", () => {
+    expect(placesOf("Engineer (Hybrid, Bangalore)")).toEqual(["Bangalore"]);
+  });
+  it("keeps both offices on the same requisition for separate local pay bands", () => {
+    const jobs = prepare(
+      [
+        posted({
+          title: "Lead (Berlin or New York)",
+          description: "Based in Berlin (or New York) · Hybrid",
+          locations: [unaddressed("Berlin")],
+        }),
+      ],
+      0
+    );
+    expect(
+      jobs.map(({ locations, job }) => [locations[0]?.name, job.requisition])
+    ).toEqual([
+      ["Berlin", "1"],
+      ["New York", "1"],
+    ]);
+  });
+
   it("pairs each city with its own arrangement when the feed names only one", () => {
     const jobs = prepare(
       [

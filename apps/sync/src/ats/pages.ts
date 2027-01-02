@@ -3,7 +3,13 @@ import { load } from "cheerio";
 import { Effect } from "effect";
 import { decodeHTML } from "entities";
 
-import { SentAgainAfter, fetchPage, isRefusal, missing } from "../http.ts";
+import {
+  SentAgainAfter,
+  broken,
+  fetchPage,
+  isRefusal,
+  missing,
+} from "../http.ts";
 import { incremental, unaddressed } from "./connector.ts";
 import type { Ats, Page, Posting } from "./connector.ts";
 import { asHtml, jobPostingsIn, stated } from "./structured.ts";
@@ -107,8 +113,17 @@ const nextAfter = (page: Page, listing: URL, number: number) =>
     );
   });
 
+const INTERSTITIAL =
+  /<title>\s*(?:one moment, please|just a moment)\.{0,3}\s*<\/title>/iu;
+
 const readPage = (url: string) =>
-  fetchPage(url).pipe(Effect.provideService(SentAgainAfter, "5 seconds"));
+  fetchPage(url).pipe(
+    Effect.provideService(SentAgainAfter, "5 seconds"),
+    Effect.filterOrFail(
+      (page) => !INTERSTITIAL.test(page.html.slice(0, 4096)),
+      () => broken(url, "Received an interstitial instead of a jobs page")
+    )
+  );
 
 export const pagesOf = Effect.fnUntraced(function* pagesOf(url: string) {
   const first = yield* readPage(url);

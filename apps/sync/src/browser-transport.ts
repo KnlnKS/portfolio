@@ -47,30 +47,32 @@ const transport = <E>(
     )
   );
 
-const curl = Effect.map(ChildProcessSpawner.ChildProcessSpawner, (processes) =>
-  transport((request, url) => {
-    const body = content(request);
-    const command = ChildProcess.make("curl", [
-      "--disable",
-      "--globoff",
-      "--silent",
-      "--max-time",
-      "20",
-      "--write-out",
-      "\n%{exitcode} %{response_code} %header{retry-after}",
-      ...(body === undefined
-        ? []
-        : ["--header", "Content-Type: application/json", "--data-raw", body]),
-      "--url",
-      url.href,
-    ]);
-    return Effect.map(processes.string(command), (output) => {
-      const at = output.lastIndexOf("\n");
-      const [, code, retry = ""] =
-        /^0 (\d{3}) (.*)$/u.exec(output.slice(at + 1)) ?? [];
-      return { status: Number(code), retry, body: output.slice(0, at) };
-    });
-  })
+export const curl = Effect.map(
+  ChildProcessSpawner.ChildProcessSpawner,
+  (processes) =>
+    transport((request, url) => {
+      const body = content(request);
+      const command = ChildProcess.make("curl", [
+        "--disable",
+        "--globoff",
+        "--silent",
+        "--max-time",
+        "20",
+        "--write-out",
+        "\n%{exitcode} %{response_code} %header{retry-after}",
+        ...(body === undefined
+          ? []
+          : ["--header", "Content-Type: application/json", "--data-raw", body]),
+        "--url",
+        url.href,
+      ]);
+      return Effect.map(processes.string(command), (output) => {
+        const at = output.lastIndexOf("\n");
+        const [, code, retry = ""] =
+          /^0 (\d{3}) (.*)$/u.exec(output.slice(at + 1)) ?? [];
+        return { status: Number(code), retry, body: output.slice(0, at) };
+      });
+    })
 );
 
 const browser = Effect.fnUntraced(function* browser(

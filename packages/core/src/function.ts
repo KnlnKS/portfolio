@@ -21,7 +21,6 @@ const COMPOUNDS: Rules = [
     "operations",
     /\b(?:physical|industrial|site|facility|personnel|special) security\b/u,
   ],
-  ["engineering", /\bforward[ -]deployed software engineer(?:s|ing)?\b/u],
   [
     "sales",
     /\bforward deployed\b|\bbusiness developers?\b|\blegal engineer\w*/u,
@@ -411,6 +410,8 @@ const LONG_FORMS: Readonly<Record<string, string>> = {
   mgmt: "management",
   mgr: "manager",
 };
+const DEPLOYED_SPECIALIST =
+  /\bforward[ -]deployed (?:engineer\s*[-–—,:|]\s*)?(?=software engineer|data scientists?\b|(?:(?:product|ux|ui) )?designers?\b)/u;
 const SHORTENED = /\b(?:acct|mgmt|mgr)\b/gu;
 const longForm = (short: string) => LONG_FORMS[short] ?? short;
 
@@ -420,7 +421,10 @@ export const classifyFunction = (
   title: string,
   ...groups: readonly string[]
 ) => {
-  const lower = title.toLowerCase().replaceAll(SHORTENED, longForm);
+  const lower = title
+    .toLowerCase()
+    .replace(DEPLOYED_SPECIALIST, "")
+    .replaceAll(SHORTENED, longForm);
   const lead = STAFF_SPECIALTY.test(lower) ? lower : leadPhrase(lower);
   const teams = groups.map((group) =>
     group.toLowerCase().replace(DESIGN_AMONG_OTHERS, "")

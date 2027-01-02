@@ -9,13 +9,13 @@
     "capitalg",
     "matrix"
   ],
-  "board": {
-    "ats": "careers",
-    "board": "https://www.care.com/child-care-jobs"
-  },
   "searched": "2026-12-30",
   "override": {
     "status": "acquired",
-    "why": "IAC bought Care.com for about $500 million in February 2020."
+    "why": "IAC bought Care.com for about $500 million in February 2020. Its corporate careers page links departments. The child-care jobs page lists households hiring through the marketplace.",
+    "board": {
+      "ats": "careers",
+      "board": "https://www.care.com/careers"
+    }
   }
 }

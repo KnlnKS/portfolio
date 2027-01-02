@@ -19,6 +19,10 @@ const WEEKDAYS = [
 describe("describedWorkplace", () => {
   it.each([
     [
+      "This role requires on-site work hours and is not eligible for remote and/or hybrid work.",
+      "onsite",
+    ],
+    [
       "Ability to work hybrid (3 days per week) out of our headquarters office.",
       "hybrid",
     ],
@@ -86,6 +90,7 @@ describe("describedWorkplace", () => {
         "Support people working remotely.",
         "This is not a remote or hybrid position and will require relocation.",
         "This role is not eligible for remote/hybrid work.",
+        "This role is not eligible for remote and/or hybrid work.",
         "If this role is remote, the range covers every location.",
         "Or, if the role can be performed remote, the range for your location.",
         "Home Office Stipend: an allowance for fully remote and hybrid employees",
@@ -99,8 +104,10 @@ describe("describedWorkplace", () => {
         "The team is never fully remote.",
         "A remote role isn't possible.",
         "Fully remote is not possible.",
-      ].map(describedWorkplace)
-    ).toStrictEqual(Array.from({ length: 19 }, () => null));
+      ]
+        .map(describedWorkplace)
+        .filter((value) => value !== null)
+    ).toEqual([]);
   });
 
   it("reads what a job is past what it is not, or what other jobs are", () => {

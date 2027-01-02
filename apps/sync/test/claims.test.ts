@@ -19,7 +19,7 @@ const claim = (
     status: "private" as const,
   },
   guessed,
-  jobs: [{ url }],
+  jobs: [{ url, requisition: url }],
   part,
   ref: { ats: "ashby" as const, board },
 });
@@ -98,13 +98,14 @@ const site = (name: string, board: string, ...ids: string[]) => ({
   ...claim(name, `${name}.com`, [], board),
   ref: { ats: "workday" as const, board },
   jobs: ids.map((id) => ({
-    url: `https://${board}/job/Paris/Engineer_${id}`,
+    requisition: id,
+    url: `https://${board}/job/Paris/Engineer_${id}-2`,
   })),
 });
 
 it("keeps shared Workday requisitions on the branded board within the same tenant", () => {
   const parent = site("owner", "owner.wd1/External", "JR1234", "JR1235");
-  const brand = site("brand", "owner.wd1/Brand_Careers", "JR1234-2");
+  const brand = site("brand", "owner.wd1/Brand_Careers", "JR1234");
   const other = site("other", "other.wd1/External", "JR1234");
   const shared = site(
     "parent",

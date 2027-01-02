@@ -203,6 +203,31 @@ describe("salaryOf", () => {
     }
   );
 
+  it("does not apply a regional base to markets quoting only target earnings", () => {
+    const pay = postingPay(
+      {
+        pay: [
+          labelled(
+            "For New York City based hires: Estimated annual salary",
+            200,
+            250
+          ),
+          labelled(
+            "For Colorado based hires: Estimated annual base salary",
+            140,
+            175
+          ),
+          labelled("Estimated variable compensation target", 60, 75),
+        ],
+      },
+      "",
+      "The salary range includes on-target incentive compensation."
+    );
+    expect(shownAt(pay, [NEW_YORK])).toBe("$200–250k OTE");
+    expect(shownAt(pay, [DENVER])).toBe("$140–175k");
+    expect(shownAt(pay, [NEW_YORK, DENVER])).toBe("$200–250k OTE");
+    expect(shownAt(pay, [TEXAS])).toBe("");
+  });
   it("shows base pay where a board also states what bonuses or equity bring it to", () => {
     const base = labelled("Base Salary", 130, 160);
     expect(
@@ -463,6 +488,31 @@ it.each([
     "",
     "Total compensation of $110,000–$140,000 including equity.",
     "$110–140k total",
+  ],
+  [
+    "",
+    "Total compensation is $110,000–$140,000 per year. This includes equity.",
+    "$110–140k total",
+  ],
+  [
+    "",
+    "Estimated annual salary is between $110,000 - $140,000. The estimated annual salary range includes the on-target incentive compensation.",
+    "$110–140k OTE",
+  ],
+  [
+    "Estimated annual salary (base/variable)",
+    "The salary range includes on-target incentive compensation.",
+    "$110–140k OTE",
+  ],
+  [
+    "Annual salary",
+    "The salary range includes on-target incentive compensation.",
+    "$110–140k OTE",
+  ],
+  [
+    "Base salary",
+    "Eligible for incentive compensation under the sales plan.",
+    "$110–140k",
   ],
   ["", "Total Compensation Range: $110,000–$140,000", "$110–140k"],
 ])(

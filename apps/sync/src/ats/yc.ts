@@ -4,7 +4,7 @@ import { decodeHTML } from "entities";
 import { capture, fetchStaying, maybe, parseJson } from "../http.ts";
 import { hasOpening } from "../openings.ts";
 import { BOARD_SLUG, incremental, linked, unaddressed } from "./connector.ts";
-import type { AtsConnector } from "./connector.ts";
+import type { AtsConnector, Location } from "./connector.ts";
 import { statedPay } from "./stated-pay.ts";
 
 const SITE = "https://www.workatastartup.com";
@@ -44,26 +44,36 @@ const listing = Effect.fnUntraced(function* listing<A>(
 });
 
 const COUNTRY_NAMES = new Intl.DisplayNames(["en"], { type: "region" });
-const COUNTRY_CODES = /^[A-Z]{2}$|(?<=\()[A-Z]{2}(?:; [A-Z]{2})*(?=\)$)/u;
+const REMOTE = /^Remote \((.+)\)$/u;
 const ADDRESS = /^(?<town>.+, )?(?<region>[^,]+), (?<code>[A-Z]{2})$/u;
 const REGION_CODE = /^[A-Z]{2,3}$/u;
 const KNOWN_BY_REGION_CODE = new Set(["CA", "US"]);
 
 const countryNamed = (code: string) => COUNTRY_NAMES.of(code) ?? code;
 
-const spelledOut = (location: string) => {
+const spelledOut = (location: string, remote = false) => {
   const {
     town = "",
     region = "",
     code = "",
   } = ADDRESS.exec(location)?.groups ?? {};
   const regionIsCode = REGION_CODE.test(region);
-  if (town || regionIsCode) {
+  if (town || regionIsCode || (remote && code)) {
     const kept = !regionIsCode || KNOWN_BY_REGION_CODE.has(code);
     return `${town}${kept ? `${region}, ` : ""}${countryNamed(code)}`;
   }
-  return location.replace(COUNTRY_CODES, (codes) =>
-    codes.split("; ").map(countryNamed).join("; ")
+  return /^[A-Z]{2}$/u.test(location) ? countryNamed(location) : location;
+};
+
+const locationOf = ({ name }: Location) => {
+  const list = REMOTE.exec(name)?.[1];
+  return unaddressed(
+    list
+      ? `Remote (${list
+          .split("; ")
+          .map((part) => spelledOut(part, true))
+          .join("; ")})`
+      : spelledOut(name)
   );
 };
 
@@ -88,9 +98,7 @@ const postings = incremental(
         department: "",
         description: props.job.descriptionHtml ?? "",
         id: job.id,
-        locations: (job.location ?? "")
-          .split(" / ")
-          .map((name) => unaddressed(spelledOut(name))),
+        locations: (job.location ?? "").split(" / ").map(unaddressed),
         pay: statedPay(job.salaryRange ?? ""),
         title: job.title,
         url,
@@ -108,5 +116,8 @@ export const yc: AtsConnector = {
     String.raw`ycombinator\.com/companies/${BOARD_SLUG}/jobs\b`
   ),
   hiring: (board) => Effect.map(jobs(board), hasOpening),
-  postings,
+  postings: (board) =>
+    Effect.map(postings(board), (rows) =>
+      rows.map((job) => ({ ...job, locations: job.locations.map(locationOf) }))
+    ),
 };

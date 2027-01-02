@@ -22,6 +22,25 @@ const read = (positions: readonly object[]) =>
 
 describe("breezy", () => {
   it.effect(
+    "keeps the shared region on every town in a city field",
+    Effect.fnUntraced(function* towns() {
+      const [posting] = yield* read([
+        position({
+          location: {
+            city: "New Buffalo/Berrien Springs/Niles",
+            state: { name: "Michigan" },
+            country: { name: "United States" },
+          },
+        }),
+      ]);
+      expect(posting?.locations.map(({ name }) => name)).toEqual([
+        "New Buffalo, Michigan, United States",
+        "Berrien Springs, Michigan, United States",
+        "Niles, Michigan, United States",
+      ]);
+    })
+  );
+  it.effect(
     "reads the pay a position states, in a range, from a floor or as one figure",
     Effect.fnUntraced(function* pay() {
       const postings = yield* read(

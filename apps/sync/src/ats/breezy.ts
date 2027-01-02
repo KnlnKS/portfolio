@@ -33,8 +33,14 @@ const Positions = Schema.Array(
 
 type Spot = typeof Place.Type;
 
-const nameOf = ({ city, country, name, state }: Spot) =>
-  placeName(city, state?.name, country?.name) || (name ?? "");
+const locationsOf = ({ city, country, name, state }: Spot) =>
+  (city ?? "")
+    .split("/")
+    .map((town) =>
+      unaddressed(
+        placeName(town.trim(), state?.name, country?.name) || (name ?? "")
+      )
+    );
 
 const workplaceOf = (spot: Spot | undefined): Workplace | null => {
   const arranged = spot?.remote_details?.value ?? "";
@@ -63,7 +69,7 @@ export const breezy: AtsConnector = {
           locations: (position.locations?.length
             ? position.locations
             : Arr.fromNullishOr(position.location)
-          ).map((spot) => unaddressed(nameOf(spot))),
+          ).flatMap(locationsOf),
           pay: statedPay(position.salary ?? ""),
           postedAt: position.published_date,
           title: position.name,

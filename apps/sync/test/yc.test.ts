@@ -64,7 +64,7 @@ describe("yc", () => {
                       {
                         id: 7,
                         location:
-                          "Gurugram, HR, IN / DL, IN / Munich, Bavaria, DE / IN / Remote (US; CA) / San Jose, CA",
+                          "Gurugram, HR, IN / DL, IN / Munich, Bavaria, DE / IN / Remote (US; CA) / Remote (Bengaluru, KA, IN; Delhi, IN; DL, IN) / San Jose, CA",
                         title: "Engineer",
                       },
                     ],
@@ -81,6 +81,7 @@ describe("yc", () => {
         "Munich, Bavaria, Germany",
         "India",
         "Remote (United States; Canada)",
+        "Remote (Bengaluru, India; Delhi, India; India)",
         "San Jose, CA",
       ]);
     })

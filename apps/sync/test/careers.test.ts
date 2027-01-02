@@ -1,7 +1,7 @@
 import { describe, expect, it } from "@effect/vitest";
 import { Effect } from "effect";
 
-import { careers } from "../src/ats/careers.ts";
+import { careers, careersListings } from "../src/ats/careers.ts";
 import { listings } from "../src/ats/listings.ts";
 import { Reading } from "../src/board.ts";
 import { openBoards } from "../src/last-read.ts";
@@ -59,6 +59,51 @@ const searchRow = (city: string) =>
   `<table><tr data-job-url="/jobs/${city}"><td><a href="/jobs/${city}">Security Analyst</a></td><td class="job-search-results-location">${city}</td><td class="job-search-results-workplace-types">Hybrid</td></tr></table>`;
 
 describe("listings", () => {
+  it.effect(
+    "keeps the job link and separates the office from the schedule on employer cards",
+    Effect.fnUntraced(function* cards() {
+      const provision = "https://provision.com/careers";
+      const games = "https://supersolid.com/careers";
+      const solar = "https://smarthelio.com/careers/";
+      const form = "smarthelio-25040394.hs-sites-eu1.com/engineer";
+      const pages = site({
+        [provision]:
+          '<a href="/careers/engineer"><p>Software Engineer</p><p>Hybrid · Toronto · 3 days/week in office</p></a>',
+        [games]:
+          '<section class="careers--grid"><div><h4>Producer, Live Ops</h4><p class="sub">Hybrid / London Office</p><a href="/careers/producer">View Details</a></div></section>',
+        [solar]: `<div class="wpb_row row-inner"><h2>Performance Engineer</h2><h4>Noida, India</h4><a href="http://${form}">Apply</a></div><div class="wpb_row row-inner"><h2>Join our team</h2></div>`,
+      });
+      const jobs = yield* Effect.forEach(
+        [provision, games, solar],
+        listings.postings
+      ).pipe(Effect.provide(pages.layer));
+      expect(
+        jobs
+          .flat()
+          .map((j) => [j.url, j.locations.map((l) => l.name), j.workplace])
+      ).toEqual([
+        [`${provision}/engineer`, ["Toronto"], "hybrid"],
+        [`${games}/producer`, ["London"], "hybrid"],
+        [`https://${form}`, ["Noida, India"], null],
+      ]);
+    })
+  );
+  it.effect(
+    "does not retire open jobs on an interstitial with a success status",
+    Effect.fnUntraced(function* interstitial() {
+      const url = "https://smarthelio.com/careers/";
+      const result = yield* listings
+        .postings(url)
+        .pipe(
+          Effect.provide(
+            site({ [url]: "<title>One moment, please...</title>" }).layer
+          ),
+          Effect.result
+        );
+      expect(result._tag).toBe("Failure");
+    })
+  );
+
   it.effect(
     "ignores lookalike company culture cards without a position link",
     Effect.fnUntraced(function* positions() {
@@ -158,6 +203,54 @@ describe("listings", () => {
 });
 
 describe("careers", () => {
+  it.effect(
+    "takes corporate vacancies from open departments, never household ads or navigation links",
+    Effect.fnUntraced(function* employer() {
+      const origin = "https://www.care.com";
+      const board = `${origin}/careers`;
+      const marketplace = {
+        url: `${origin}/child-care-jobs`,
+        html: posted({ title: "Nanny", url: `${origin}/jobs/1` }),
+      };
+      const team = `${origin}/vis/careers/department/engineering`;
+      const job = `${origin}/vis/careers/job/abc`;
+      const company = site({
+        [board]: `<a href="/vis/careers/department/finance">Finance</a><a href="${team}">Engineering</a><a href="${team}">Engineering <span>2 openings</span></a>`,
+        [team]: `<a href="/vis/careers/location/austin-tx">Austin, TX</a><a href="${job}"><span>Sr. Software Engineer</span><span>Austin, TX</span></a><a href="/vis/careers/job/closed">Principal Engineer Austin, TX</a><a href="/jobs/123">Babysitting</a>`,
+        [job]: page("Sr. Software Engineer", "This is a hybrid role."),
+      });
+      const jobs = yield* careers
+        .postings(board)
+        .pipe(Effect.provide([company.layer, memory().layer]));
+      expect(jobs).toMatchObject([
+        {
+          url: job,
+          title: "Sr. Software Engineer",
+          locations: [{ name: "Austin, TX" }],
+        },
+      ]);
+      expect(careersListings([marketplace])).toEqual([]);
+    })
+  );
+
+  it.effect(
+    "rejects an unreadable department that advertises live openings",
+    Effect.fnUntraced(function* unreadable() {
+      const board = "https://www.care.com/careers";
+      const team = "https://www.care.com/vis/careers/department/engineering";
+      const result = yield* careers.postings(board).pipe(
+        Effect.provide([
+          site({
+            [board]: `<a href="${team}">Engineering 1 opening</a>`,
+            [team]: "<title>Try again later</title>",
+          }).layer,
+          memory().layer,
+        ]),
+        Effect.result
+      );
+      expect(result._tag).toBe("Failure");
+    })
+  );
   it.effect(
     "keeps inline roles with their own application controls and ignores adjacent marketing cards",
     Effect.fnUntraced(function* cards() {

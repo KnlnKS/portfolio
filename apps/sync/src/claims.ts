@@ -55,10 +55,8 @@ const ownersOf = <Job extends { readonly url: string }, Company extends Listed>(
     return [{ ...owner, company: { ...owner.company, investors } }];
   });
 
-const requisition = (url: string) => /_(JR\d+)(?:-\d+)?$/iu.exec(url)?.[1];
-
 export const settleClaims = <
-  Job extends { readonly url: string },
+  Job extends { readonly url: string; readonly requisition: string },
   Company extends Listed,
 >(
   found: readonly Indexed<Job, Company>[]
@@ -80,11 +78,8 @@ export const settleClaims = <
         claimed.set(ref.board, ids);
         continue;
       }
-      for (const { url } of jobs) {
-        const id = requisition(url);
-        if (id) {
-          ids.add(id);
-        }
+      for (const job of jobs) {
+        ids.add(job.requisition);
       }
     }
   }
@@ -93,9 +88,7 @@ export const settleClaims = <
     if (!ids?.size) {
       return [owner];
     }
-    const jobs = owner.jobs.filter(
-      ({ url }) => !ids.has(requisition(url) ?? "")
-    );
+    const jobs = owner.jobs.filter((job) => !ids.has(job.requisition));
     return jobs.length ? [{ ...owner, jobs }] : [];
   });
 };
