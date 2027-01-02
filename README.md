@@ -76,7 +76,9 @@ Workday has two readers, one for wd5 and one for all other clusters. Each runs u
 
 Companies are merged by website domain. An investor lists each as `private`, `public`, `acquired` or `inactive` (shut down), or says nothing. The site lists a company only while it is private, public or acquired and has open jobs; one no investor labels stays off until a person checks it and records a `fallback`. A correction checked by hand goes in the company's record under `override`, which discovery never changes.
 
-Set `override.excluded` to `true` to keep a company out of sync while discovery maintains its record. Other companies sharing its board remain eligible. Sync drops jobs classified as Retail, Trades or Clinical before building the snapshot. Unclassified jobs stay visible. Companies with no remaining jobs disappear from the directory.
+Set `override.excluded` to `true` to keep a company out of sync while discovery maintains its record. Other companies sharing its board remain eligible. For a board that also advertises marketplace work, prefix a department with `-` in `override.departments` or list individual titles in `override.excludedTitles`. Titles match exactly after whitespace is collapsed and trimmed.
+
+Sync drops jobs classified as Retail, Trades or Clinical before building the snapshot. Unclassified jobs stay visible. Companies with no remaining jobs disappear from the directory.
 
 A company's page is addressed by its name, or by its domain when another company already has that name. Discovery gives the address once and keeps it through a new name or domain, since job links and saved jobs are built on it too. The record holds it under `slug` when it is not simply the name.
 

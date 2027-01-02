@@ -57,6 +57,7 @@ const Override = Schema.Struct({
   backedBy: Schema.optional(Schema.Array(Schema.String)),
   notBackedBy: Schema.optional(Schema.Array(Schema.String)),
   departments: Schema.optional(Schema.Array(Schema.String)),
+  excludedTitles: Schema.optional(Schema.Array(Schema.NonEmptyString)),
   place: Schema.optional(Schema.String),
   why: Schema.String,
 });
@@ -149,9 +150,10 @@ export const effective = ({ override, ...record }: CompanyRecord) => {
       describedBy: "",
       description: override.description,
     }),
-    owns: (department: string) => {
+    owns: (department: string, title: string) => {
       const name = oneLine(department);
       return (
+        !override?.excludedTitles?.includes(oneLine(title)) &&
         !listed.includes(`-${name}`) &&
         (kept.length === 0 || kept.includes(name))
       );

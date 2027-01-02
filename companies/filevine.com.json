@@ -11,5 +11,16 @@
     "ats": "lever",
     "board": "filevine"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "excludedTitles": [
+      "Freelance Certified Court Reporter - Georgia",
+      "Freelance Certified Court Reporter - Iowa",
+      "Freelance Certified Court Reporter - Missouri",
+      "Freelance Certified Court Reporter - South Carolina",
+      "Freelance Certified Court Reporter - Texas",
+      "Freelance Certified Court Reporter - Washington"
+    ],
+    "why": "These postings recruit freelance reporters for an assignment marketplace. Administrative also has staff jobs such as Head Court Reporter in Charge."
+  }
 }

@@ -72,7 +72,8 @@ export const readCompanies = Effect.fn("readCompanies")(function* readCompanies(
           domain,
           prepare(
             postings.filter(
-              ({ department, title }) => owns(department) && isOpening(title)
+              ({ department, title }) =>
+                owns(department, title) && isOpening(title)
             ),
             millis,
             place

@@ -284,7 +284,7 @@ describe("effective", () => {
     );
     expect(
       ["Our Team", "Clients", "", " Clients "].map((department) =>
-        owners.map((owns) => owns(department))
+        owners.map((owns) => owns(department, "Engineer"))
       )
     ).toStrictEqual([
       [true, true, true],

@@ -12,6 +12,9 @@
   "searched": "2026-12-08",
   "override": {
     "fallback": "private",
-    "why": "Its site is live with current services, and no sale or shutdown is reported."
+    "departments": [
+      "-MSO Partner Firms"
+    ],
+    "why": "Its site is live with current services, and no sale or shutdown is reported. MSO Partner Firms lists jobs at partner law firms. Lawhive MSO lists its own staff separately."
   }
 }

@@ -11,5 +11,11 @@
     "ats": "greenhouse",
     "board": "wonderschool"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "departments": [
+      "-Wonderschool Substitutes (SubPool)"
+    ],
+    "why": "SubPool recruits substitute teachers for shifts at local childcare centers."
+  }
 }

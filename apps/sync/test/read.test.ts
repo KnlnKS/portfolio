@@ -6,6 +6,7 @@ import { Reading } from "../src/board.ts";
 import { Prepared } from "../src/normalize.ts";
 import { Batch, readCompanies } from "../src/read.ts";
 import type { Company } from "../src/read.ts";
+import { effective, UNSEARCHED } from "../src/records.ts";
 import { combine } from "../src/sync.ts";
 import { memory, slow, web } from "./support.ts";
 
@@ -26,6 +27,48 @@ const owner = (name: string, board = "shared"): Company => ({
 });
 
 describe("board readers", () => {
+  it.effect(
+    "skips exact marketplace titles only for the employer that excludes them",
+    () =>
+      Effect.gen(function* excludedTitles() {
+        const company = owner("one");
+        const { owns } = effective({
+          ...UNSEARCHED,
+          ...company,
+          override: {
+            departments: ["-Partners"],
+            excludedTitles: ["Design Partners"],
+            why: "Freelance referrals",
+          },
+        });
+        const site = web(() =>
+          Response.json(
+            [
+              ["Design  Partners ", "two"],
+              ["Design Partners Lead", "two"],
+              ["Designer", "Partners"],
+            ].map(([title, name], id) => ({
+              absolute_url: `https://jobs.gem.com/shared/${id}`,
+              departments: [{ name }],
+              id: String(id),
+              title,
+            }))
+          )
+        );
+        const { jobs } = yield* readCompanies([
+          { ...company, owns },
+          owner("two"),
+        ]).pipe(Effect.provide([site.layer, memory().layer]));
+        expect(jobs["one.com"]?.map(({ job }) => job.title)).toStrictEqual([
+          "Design Partners Lead",
+        ]);
+        expect(jobs["two.com"]?.map(({ job }) => job.title)).toStrictEqual([
+          "Design Partners",
+          "Design Partners Lead",
+        ]);
+      })
+  );
+
   it.effect.prop(
     "keeps unclassified jobs and omits companies with only retail, trades or clinical jobs",
     { postings: Schema.Array(Prepared) },

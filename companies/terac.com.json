@@ -10,5 +10,11 @@
     "ats": "ashby",
     "board": "terac"
   },
-  "searched": "2026-12-16"
+  "searched": "2026-12-16",
+  "override": {
+    "departments": [
+      "-Participant Recruitment"
+    ],
+    "why": "Participant Recruitment sends applicants to paid interviews, studies and AI tasks. Terac lists staff openings in its other departments."
+  }
 }

@@ -17,5 +17,14 @@
     "ats": "ashby",
     "board": "elevenlabs"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "excludedTitles": [
+      "Audiobook Specialists (Freelance)",
+      "Dubbing Specialist (Freelance)",
+      "Transcription / Subtitling Specialist (Freelance)",
+      "Translator/Linguist (Freelance)"
+    ],
+    "why": "These four listings recruit for the Productions marketplace. Audio Engineering describes managed services and shares their department."
+  }
 }

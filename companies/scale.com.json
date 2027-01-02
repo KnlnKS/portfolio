@@ -25,6 +25,13 @@
     "backedBy": [
       "thrive-capital"
     ],
-    "why": "Scale names Thrive Capital as a returning investor in its Series F at https://scale.com/blog/scale-ai-series-f"
+    "excludedTitles": [
+      "Finance Fellow - Human Frontier Collective",
+      "Legal Fellow - Human Frontier Collective",
+      "Machine Learning Fellow - Human Frontier Collective",
+      "STEM Fellow - Human Frontier Collective",
+      "SWE Fellow - Human Frontier Collective"
+    ],
+    "why": "The fellowships match applicants to projects with external partners. The same department also lists advisors and a residency. Scale names Thrive Capital as a returning investor in its Series F at https://scale.com/blog/scale-ai-series-f"
   }
 }

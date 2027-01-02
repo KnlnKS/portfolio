@@ -10,5 +10,11 @@
     "ats": "greenhouse",
     "board": "b12"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "excludedTitles": [
+      "Web Design and Marketing Partners"
+    ],
+    "why": "The partner program offers referrals to freelancers and agencies. The same department hires web designers directly."
+  }
 }
