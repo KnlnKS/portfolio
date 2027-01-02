@@ -78,7 +78,6 @@ const choicesOf = <E>(
   overview: AsyncResult.AsyncResult<Overview, E>,
   counts?: JobGroups["counts"]
 ) => ({
-  only: named(PREF_LISTS),
   loc: counting(
     listedIn(overview, ({ places }) => places),
     counts?.places
@@ -103,6 +102,7 @@ const titleOf = (
   [
     search.q,
     employer,
+    ...pickedIn(named(PREF_LISTS), list(search.only)),
     ...Struct.keys(choices).flatMap((name) =>
       pickedIn(choices[name], list(search[name]))
     ),

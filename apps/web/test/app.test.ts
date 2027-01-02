@@ -102,6 +102,24 @@ const visiting = (url: string) =>
   ).pipe(Layer.provideMerge(TestHost.layer()));
 
 describe("App", () => {
+  it.effect.each(["saved", "hidden"])(
+    "keeps the %s list selected without adding a filter chip",
+    (only) =>
+      Effect.gen(function* list() {
+        const router = yield* Router.Router;
+        const play = yield* HtmlPlay.make(App, { route: AppRoute.Jobs() });
+        yield* router.navigate(`/?only=${only}&wp=remote`);
+        yield* TestHost.settle;
+        yield* play.click(
+          HtmlLocator.role("button", { name: "Remove filter: Remote" })
+        );
+        expect(router.location().url).toBe(`/?only=${only}`);
+        yield* play
+          .expect(HtmlLocator.role("group", { name: "Filters in use" }))
+          .toBeAbsent();
+      }).pipe(Effect.provide(visiting("/")))
+  );
+
   it.effect(
     "removes one value at a time and resets the page, even for an unknown place",
     () =>
