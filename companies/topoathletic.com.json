@@ -10,5 +10,9 @@
     "ats": "careers",
     "board": "https://www.topoathletic.com/work-with-us"
   },
-  "searched": "2026-12-31"
+  "searched": "2026-12-31",
+  "override": {
+    "excluded": true,
+    "why": "Exclude this footwear brand from Portfolio. Its careers page also exposed a customer alert as a job title."
+  }
 }
