@@ -286,16 +286,15 @@ const JobsPageNoDeps = Html.component({
     ToggledHidden: ($, target) => {
       const { key, requisition } = target;
       const { prefs, route, visit } = $.props;
-      const toggled = $.evolve({
-        held: holding($.model.held, visit, target),
-      }).emit(PageEvent.ToggledHidden({ requisition }));
-      return route.search.only === "hidden"
-        ? toggled
-        : toggled.run(
-            prefs.hidden.includes(requisition)
-              ? focus(JobTitle.at(key))
-              : focus(JobUndo.at(key))
-          );
+      const hidden = prefs.hidden.includes(requisition);
+      const hiddenOnly = route.search.only === "hidden";
+      return $.evolve({ held: holding($.model.held, visit, target) })
+        .emit(PageEvent.ToggledHidden({ requisition }))
+        .run(
+          hidden === hiddenOnly
+            ? focus(JobUndo.at(key))
+            : focus(JobTitle.at(key))
+        );
     },
   },
   view: (h, { opened, failed, held }) => {

@@ -4,6 +4,7 @@ import { Array as Arr, Effect } from "effect";
 import { Router } from "effect/ui";
 import { HtmlCommand } from "effect/ui/html";
 import { HtmlLocator, HtmlScene } from "effect/ui/html/testing";
+import { Locator } from "effect/ui/testing";
 
 import { PageEvent } from "../src/events.ts";
 import { JobsPage } from "../src/features/jobs/page.ts";
@@ -29,6 +30,19 @@ const opened = (live: boolean, jobs = found) =>
   Effect.map(HtmlScene.make(JobsPage, { ...browsing, live }), (scene) =>
     scene.keepPending("overview").loaded("jobs", jobs)
   );
+
+const preferenceList = (only: "saved" | "hidden") =>
+  Effect.map(
+    HtmlScene.make(JobsPage, {
+      ...browsing,
+      prefs: { ...browsing.prefs, [only]: [ID] },
+      route: AppRoute.Jobs({ search: { only } }),
+    }),
+    (scene) => scene.keepPending("overview").loaded("jobs", found)
+  );
+
+const jobQuery = (scene: Effect.Success<ReturnType<typeof opened>>) =>
+  scene.current.queryInfo().find(({ name }) => name === "jobs")?.args;
 
 const unlinked = (jobs: JobGroups): JobGroups => ({
   ...jobs,
@@ -120,65 +134,81 @@ describe("JobsPage", () => {
       })
   );
 
-  it.effect.each(["saved", "hidden"] as const)(
-    "keeps the last %s job available to toggle back until the address changes",
-    (only) =>
+  it.effect(
+    "keeps an unsaved job available to save again until the address changes",
+    () =>
       Effect.gen(function* held() {
-        const saved = only === "saved";
-        const scene = yield* HtmlScene.make(JobsPage, {
-          ...browsing,
-          prefs: { ...browsing.prefs, [only]: [ID] },
-          route: AppRoute.Jobs({ search: { only } }),
-        });
-        const asked = () =>
-          scene.current.queryInfo().find(({ name }) => name === "jobs")?.args;
-        scene.keepPending("overview").loaded("jobs", found);
-        expect(
-          scene.all(
-            HtmlLocator.role("button", { name: saved ? "Hide" : "Save" })
-          )
-        ).toHaveLength(0);
+        const scene = yield* preferenceList("saved");
         scene
-          .click(
-            HtmlLocator.role("button", { name: saved ? "Unsave" : "Unhide" })
-          )
-          .emitted(
-            saved
-              ? PageEvent.ToggledSaved({ requisition: ID })
-              : PageEvent.ToggledHidden({ requisition: ID })
-          )
-          .props((props) => ({ ...props, prefs: browsing.prefs }));
-        expect(asked()).toMatchObject({ only, held: [KEY], [only]: [] });
-        scene
-          .expect(HtmlLocator.role("button", { name: saved ? "Save" : "Hide" }))
+          .expect(HtmlLocator.role("button", { name: "Hide" }))
+          .toBeAbsent()
+          .click(HtmlLocator.role("button", { name: "Unsave" }))
+          .emitted(PageEvent.ToggledSaved({ requisition: ID }))
+          .props((props) => ({ ...props, prefs: browsing.prefs }))
+          .expect(HtmlLocator.role("button", { name: "Save" }))
           .toExist();
+        expect(jobQuery(scene)).toMatchObject({
+          only: "saved",
+          held: [KEY],
+          saved: [],
+        });
         scene.props((props) => ({ ...props, visit: 1 })).keepPending("jobs");
-        expect(asked()).toMatchObject({ only, held: [] });
+        expect(jobQuery(scene)).toMatchObject({ held: [] });
       })
   );
 
-  it.effect(
-    "keeps a job hidden a moment ago in the list, with an Undo, until the address changes",
-    () =>
+  it.effect.each(["Hide", "Unhide"])(
+    "%s replaces the row immediately and Undo restores it after results refresh",
+    (action) =>
       Effect.gen(function* undone() {
-        const scene = yield* opened(true, unlinked(found));
-        const hidden = () =>
-          scene.current
-            .queryInfo()
-            .flatMap(({ args, name }) => (name === "jobs" ? [args] : []));
+        const unhide = action === "Unhide";
+        const scene = yield* unhide
+          ? preferenceList("hidden")
+          : opened(true, unlinked(found));
+        const button = HtmlLocator.role("button", { name: action });
+        const title = HtmlLocator.role("link", { name: "Engineer" });
+        const undo = HtmlLocator.role("button", { name: "Undo" });
+        const toggle = PageEvent.ToggledHidden({ requisition: ID });
+        const hidden = unhide ? [] : [ID];
+        if (unhide) {
+          scene
+            .expect(HtmlLocator.role("button", { name: "Save" }))
+            .toBeAbsent()
+            .click(button);
+        } else {
+          scene.click(button).resolve(IdentifyJob, ID);
+        }
         scene
-          .click(HtmlLocator.role("button", { name: "Hide" }))
-          .resolve(IdentifyJob, ID)
-          .emitted(PageEvent.ToggledHidden({ requisition: ID }))
+          .emitted(toggle)
+          .resolve(HtmlCommand.Focus, { found: true })
+          .props((props) => ({ ...props, prefs: { hidden, saved: [] } }))
+          .expect(title)
+          .toBeAbsent()
+          .expect(
+            Locator.text(unhide ? "Unhidden: Engineer" : "Hidden: Engineer")
+          )
+          .toExist()
+          .expect(undo)
+          .toExist();
+        expect(jobQuery(scene)).toMatchObject({ held: [KEY], hidden });
+        scene
+          .loaded("jobs", unlinked(found))
+          .click(undo)
+          .emitted(toggle)
           .resolve(HtmlCommand.Focus, { found: true })
           .props((props) => ({
             ...props,
-            prefs: { hidden: [ID], saved: [] },
-          }));
-        scene.expect(HtmlLocator.role("button", { name: "Undo" })).toExist();
-        expect(hidden()).toMatchObject([{ held: [KEY], hidden: [ID] }]);
-        scene.props((props) => ({ ...props, visit: 1 })).keepPending("jobs");
-        expect(hidden()).toMatchObject([{ held: [], hidden: [ID] }]);
+            prefs: { hidden: unhide ? [ID] : [], saved: [] },
+          }))
+          .expect(undo)
+          .toBeAbsent()
+          .expect(title)
+          .toExist()
+          .expect(button)
+          .toExist()
+          .props((props) => ({ ...props, visit: 1 }))
+          .keepPending("jobs");
+        expect(jobQuery(scene)).toMatchObject({ held: [] });
       })
   );
 });

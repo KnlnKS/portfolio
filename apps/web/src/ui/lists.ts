@@ -47,6 +47,9 @@ export const Rows = <M, A, C extends View.Children<M>>(
 export const JobTitle = Html.ref("JobTitle", "a");
 export const JobUndo = Html.ref("JobUndo", "button");
 
+const listed = (list: readonly string[], target: JobTarget | null) =>
+  target !== null && list.includes(target.requisition);
+
 const unfolded = (rows: readonly Postings[], opened: readonly string[]) =>
   rows.flatMap((postings): readonly Postings[] =>
     opened.includes(postings[0].key)
@@ -91,18 +94,19 @@ export const JobRows = <M>(
       target
         ? (list === "saved" ? onSave : onHide)(target)
         : onIdentify?.({ key, list });
-    const hidden = target !== null && prefs.hidden.includes(target.requisition);
-    if (hidden && mode === "jobs") {
+    const hidden = listed(prefs.hidden, target);
+    const removed = hidden ? mode === "jobs" : mode === "hidden";
+    if (target && removed) {
       return [
         h.p
           .class("undo", "soft")
           .children(
-            h.span(`Hidden: ${title}`),
+            h.span(`${hidden ? "Hidden" : "Unhidden"}: ${title}`),
             TextButton(h, "Undo", onHide(target)).ref(JobUndo.at(key))
           ),
       ];
     }
-    const saved = target !== null && prefs.saved.includes(target.requisition);
+    const saved = listed(prefs.saved, target);
     return [
       h.div.class("name").children(
         ExternalLink(h, row.url ?? postingPath(key), title, "title").ref(
