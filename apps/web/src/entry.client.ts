@@ -10,6 +10,26 @@ const INPUT = [
 ];
 
 const SCRIPTED = "button:not([popovertarget], [type=submit])";
+const JOB_TITLE = ".job-row .title > span";
+
+const showFullTitle = (target: HTMLElement | null) => {
+  if (target && target.scrollWidth > target.clientWidth) {
+    target.dataset.fullTitle = target.textContent;
+    target.addEventListener(
+      "pointerleave",
+      () => {
+        delete target.dataset.fullTitle;
+      },
+      { once: true }
+    );
+  }
+};
+
+addEventListener("pointerover", ({ target }) => {
+  if (target instanceof HTMLSpanElement && target.matches(JOB_TITLE)) {
+    showFullTitle(target);
+  }
+});
 
 addEventListener("focusin", ({ target }) => {
   const menu = document.querySelector<HTMLElement>(".menu > :popover-open");
@@ -38,6 +58,7 @@ addEventListener(
 
 const answer = () => {
   adopting.abort();
+  showFullTitle(document.querySelector(`${JOB_TITLE}:hover`));
   unanswered?.click();
 };
 

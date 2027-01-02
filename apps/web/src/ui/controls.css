@@ -515,6 +515,7 @@ main:has(.options:popover-open) > .body {
 }
 
 @media (hover: hover) and (pointer: fine) {
+  [data-full-title]::after,
   .tips :is(a, button):is([aria-label], [aria-description])::after {
     position: absolute;
     top: calc(100% + var(--space-1));
@@ -538,10 +539,12 @@ main:has(.options:popover-open) > .body {
       scale 125ms var(--ease-out);
   }
 
+  [data-full-title]:hover,
   .tips :is(a, button):is([aria-label], [aria-description]):hover {
     z-index: 2;
   }
 
+  [data-full-title]::after,
   .tips a[aria-description]::after {
     left: 0;
     width: max-content;
@@ -550,6 +553,12 @@ main:has(.options:popover-open) > .body {
     white-space: normal;
     content: attr(aria-description);
     translate: none;
+  }
+
+  [data-full-title]::after {
+    top: 100%;
+    overflow-wrap: anywhere;
+    content: attr(data-full-title) / "";
   }
 
   .tips.flush :is(a, button)[aria-label]::after {
@@ -562,12 +571,14 @@ main:has(.options:popover-open) > .body {
     color: var(--on-blue);
   }
 
+  [data-full-title]:hover,
   .tips:hover {
     --tip: 1;
 
     transition: --tip 0s 400ms;
   }
 
+  [data-full-title]:hover::after,
   .tips :is(a, button):is([aria-label], [aria-description]):hover::after {
     opacity: var(--tip);
     scale: calc(0.97 + 0.03 * var(--tip));

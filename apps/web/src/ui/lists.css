@@ -162,6 +162,10 @@
   align-items: center;
 }
 
+:where(.job-row .title > span) {
+  z-index: 1;
+}
+
 .job-row .title > span,
 .undo > span {
   overflow: hidden;
