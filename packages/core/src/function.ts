@@ -287,7 +287,7 @@ const WITHOUT_A_DEPARTMENT: Rules = [
   ["trades", /t[eé]cnico|technicien|techniker/u],
   [
     "operations",
-    /\b(?:production|quality|qc|materials?|coordinat(?:or|ion)|supervisor|schedul(?:er|ing)|fleet|travel|category|suppliers?|vendor|purchasing|customs|document control|(?:area|site|shift|project|projects) (?:manager|lead|leader|director)|program administrator|estimator|commissioning|dispatch\w*|property manager)\b/u,
+    /\b(?:production|quality|qc|materials?|coordinat(?:or|ion)|supervisor|schedul(?:er|ing)|fleet|travel|category|suppliers?|vendor|purchasing|customs|document control|(?:area|site|project|projects) (?:manager|lead|leader|director)|program administrator|estimator|commissioning|dispatch\w*|property manager)\b/u,
   ],
   [
     "operations",
@@ -404,6 +404,8 @@ const STAFF_SPECIALTY =
   /\btechnical staff\s*[,(:|–—-]\s*(?:[\w-]+ ){0,3}(?:designer|(?:product|brand|ux|ui|web) design|product manager)\b/u;
 
 const HEAD = /\s*[,(|]\s*|\s+[-–—]\s+/u;
+const SHIFT_LEADERSHIP =
+  /\bshift[ -]?(?:(?:team|group)[ -])?(?:manager|lead(?:er)?|supervisor|director|captain|coordinator)s?\b/u;
 
 const LONG_FORMS: Readonly<Record<string, string>> = {
   acct: "account",
@@ -425,6 +427,9 @@ export const classifyFunction = (
     .toLowerCase()
     .replace(DEPLOYED_SPECIALIST, "")
     .replaceAll(SHORTENED, longForm);
+  if (SHIFT_LEADERSHIP.test(lower)) {
+    return "retail";
+  }
   const lead = STAFF_SPECIALTY.test(lower) ? lower : leadPhrase(lower);
   const teams = groups.map((group) =>
     group.toLowerCase().replace(DESIGN_AMONG_OTHERS, "")

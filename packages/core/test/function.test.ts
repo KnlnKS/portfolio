@@ -75,6 +75,15 @@ describe("classifyFunction", () => {
     ["Commercial Contracts Lawyer", "legal"],
     ["IT Support Specialist", "it"],
     ["Retail Sales Associate (Seattle Premium Outlets)", "retail"],
+    ["Shift Lead", "retail"],
+    ["Assistant Shift Manager (Night)", "retail"],
+    ["Shift Leaders - Part Time", "retail"],
+    ["Grocery Shift Supervisor", "retail"],
+    ["Night Shift Team Leader", "retail"],
+    ["Senior IT Support Engineer (Shift Lead)", "retail"],
+    ["Shift Coordinator, Humanoid Robot Operations", "retail"],
+    ["Shift-Lead/Supervisor, Manufacturing", "retail"],
+    ["Lead Software Engineer - Night Shift", "engineering"],
     ["Senior CNC Machinist - B Shift", "trades"],
     ["Staff SDET", "engineering"],
     ["Clinical QA Nurse (RN)", "clinical"],
@@ -161,6 +170,9 @@ describe("classifyFunction", () => {
 
   it.each([
     ["Team Member (Part Time)", "Retail - West", "retail"],
+    ["Shift Lead, DashMart", "Operations", "retail"],
+    ["Shift Leader", "Customer Support", "retail"],
+    ["Logistics Shift Manager", "Logistics", "retail"],
     [
       "Vice President, Development Asset Leader, Liver Franchise",
       "R&D Executive",
@@ -188,7 +200,6 @@ describe("classifyFunction", () => {
     ["Product Specialist", "Customer Support", "customer", "product"],
     ["Assistant Manager", "Controllership & Tax", "finance", "operations"],
     ["Talent Lead", "Operations", "operations", "people"],
-    ["Shift Lead", "Retail Stores", "retail", "operations"],
     ["Data Lead", "Clinical Operations", "clinical", "data"],
   ])(
     "lets a department outrank the bare word in %s: %s → %s, else %s",
