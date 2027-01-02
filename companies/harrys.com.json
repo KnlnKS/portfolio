@@ -12,6 +12,7 @@
   "searched": "2026-12-25",
   "override": {
     "fallback": "private",
-    "why": "Its parent renamed itself Mammoth Brands in 2025 and was weighing a listing in 2026; none is reported by 2026-12-24."
+    "excluded": true,
+    "why": "Its parent renamed itself Mammoth Brands in 2025 and was weighing a listing in 2026; none is reported by 2026-12-24. Excluded after the January 2027 audit found only nontechnical openings at this non-tech company."
   }
 }

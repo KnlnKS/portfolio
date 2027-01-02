@@ -12,6 +12,7 @@
   "searched": "2026-12-16",
   "override": {
     "fallback": "private",
-    "why": "Its store is live, and it remains privately held by Freeman Spogli and Summit Partners with no sale or IPO reported."
+    "excluded": true,
+    "why": "Its store is live, and it remains privately held by Freeman Spogli and Summit Partners with no sale or IPO reported. Excluded after the January 2027 audit found only nontechnical openings at this non-tech company."
   }
 }

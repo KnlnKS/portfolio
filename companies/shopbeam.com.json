@@ -13,9 +13,10 @@
   "searched": "2026-12-26",
   "override": {
     "fallback": "private",
+    "excluded": true,
     "aliases": [
       "beamtlc.com"
     ],
-    "why": "Its store is live with a December 2026 holiday delivery offer, and no sale or shutdown is reported. beamtlc.com forwards to shopbeam.com."
+    "why": "Its store is live with a December 2026 holiday delivery offer, and no sale or shutdown is reported. beamtlc.com forwards to shopbeam.com. Excluded after the January 2027 audit found only nontechnical openings at this non-tech company."
   }
 }

@@ -38,6 +38,7 @@ export const selection = Effect.fn("selection")(function* selection(
     .filter(({ slug }) => only.length === 0 || only.includes(slug));
   const slugs = new Set(selected.map(({ slug }) => slug));
   const companies = addressed(yield* (yield* Records).read)
+    .filter(({ record }) => !record.override?.excluded)
     .flatMap(({ domain, record, slug }) => {
       const { status, ...company } = effective(record);
       return isListed(status) && company.investors.some((id) => slugs.has(id))

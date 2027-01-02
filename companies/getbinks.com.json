@@ -10,5 +10,9 @@
     "ats": "yc",
     "board": "binks"
   },
-  "searched": "2026-12-22"
+  "searched": "2026-12-22",
+  "override": {
+    "excluded": true,
+    "why": "Excluded after the January 2027 audit found only nontechnical openings at this non-tech company."
+  }
 }

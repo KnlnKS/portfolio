@@ -52,6 +52,7 @@ const Override = Schema.Struct({
   description: Schema.optional(Schema.String),
   board: Schema.optional(Schema.NullOr(BoardRef)),
   fallbackBoard: Schema.optional(BoardRef),
+  excluded: Schema.optional(Schema.Boolean),
   aliases: Schema.optional(Schema.Array(Schema.String)),
   backedBy: Schema.optional(Schema.Array(Schema.String)),
   notBackedBy: Schema.optional(Schema.Array(Schema.String)),

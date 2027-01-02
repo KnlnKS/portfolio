@@ -13,6 +13,7 @@
   "searched": "2026-12-08",
   "override": {
     "fallback": "private",
-    "why": "Its site is live and describes a school now enrolling, with no sale or shutdown found."
+    "excluded": true,
+    "why": "Its site is live and describes a school now enrolling, with no sale or shutdown found. Excluded after the January 2027 audit found only nontechnical openings at this non-tech company."
   }
 }

@@ -10,5 +10,9 @@
     "ats": "workable",
     "board": "431298"
   },
-  "searched": "2026-12-25"
+  "searched": "2026-12-25",
+  "override": {
+    "excluded": true,
+    "why": "Excluded after the January 2027 audit found only nontechnical openings at this non-tech company."
+  }
 }

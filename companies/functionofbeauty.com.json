@@ -10,5 +10,9 @@
     "ats": "yc",
     "board": "function-of-beauty"
   },
-  "searched": "2026-12-24"
+  "searched": "2026-12-24",
+  "override": {
+    "excluded": true,
+    "why": "Excluded after the January 2027 audit found only nontechnical openings at this non-tech company."
+  }
 }

@@ -10,5 +10,9 @@
     "ats": "paylocity",
     "board": "64931953-2b0a-4c21-8c2e-edd4c7977d3e"
   },
-  "searched": "2026-12-26"
+  "searched": "2026-12-26",
+  "override": {
+    "excluded": true,
+    "why": "Excluded after the January 2027 audit found only nontechnical openings at this non-tech company."
+  }
 }

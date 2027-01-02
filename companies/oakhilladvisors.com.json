@@ -13,6 +13,7 @@
   "searched": "2026-12-25",
   "override": {
     "fallback": "acquired",
-    "why": "T. Rowe Price bought Oak Hill Advisors in December 2021; it still hires under its own name."
+    "excluded": true,
+    "why": "T. Rowe Price bought Oak Hill Advisors in December 2021; it still hires under its own name. Excluded after the January 2027 audit found only nontechnical openings at this non-tech company."
   }
 }

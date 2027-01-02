@@ -14,6 +14,7 @@
   "searched": "2026-12-11",
   "override": {
     "fallback": "private",
-    "why": "Its store is live with a 2026 copyright and no closure notice."
+    "excluded": true,
+    "why": "Its store is live with a 2026 copyright and no closure notice. Excluded after the January 2027 audit found only nontechnical openings at this non-tech company."
   }
 }

@@ -12,6 +12,7 @@
   "searched": "2026-12-08",
   "override": {
     "fallback": "private",
-    "why": "Its site is live under the American Operator name, and no sale or shutdown is reported."
+    "excluded": true,
+    "why": "Its site is live under the American Operator name, and no sale or shutdown is reported. Excluded after the January 2027 audit found only nontechnical openings at this non-tech company."
   }
 }

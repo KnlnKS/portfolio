@@ -3,6 +3,7 @@ import { describe, expect, it } from "@effect/vitest";
 import { between } from "@portfolio/core/test/support";
 import { Effect, Exit, FileSystem, Path, Schema } from "effect";
 
+import { selection } from "../src/read.ts";
 import {
   CompanyRecord,
   Records,
@@ -48,6 +49,26 @@ const inFolder = Effect.fnUntraced(function* inFolder<A, E>(
 }, Effect.provide(NodeServices.layer));
 
 describe("Records", () => {
+  it.effect(
+    "skips an excluded employer before limiting a shared board to one company",
+    () =>
+      inFolder(
+        Effect.fnUntraced(function* select(records) {
+          yield* records.write("a.com", {
+            ...REDDIT,
+            override: { excluded: true, why: "Excluded by hand" },
+          });
+          yield* records.write("reddit.com", REDDIT);
+          const { companies } = yield* selection([], 1).pipe(
+            Effect.provideService(Records, records)
+          );
+          expect(companies.map(({ domain }) => domain)).toStrictEqual([
+            "reddit.com",
+          ]);
+        })
+      )
+  );
+
   it("writes a record with its name first and its search as a date", () => {
     expect(recordText(REDDIT)).toBe(`{
   "name": "Reddit",

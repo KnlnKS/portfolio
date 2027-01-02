@@ -12,6 +12,7 @@
   "searched": "2026-12-27",
   "override": {
     "fallback": "private",
-    "why": "Maev launched on Amazon in June 2026 and released a fish-based food in July 2026."
+    "excluded": true,
+    "why": "Maev launched on Amazon in June 2026 and released a fish-based food in July 2026. Excluded after the January 2027 audit found only nontechnical openings at this non-tech company."
   }
 }

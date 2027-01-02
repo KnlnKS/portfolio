@@ -12,6 +12,7 @@
   "searched": "2026-12-26",
   "override": {
     "fallback": "private",
-    "why": "Its site is live, and no sale or shutdown was found."
+    "excluded": true,
+    "why": "Its site is live, and no sale or shutdown was found. Excluded after the January 2027 audit found only nontechnical openings at this non-tech company."
   }
 }

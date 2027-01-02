@@ -12,9 +12,10 @@
   },
   "searched": "2026-12-16",
   "override": {
+    "excluded": true,
     "departments": [
       "NeuroNav"
     ],
-    "why": "The Ashby board pear-vc is Pear VC's, with a department for each company it backs; \"NeuroNav\" holds this company's jobs."
+    "why": "The Ashby board pear-vc is Pear VC's, with a department for each company it backs; \"NeuroNav\" holds this company's jobs. Excluded after the January 2027 audit found only nontechnical openings at this non-tech company."
   }
 }

@@ -13,6 +13,7 @@
   "searched": "2026-12-20",
   "override": {
     "fallback": "private",
-    "why": "Its site is live and it hires, and no sale was found on 2026-12-21; Generation Tux bought Menguin, not The Black Tux."
+    "excluded": true,
+    "why": "Its site is live and it hires, and no sale was found on 2026-12-21; Generation Tux bought Menguin, not The Black Tux. Excluded after the January 2027 audit found only nontechnical openings at this non-tech company."
   }
 }

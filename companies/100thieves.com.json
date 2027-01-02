@@ -12,6 +12,7 @@
   "searched": "2026-12-30",
   "override": {
     "fallback": "private",
-    "why": "Its site is live with current apparel and esports content, and no sale or shutdown is reported."
+    "excluded": true,
+    "why": "Its site is live with current apparel and esports content, and no sale or shutdown is reported. Excluded after the January 2027 audit found only nontechnical openings at this non-tech company."
   }
 }

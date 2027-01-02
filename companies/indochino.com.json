@@ -10,5 +10,9 @@
     "ats": "ukg",
     "board": "recruiting.ultipro.ca/ind5101ichi/jobboard/6d3ae396-2ff9-42ad-b7ad-3381945aa8f4"
   },
-  "searched": "2026-12-26"
+  "searched": "2026-12-26",
+  "override": {
+    "excluded": true,
+    "why": "Excluded after the January 2027 audit found only nontechnical openings at this non-tech company."
+  }
 }
