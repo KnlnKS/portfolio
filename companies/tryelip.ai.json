@@ -6,9 +6,11 @@
   "investors": [
     "y-combinator"
   ],
-  "board": {
-    "ats": "zoho",
-    "board": "botconsulting.zohorecruit.in/jobs/Careers"
-  },
-  "searched": "2026-12-31"
+  "override": {
+    "board": {
+      "ats": "yc",
+      "board": "elip-ai"
+    },
+    "why": "Elip lists its own engineering internship at https://www.ycombinator.com/companies/elip-ai/jobs and directs applicants to dashboard.tryelip.ai. The Zoho board belongs to BOT Consulting."
+  }
 }
