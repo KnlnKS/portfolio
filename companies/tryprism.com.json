@@ -11,5 +11,9 @@
     "ats": "careers",
     "board": "https://tryprism.com/jobs"
   },
-  "searched": "2026-12-29"
+  "searched": "2026-12-29",
+  "override": {
+    "excluded": true,
+    "why": "Prism lists openings for its recruiting clients on tryprism.com/jobs. Importing that marketplace attributes those jobs to Prism."
+  }
 }
