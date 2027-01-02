@@ -93,6 +93,16 @@ describe("markWords", () => {
       ["software engineer"],
     ],
     [["C++ Developer"], ["c++"]],
+    [
+      ["Café Manager", "Café–Manager", "Cafe/Manager"],
+      [
+        "cafe manager",
+        "café-manager",
+        "cafe–manager",
+        "café—manager",
+        "cafe/manager",
+      ],
+    ],
     [["Développeur"], ["developpeur", "développeur", "de\u0301veloppeur"]],
     [["Istanbul"], ["istanbul", "İstanbul"]],
   ])("finds all of %j however they are asked for: %j", (rows, queries) => {

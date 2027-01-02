@@ -11,8 +11,9 @@
     />
     <link rel="stylesheet" href="/src/styles.css" />
     <script>
+      const download = (url, options) => fetch(url, options);
       const read = (url) =>
-        fetch(url, { cache: "no-cache" }).then((served) => served.text());
+        download(url, { cache: "no-cache" }).then((served) => served.text());
       const scriptIn = (text) => /\/assets\/[\w-]+\.js/.exec(text)[0];
       const reloadWithWhatWasTyped = () => {
         const box = document.querySelector(".search");
@@ -47,6 +48,18 @@
   </head>
   <body>
     <div id="app"><!--app-html--></div>
+    <script>
+      {
+        const list = document.querySelector("[data-index][aria-busy=true]");
+        if (list) {
+          const path = list.dataset.index;
+          const response = download(path, { priority: "low" });
+          const started = new Map([[path, response]]);
+          list.started = started;
+          response.catch(() => started.delete(path));
+        }
+      }
+    </script>
     <script type="module" src="/src/entry.client.ts"></script>
   </body>
 </html>

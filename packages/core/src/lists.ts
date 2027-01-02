@@ -20,11 +20,6 @@ const membersIn = (lists: Written) => Uint32Array.from(lists.flat());
 const lengthsIn = (lists: Written) =>
   Uint32Array.from(lists, ({ length }) => length);
 
-export const listsOf = (lists: Written): Lists => ({
-  members: membersIn(lists),
-  start: startsOf(lengthsIn(lists)),
-});
-
 export const listColumns = (name: string, lists: Written) => ({
   [name]: membersIn(lists),
   [`${name}Lengths`]: lengthsIn(lists),

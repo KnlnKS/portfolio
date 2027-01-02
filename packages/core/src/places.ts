@@ -1,11 +1,6 @@
 import { inLists } from "./facet.ts";
-import {
-  holding,
-  listColumns,
-  listsFrom,
-  listsOf,
-  membersOf,
-} from "./lists.ts";
+import { holding, listColumns, listsFrom, membersOf } from "./lists.ts";
+import type { Lists } from "./lists.ts";
 import { dictionary, numbers, stringAt, strings } from "./table.ts";
 import type { Numbers, Table } from "./table.ts";
 import { lazy, searchable } from "./text.ts";
@@ -146,6 +141,30 @@ const menuRowsOf = (
   return rows;
 };
 
+const reachedBySet = (
+  sets: Lists,
+  rows: Int32Array,
+  menu: readonly Choice[]
+): Lists => {
+  const start = new Uint32Array(sets.start.length);
+  const members: number[] = [];
+  const lastSet = new Int32Array(menu.length).fill(-1);
+  for (let set = 0; set < start.length - 1; set += 1) {
+    for (const place of membersOf(sets, set)) {
+      for (
+        let row = rows[place] ?? ROOT;
+        row !== ROOT && lastSet[row] !== set;
+        row = menu[row]?.parent ?? ROOT
+      ) {
+        lastSet[row] = set;
+        members.push(row);
+      }
+    }
+    start[set + 1] = members.length;
+  }
+  return { start, members: Uint32Array.from(members) };
+};
+
 export const decodePlaces = (
   table: Table<{ readonly places: readonly Choice[] }>
 ) => {
@@ -172,20 +191,7 @@ export const decodePlaces = (
     menu,
     menuRows,
     parent,
-    reached: lazy(() => {
-      const above = menu.map((choice) => choice.parent);
-      return listsOf(
-        Array.from({ length: sets.start.length - 1 }, (_, set) => [
-          ...withAncestors(
-            above,
-            Array.from(
-              membersOf(sets, set),
-              (place) => menuRows()[place] ?? ROOT
-            )
-          ),
-        ])
-      );
-    }),
+    reached: lazy(() => reachedBySet(sets, menuRows(), menu)),
     sets,
   };
 };

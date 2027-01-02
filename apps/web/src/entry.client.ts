@@ -62,7 +62,11 @@ const answer = () => {
   unanswered?.click();
 };
 
-const results = document.querySelector<HTMLElement>("[data-index]");
+type Results = HTMLElement & {
+  readonly started?: Map<string, Promise<Response>>;
+};
+
+const results = document.querySelector<Results>("[data-index]");
 const index =
   results?.ariaBusy === "true" || !navigator.connection?.saveData
     ? results?.dataset.index
@@ -77,10 +81,10 @@ const failAsThisScriptWould = () => {
 const pending = new AbortController();
 const hydrate = () => {
   pending.abort();
-  const started = new Map<string, Promise<Response>>();
+  const started = results?.started ?? new Map<string, Promise<Response>>();
   const state = document.querySelector<HTMLElement>("#state")?.dataset.src;
   for (const path of [index, state]) {
-    if (!path) {
+    if (!path || started.has(path)) {
       continue;
     }
     // @effect-diagnostics-next-line globalFetch:off -- the loader runs before Effect is downloaded

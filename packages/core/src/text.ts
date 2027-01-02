@@ -39,8 +39,9 @@ export const oneLine = (value: string) =>
 const folded = (value: string) =>
   value
     .toLowerCase()
-    .replaceAll(/[-–—/]/gu, " ")
-    .replaceAll(/[À-ɏḀ-ỿ]/gu, (letter) => letter.normalize("NFD").charAt(0));
+    .replaceAll(/[-–—/À-ɏḀ-ỿ]/gu, (letter) =>
+      "-–—/".includes(letter) ? " " : letter.normalize("NFD").charAt(0)
+    );
 
 const SPELLINGS = [
   ["account executive", "ae"],
