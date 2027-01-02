@@ -2,7 +2,9 @@ import { Context, Effect } from "effect";
 import { FetchHttpClient } from "effect/http";
 
 import { handler } from "../dist/server/index.js";
+import { assetRequest, served } from "./assets.ts";
 import { dispatchSync } from "./dispatch.ts";
+import { serveJobIndex } from "./job-index.ts";
 import { prerenderedFor } from "./pages.ts";
 
 interface Env {
@@ -12,6 +14,10 @@ interface Env {
 
 export default {
   fetch: (request: Request, { ASSETS }: Env) => {
+    const index = serveJobIndex(request, ASSETS);
+    if (index) {
+      return index;
+    }
     const render = () =>
       handler(
         request,
@@ -21,7 +27,9 @@ export default {
       );
     const page = prerenderedFor(request);
     return page
-      ? ASSETS.fetch(page).then((served) => (served.ok ? served : render()))
+      ? ASSETS.fetch(page, assetRequest(request)).then((asset) =>
+          served(asset) ? asset : render()
+        )
       : render();
   },
   scheduled: (_: unknown, { SYNC_DISPATCH_TOKEN }: Env) =>

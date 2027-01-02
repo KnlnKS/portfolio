@@ -1,6 +1,6 @@
 import { describe, expect, it } from "@effect/vitest";
 import { shardLine, shardPath } from "@portfolio/core/ids";
-import { gzip } from "@portfolio/core/snapshot";
+import { ENCODED_JOBS, JOB_INDEX, gzip } from "@portfolio/core/snapshot";
 import { Effect, Schema } from "effect";
 
 import { Data, DataError, dataUrl, startedOr } from "../src/data.ts";
@@ -72,6 +72,31 @@ describe("Data.record", () => {
 });
 
 describe("Data.index", () => {
+  it.effect(
+    "opens the browser-decoded jobs or retries a broken response with the static gzip file",
+    () =>
+      Effect.gen(function* fallback() {
+        const gzipFile = yield* zipped("fallback");
+        for (const body of ["decoded", "broken"]) {
+          const served = site({ [ENCODED_JOBS]: body, [JOB_INDEX]: gzipFile });
+          const result = yield* Effect.flatMap(Data, (data) =>
+            data.index(ENCODED_JOBS, (buffer) => {
+              const value = textOf(buffer);
+              if (value === "broken") {
+                throw new RangeError("invalid index");
+              }
+              return value;
+            })
+          ).pipe(Effect.provide(served.layer));
+          expect([result, served.asked]).toStrictEqual(
+            body === "decoded"
+              ? ["decoded", [ENCODED_JOBS]]
+              : ["fallback", [ENCODED_JOBS, JOB_INDEX]]
+          );
+        }
+      })
+  );
+
   it.effect("fails naming an index it cannot open", () =>
     Effect.gen(function* unreadable() {
       const failure = yield* Effect.flatMap(Data, (data) =>

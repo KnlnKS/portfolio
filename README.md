@@ -15,7 +15,8 @@ There is no database. `discover` keeps one record per company in `companies/` (n
 
 | File | Holds |
 | --- | --- |
-| `index.bin`, `companies.bin` | Columnar, gzipped indexes the browser searches |
+| `index.br.bin`, `index.bin` | The same jobs index in Brotli and gzip. The Worker streams the browser’s preferred encoding at `jobs.bin` |
+| `companies.bin` | Gzipped company index |
 | `jobs.json`, `companies.json` | The unfiltered first pages, for server rendering |
 | `overview.json` | Filter options |
 | `companies/*.bin` | Company records, sharded by slug |

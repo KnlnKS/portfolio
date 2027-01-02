@@ -22,6 +22,7 @@ import {
   searchJobs,
 } from "@portfolio/core/jobs";
 import {
+  BROTLI_JOB_INDEX,
   COMPANY_DIRECTORY,
   DATA_DIRECTORY,
   FIRST_COMPANIES,
@@ -33,6 +34,7 @@ import {
   gzip,
   logoPath,
   linksOf,
+  piped,
 } from "@portfolio/core/snapshot";
 import type { SnapshotFile } from "@portfolio/core/snapshot";
 import { byName } from "@portfolio/core/text";
@@ -180,6 +182,12 @@ export const writeSnapshot = Effect.fn("writeSnapshot")(function* writeSnapshot(
   yield* Effect.all(
     [
       fs.writeFile(path.join(data, JOB_INDEX), yield* gzip(indexBytes)),
+      fs.writeFile(
+        path.join(data, BROTLI_JOB_INDEX),
+        yield* Effect.promise(() =>
+          piped(indexBytes, new CompressionStream("brotli")).bytes()
+        )
+      ),
       fs.writeFile(
         path.join(data, COMPANY_DIRECTORY),
         yield* gzip(directoryBytes)

@@ -1,5 +1,10 @@
 import { shardPath, shardRecord } from "@portfolio/core/ids";
-import { SNAPSHOT_DIRECTORY, gunzip } from "@portfolio/core/snapshot";
+import {
+  ENCODED_JOBS,
+  JOB_INDEX,
+  SNAPSHOT_DIRECTORY,
+  gunzip,
+} from "@portfolio/core/snapshot";
 import type { SnapshotFile } from "@portfolio/core/snapshot";
 import { Context, Duration, Effect, Exit, Layer, Schema } from "effect";
 
@@ -37,6 +42,8 @@ export const startedOr = (
     started.delete(url);
     return response ?? send(url, init);
   });
+
+export const jobIndex = import.meta.env.DEV ? JOB_INDEX : ENCODED_JOBS;
 
 export const dataUrl = (path: string) => `/${SNAPSHOT_DIRECTORY}/${path}`;
 
@@ -78,15 +85,23 @@ export class Data extends Context.Service<
           return json === undefined ? null : yield* decode(schema)(json);
         })
       );
+    const index: Data["Service"]["index"] = (path, open) => {
+      const decodeIndex = (buffer: ArrayBuffer) =>
+        Effect.try(() => open(buffer));
+      const zipped = (file: string) =>
+        get(file, bytes, (stream) =>
+          Effect.flatMap(gunzip(stream), decodeIndex)
+        );
+      return path === ENCODED_JOBS
+        ? get(path, (response) => response.arrayBuffer(), decodeIndex).pipe(
+            Effect.catch(() => zipped(JOB_INDEX))
+          )
+        : zipped(path);
+    };
     return Layer.succeed(
       Data,
       Data.of({
-        index: (path, open) =>
-          get(path, bytes, (zipped) =>
-            Effect.flatMap(gunzip(zipped), (buffer) =>
-              Effect.try(() => open(buffer))
-            )
-          ),
+        index,
         read,
         record,
       })

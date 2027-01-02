@@ -9,12 +9,11 @@ import {
   COMPANY_DIRECTORY,
   FIRST_COMPANIES,
   FIRST_JOBS,
-  JOB_INDEX,
   linksOf,
 } from "@portfolio/core/snapshot";
 import { Clock, Context, Effect, Equal, Fiber, Layer, Schedule } from "effect";
 
-import { cacheSuccess, Data, dataUrl } from "./data.ts";
+import { cacheSuccess, Data, dataUrl, jobIndex } from "./data.ts";
 import type { DataError } from "./data.ts";
 
 export const answerable = <Query>(
@@ -108,11 +107,11 @@ export class Catalog extends Context.Service<
               )
             )
           );
-        const jobs = yield* open(JOB_INDEX, decodeJobIndex);
+        const jobs = yield* open(jobIndex, decodeJobIndex);
         const { resolve, attach, identify } = postingLookup(data);
         const companies = yield* open(COMPANY_DIRECTORY, decodeDirectory);
         const prepare = Effect.gen(function* prepare() {
-          if (started === dataUrl(JOB_INDEX)) {
+          if (started === dataUrl(jobIndex)) {
             const index = yield* jobs;
             index.payFloor();
             index.postedWithin(epochHour(yield* Clock.currentTimeMillis));

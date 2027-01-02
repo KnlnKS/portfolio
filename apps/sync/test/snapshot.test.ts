@@ -7,11 +7,15 @@ import {
   PAGE_SIZE,
 } from "@portfolio/core/domain";
 import { SHARDS, shardPath, shardRecord } from "@portfolio/core/ids";
+import { decodeJobIndex } from "@portfolio/core/jobs";
 import {
+  BROTLI_JOB_INDEX,
   FIRST_JOBS,
+  JOB_INDEX,
   SNAPSHOT_DIRECTORY,
   gunzip,
   linksOf,
+  piped,
 } from "@portfolio/core/snapshot";
 import { Effect, FileSystem, Schema } from "effect";
 
@@ -50,6 +54,32 @@ const hiring = (count: number, slug = `hires-${count}`) => ({
 });
 
 describe("writeSnapshot", () => {
+  it.effect("writes the same searchable jobs in Brotli and gzip", () =>
+    Effect.gen(function* encodings() {
+      const fs = yield* FileSystem.FileSystem;
+      const root = yield* fs.makeTempDirectoryScoped();
+      yield* writeSnapshot(root, {
+        hour: 0,
+        investors: [],
+        logos: new Map(),
+        results: [hiring(3)],
+      });
+      const data = `${root}/${SNAPSHOT_DIRECTORY}`;
+      const br = yield* fs.readFile(`${data}/${BROTLI_JOB_INDEX}`);
+      const gz = yield* fs.readFile(`${data}/${JOB_INDEX}`);
+      const plain = yield* Effect.promise(() =>
+        piped(
+          new Uint8Array(br),
+          new DecompressionStream("brotli")
+        ).arrayBuffer()
+      );
+      expect(new Uint8Array(plain)).toStrictEqual(
+        new Uint8Array(yield* gunzip(new Uint8Array(gz).buffer))
+      );
+      expect(decodeJobIndex(plain).count).toBe(3);
+    }).pipe(Effect.provide(NodeServices.layer))
+  );
+
   it.effect(
     "gives every company's page its own jobs, a page of them at most, counts them all and keeps the address of each",
     () =>

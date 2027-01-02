@@ -13,6 +13,8 @@ export const LOGO_DIRECTORY = "logos";
 export const logoPath = (domain: string) => `${LOGO_DIRECTORY}/${domain}.webp`;
 
 export const JOB_INDEX = "index.bin";
+export const BROTLI_JOB_INDEX = "index.br.bin";
+export const ENCODED_JOBS = "jobs.bin";
 export const COMPANY_DIRECTORY = "companies.bin";
 
 export interface SnapshotFile<A> {

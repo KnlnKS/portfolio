@@ -13,7 +13,6 @@ import {
 import type { JobGroups } from "@portfolio/core/domain";
 import { ALL_JOBS, PREF_LISTS } from "@portfolio/core/jobs";
 import type { Overview } from "@portfolio/core/jobs";
-import { JOB_INDEX } from "@portfolio/core/snapshot";
 import { Layer, Schema, Struct } from "effect";
 import { AsyncResult } from "effect/reactivity";
 import { Command, Component, Head, UiSchema } from "effect/ui";
@@ -21,6 +20,7 @@ import { Html } from "effect/ui/html";
 
 import { answerable } from "../../catalog.ts";
 import { GetCompany, nameOf } from "../../company.ts";
+import { jobIndex } from "../../data.ts";
 import { JobTarget, PageEvent } from "../../events.ts";
 import { GetOverview, listedIn } from "../../overview.ts";
 import { Prefs } from "../../prefs.ts";
@@ -383,7 +383,7 @@ const JobsPageNoDeps = Html.component({
           only: `the ${search.only} list`,
           q: `“${search.q}”`,
         },
-        index: JOB_INDEX,
+        index: jobIndex,
         list: (found) => [
           failed === h.props.visit &&
             h.p
